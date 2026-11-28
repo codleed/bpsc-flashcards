@@ -1,0 +1,2219 @@
+{
+ "source": "questions.json (22 decks, 1100 questions)",
+ "unique_questions_after_fuzzy_dedup": 911,
+ "repeated_question_groups": 125,
+ "note": "Ranks 43-125 are tied at 2 appearances; ranking among ties is arbitrary.",
+ "questions": [
+  {
+   "rank": 1,
+   "question": "What is the difference between hardware and software?",
+   "times_asked": 6,
+   "panels_seen_in": 6,
+   "deck_ids": [
+    2,
+    9,
+    11,
+    15,
+    19,
+    20
+   ],
+   "topic_guess": "IT: Software, Programming & Data",
+   "variants": [
+    "What is the difference between hardware and software?"
+   ],
+   "answer": "Hardware is the machine; software is the set of instructions. Hardware cannot work without software and software has no physical form.",
+   "question_ur": "ہارڈویئر اور سافٹ ویئر میں کیا فرق ہے؟",
+   "answer_ur": "ہارڈویئر مشین ہے؛ سافٹ ویئر ہدایات کا مجموعہ ہے۔ ہارڈویئر سافٹ ویئر کے بغیر کام نہیں کر سکتا اور سافٹ ویئر کا کوئی ظاہری وجود نہیں ہوتا۔"
+  },
+  {
+   "rank": 2,
+   "question": "Who was Waraqa bin Nawfal?",
+   "times_asked": 5,
+   "panels_seen_in": 5,
+   "deck_ids": [
+    1,
+    4,
+    11,
+    17,
+    21
+   ],
+   "topic_guess": "Islamiyat",
+   "variants": [
+    "Who was Waraqa bin Nawfal?"
+   ],
+   "answer": "A learned Christian scholar of Banu Asad, cousin of Hazrat Khadijah (RA), who confirmed that the angel who came to the Prophet ﷺ was the same Namus sent to Musa (AS); he died soon after, c. 610 CE.",
+   "question_ur": "ورقہ بن نوفل کون تھے؟",
+   "answer_ur": "بنو اسد کے ایک عالمِ عیسائیت اور حضرت خدیجہ رضی اللہ عنہا کے چچا زاد بھائی، جنہوں نے تصدیق کی کہ نبی کریم ﷺ کے پاس آنے والا فرشتہ وہی ناموس (جبرائیل علیہ السلام) ہے جو موسیٰ علیہ السلام کے پاس آیا تھا؛ وہ جلد ہی، تقریباً 610 عیسوی میں، وفات پا گئے۔"
+  },
+  {
+   "rank": 3,
+   "question": "What is a database?",
+   "times_asked": 5,
+   "panels_seen_in": 5,
+   "deck_ids": [
+    2,
+    9,
+    16,
+    19,
+    22
+   ],
+   "topic_guess": "IT: Software, Programming & Data",
+   "variants": [
+    "What is a database?"
+   ],
+   "answer": "An organised collection of related data that can be stored, searched and updated — e.g., student records in MySQL, MS Access, Oracle.",
+   "question_ur": "ڈیٹا بیس کیا ہے؟",
+   "answer_ur": "منظم ڈیٹا کا ایک مرتب مجموعہ جسے محفوظ کیا جا سکتا ہے، تلاش کیا جا سکتا ہے اور اپ ڈیٹ کیا جا سکتا ہے — مثلاً مائی ایس کیو ایل، ایم ایس ایکسیس، اوریکل۔"
+  },
+  {
+   "rank": 4,
+   "question": "Introduce yourself.",
+   "times_asked": 5,
+   "panels_seen_in": 5,
+   "deck_ids": [
+    6,
+    11,
+    15,
+    17,
+    20
+   ],
+   "topic_guess": "Personal & HR",
+   "variants": [
+    "Introduce yourself.",
+    "Please introduce yourself."
+   ],
+   "answer": "One minute: name, district, education, teaching experience, strengths. Sit straight, speak to the chairman, and keep it under 90 seconds.",
+   "question_ur": "اپنا تعارف کروائیں۔",
+   "answer_ur": "ایک منٹ: نام، ضلع/قبیلہ، تعلیم (بی ایڈ / ایم ایس سی آئی ٹی)، تدریسی تجربہ، خوبیاں۔ چیئرمین کی طرف دیکھیں اور آہستہ بولیں۔"
+  },
+  {
+   "rank": 5,
+   "question": "What is the difference between RAM and ROM?",
+   "times_asked": 5,
+   "panels_seen_in": 5,
+   "deck_ids": [
+    16,
+    17,
+    19,
+    20,
+    21
+   ],
+   "topic_guess": "IT: Hardware & Computer Basics",
+   "variants": [
+    "What is the difference between RAM and ROM?"
+   ],
+   "answer": "RAM is temporary working memory cleared when power is off; ROM holds permanent startup instructions (BIOS/UEFI) and keeps them without power.",
+   "question_ur": "ریم (RAM) اور روم (ROM) میں کیا فرق ہے؟",
+   "answer_ur": "ریم عارضی ورکنگ میموری ہے جو پاور آف ہونے پر صاف ہو جاتی ہے؛ روم مستقل سٹارٹ اپ ہدایات (BIOS/UEFI) رکھتی ہے اور بجلی کے بغیر بھی انہیں برقرار رکھتی ہے۔"
+  },
+  {
+   "rank": 6,
+   "question": "What are the Arkan-e-Islam?",
+   "times_asked": 4,
+   "panels_seen_in": 4,
+   "deck_ids": [
+    1,
+    2,
+    11,
+    17
+   ],
+   "topic_guess": "Islamiyat",
+   "variants": [
+    "What are the Arkan of Islam?",
+    "What are the Arkan-e-Islam?"
+   ],
+   "answer": "Five: Shahadah, Salah, Zakah, Sawm (fasting), Hajj.",
+   "question_ur": "ارکانِ اسلام کیا ہیں؟",
+   "answer_ur": "پانچ: شہادت (کلمہ)، نماز، زکوٰۃ، روزہ، حج۔"
+  },
+  {
+   "rank": 7,
+   "question": "What is RAM?",
+   "times_asked": 4,
+   "panels_seen_in": 4,
+   "deck_ids": [
+    1,
+    2,
+    9,
+    22
+   ],
+   "topic_guess": "IT: Hardware & Computer Basics",
+   "variants": [
+    "What is RAM, and what does it do?",
+    "What is RAM?"
+   ],
+   "answer": "Random Access Memory — fast, temporary working memory that holds the data and programs the CPU is using; it is cleared when the power is off.",
+   "question_ur": "ریم (RAM) کیا ہے؟",
+   "answer_ur": "رینڈم ایکسیس میموری — تیز رفتار عارضی ورکنگ میموری جو وہ ڈیٹا اور پروگرام رکھتی ہے جنہیں سی پی یو استعمال کر رہا ہوتا ہے؛ بجلی بند ہونے پر یہ صاف ہو جاتی ہے۔"
+  },
+  {
+   "rank": 8,
+   "question": "What is SQL?",
+   "times_asked": 4,
+   "panels_seen_in": 4,
+   "deck_ids": [
+    2,
+    7,
+    11,
+    22
+   ],
+   "topic_guess": "IT: Software, Programming & Data",
+   "variants": [
+    "What is SQL?"
+   ],
+   "answer": "Structured Query Language — the language used to create, read, update and delete data in a relational database.",
+   "question_ur": "ایس کیو ایل (SQL) کیا ہے؟",
+   "answer_ur": "سٹرکچرڈ کیوری لینگویج — وہ زبان جو ریلیشنل ڈیٹا بیس میں ڈیٹا بنانے، پڑھنے، اپ ڈیٹ کرنے اور حذف کرنے کے لیے استعمال ہوتی ہے۔"
+  },
+  {
+   "rank": 9,
+   "question": "What is a URL?",
+   "times_asked": 4,
+   "panels_seen_in": 4,
+   "deck_ids": [
+    2,
+    10,
+    13,
+    19
+   ],
+   "topic_guess": "IT: Networking, Web & Internet",
+   "variants": [
+    "What is a URL?"
+   ],
+   "answer": "Uniform Resource Locator — the address of a web page, e.g., https://www.hec.gov.pk: protocol + domain + path.",
+   "question_ur": "یو آر ایل (URL) کیا ہے؟",
+   "answer_ur": "یونیفارم ریسورس لوکیٹر — کسی ویب پیج کا پتہ، مثلاً https://www.hec.gov.pk: پروٹوکول + ڈومین + پاتھ۔"
+  },
+  {
+   "rank": 10,
+   "question": "What is cloud computing?",
+   "times_asked": 4,
+   "panels_seen_in": 4,
+   "deck_ids": [
+    2,
+    10,
+    15,
+    19
+   ],
+   "topic_guess": "IT: Networking, Web & Internet",
+   "variants": [
+    "What is cloud computing?"
+   ],
+   "answer": "Storing data and running applications on internet servers (Google Drive, OneDrive, Dropbox) instead of only on your own computer.",
+   "question_ur": "کلاؤڈ کمپیوٹنگ کیا ہے؟",
+   "answer_ur": "صرف اپنے کمپیوٹر کے بجائے ڈیٹا محفوظ کرنے اور ایپلیکیشنز چلانے کے لیے انٹرنیٹ پر موجود سرورز (گوگل ڈرائیو، ون ڈرائیو) کا استعمال۔"
+  },
+  {
+   "rank": 11,
+   "question": "What is an algorithm?",
+   "times_asked": 4,
+   "panels_seen_in": 4,
+   "deck_ids": [
+    2,
+    17,
+    20,
+    22
+   ],
+   "topic_guess": "IT: Software, Programming & Data",
+   "variants": [
+    "What is an algorithm?"
+   ],
+   "answer": "A step-by-step set of instructions to solve a problem or complete a task — e.g., the steps to find the largest of three numbers, or a recipe.",
+   "question_ur": "الگورتھم (Algorithm) کیا ہے؟",
+   "answer_ur": "کسی مسئلے کو حل کرنے یا کام مکمل کرنے کے لیے مرحلہ وار ہدایات کا مجموعہ — مثلاً تین نمبروں میں سے سب سے بڑا نمبر تلاش کرنے کے مراحل، یا کھانا پکانے کی ترکیب۔"
+  },
+  {
+   "rank": 12,
+   "question": "What is a smart classroom?",
+   "times_asked": 4,
+   "panels_seen_in": 4,
+   "deck_ids": [
+    3,
+    7,
+    10,
+    13
+   ],
+   "topic_guess": "Pedagogy & Teaching",
+   "variants": [
+    "What is a smart classroom?"
+   ],
+   "answer": "A classroom with a projector/interactive board, internet, audio, and sometimes tablets — used for interactive and multimedia teaching.",
+   "question_ur": "سمارٹ کلاس روم کیا ہے؟",
+   "answer_ur": "پروجیکٹر/انٹرایکٹو بورڈ، انٹرنیٹ، آڈیو، اور بعض اوقات ٹیبلٹس سے آراستہ کمرہ جماعت — جو انٹرایکٹو اور ملٹی میڈیا تدریس کے لیے استعمال ہوتا ہے۔"
+  },
+  {
+   "rank": 13,
+   "question": "What is a firewall?",
+   "times_asked": 4,
+   "panels_seen_in": 4,
+   "deck_ids": [
+    5,
+    7,
+    10,
+    18
+   ],
+   "topic_guess": "IT: Security & Cyber",
+   "variants": [
+    "What is a firewall?"
+   ],
+   "answer": "A security system that controls network traffic and blocks unauthorised access to a computer or network.",
+   "question_ur": "فائر وال (Firewall) کیا ہے؟",
+   "answer_ur": "ایک سیکیورٹی رکاوٹ (ہارڈویئر یا سافٹ ویئر) جو نیٹ ورک ٹریفک کو فلٹر کرتی ہے اور غیر مجاز رسائی کو روکتی ہے۔"
+  },
+  {
+   "rank": 14,
+   "question": "How many siblings do you have, and what do they do?",
+   "times_asked": 4,
+   "panels_seen_in": 4,
+   "deck_ids": [
+    6,
+    10,
+    11,
+    18
+   ],
+   "topic_guess": "Personal & HR",
+   "variants": [
+    "How many siblings do you have, and what do they do?"
+   ],
+   "answer": "Give the count and each one's occupation in one line each — e.g., \"two brothers, one in the army and one in IT; one sister is a teacher.\"",
+   "question_ur": "آپ کے کتنے بہن بھائی ہیں، اور وہ کیا کرتے ہیں؟",
+   "answer_ur": "تعداد بتائیں اور ہر ایک کا پیشہ ایک سطر میں بیان کریں — مثلاً: \"دو بھائی، ایک فوج میں اور ایک آئی ٹی میں؛ ایک بہن استانی ہے۔\""
+  },
+  {
+   "rank": 15,
+   "question": "What is a computer?",
+   "times_asked": 4,
+   "panels_seen_in": 4,
+   "deck_ids": [
+    9,
+    17,
+    20,
+    21
+   ],
+   "topic_guess": "IT: Hardware & Computer Basics",
+   "variants": [
+    "What is a computer?"
+   ],
+   "answer": "An electronic device that accepts input, processes it according to instructions (software), stores the result and produces output — input, process, output, storage.",
+   "question_ur": "کمپیوٹر کیا ہے؟",
+   "answer_ur": "ایک الیکٹرانک ڈیوائس جو ان پٹ لیتی ہے، ہدایات (سافٹ ویئر) کے مطابق اس پر عمل کرتی ہے، نتیجہ محفوظ کرتی ہے اور آؤٹ پٹ پیدا کرتی ہے — ان پٹ، عمل، آؤٹ پٹ، سٹوریج۔"
+  },
+  {
+   "rank": 16,
+   "question": "What are the pillars of Islam?",
+   "times_asked": 4,
+   "panels_seen_in": 4,
+   "deck_ids": [
+    10,
+    19,
+    20,
+    22
+   ],
+   "topic_guess": "Islamiyat",
+   "variants": [
+    "What are the pillars of Islam?"
+   ],
+   "answer": "Five: Shahadah, Salah, Zakah, Sawm and Hajj.",
+   "question_ur": "ارکانِ اسلام کیا ہیں؟",
+   "answer_ur": "پانچ: شہادت (کلمہ)، نماز، زکوٰۃ، روزہ، حج۔"
+  },
+  {
+   "rank": 17,
+   "question": "What is the father of the computer?",
+   "times_asked": 3,
+   "panels_seen_in": 3,
+   "deck_ids": [
+    1,
+    11,
+    18
+   ],
+   "topic_guess": "IT: Hardware & Computer Basics",
+   "variants": [
+    "What is the father of the computer?",
+    "Who is the father of the computer?"
+   ],
+   "answer": "Charles Babbage — designer of the Difference Engine and Analytical Engine in the 1830s. John von Neumann is called the father of the modern computer.",
+   "question_ur": "کمپیوٹر کا بانی کون ہے؟",
+   "answer_ur": "چارلس بیبیج — 1830 کی دہائی میں ڈفرنس انجن اور اینالیٹیکل انجن کے ڈیزائنر۔ جان وان نیومن کو جدید کمپیوٹر کا بانی کہا جاتا ہے۔"
+  },
+  {
+   "rank": 18,
+   "question": "What is ROM?",
+   "times_asked": 3,
+   "panels_seen_in": 3,
+   "deck_ids": [
+    2,
+    9,
+    22
+   ],
+   "topic_guess": "IT: Hardware & Computer Basics",
+   "variants": [
+    "What is ROM?"
+   ],
+   "answer": "Read-Only Memory — permanent memory holding the startup instructions (BIOS/UEFI) that remain when the power is off.",
+   "question_ur": "روم (ROM) کیا ہے؟",
+   "answer_ur": "ریڈ اونلی میموری — مستقل میموری جو سٹارٹ اپ (BIOS) ہدایات کو محفوظ رکھتی ہے اور بجلی بند ہونے پر بھی انہیں برقرار رکھتی ہے۔"
+  },
+  {
+   "rank": 19,
+   "question": "What is an operating system? Give examples.",
+   "times_asked": 3,
+   "panels_seen_in": 3,
+   "deck_ids": [
+    2,
+    6,
+    11
+   ],
+   "topic_guess": "IT: Software, Programming & Data",
+   "variants": [
+    "What is an operating system? Give examples."
+   ],
+   "answer": "System software that manages hardware and runs applications. Examples: Windows, macOS, Linux, Android, iOS.",
+   "question_ur": "آپریٹنگ سسٹم کیا ہے؟ مثالیں دیں۔",
+   "answer_ur": "سسٹم سافٹ ویئر جو ہارڈویئر کا انتظام کرتا ہے اور ایپلیکیشنز چلاتا ہے۔ مثالیں: ونڈوز، میک او ایس، لینکس، اینڈرائیڈ، آئی او ایس۔"
+  },
+  {
+   "rank": 20,
+   "question": "What is the Internet?",
+   "times_asked": 3,
+   "panels_seen_in": 3,
+   "deck_ids": [
+    2,
+    9,
+    21
+   ],
+   "topic_guess": "IT: Networking, Web & Internet",
+   "variants": [
+    "What is the Internet?"
+   ],
+   "answer": "A global network of interconnected computer networks using TCP/IP to share information.",
+   "question_ur": "انٹرنیٹ کیا ہے؟",
+   "answer_ur": "آپس میں جڑے ہوئے کمپیوٹر نیٹ ورکس کا ایک عالمی جال جو معلومات شیئر کرنے کے لیے TCP/IP استعمال کرتا ہے۔"
+  },
+  {
+   "rank": 21,
+   "question": "What is an IP address?",
+   "times_asked": 3,
+   "panels_seen_in": 3,
+   "deck_ids": [
+    2,
+    9,
+    11
+   ],
+   "topic_guess": "IT: Networking, Web & Internet",
+   "variants": [
+    "What is an IP address?"
+   ],
+   "answer": "A unique numeric address of a device on a network, e.g., 192.168.1.10 — like a postal address for computers.",
+   "question_ur": "آئی پی ایڈریس (IP address) کیا ہے؟",
+   "answer_ur": "نیٹ ورک پر موجود کسی ڈیوائس کا منفرد عددی پتہ، مثلاً 192.168.1.1 — بالکل کمپیوٹرز کے ڈاک کے پتے کی طرح۔"
+  },
+  {
+   "rank": 22,
+   "question": "What is phishing?",
+   "times_asked": 3,
+   "panels_seen_in": 3,
+   "deck_ids": [
+    2,
+    9,
+    18
+   ],
+   "topic_guess": "IT: Security & Cyber",
+   "variants": [
+    "What is phishing?"
+   ],
+   "answer": "Fake emails or sites pretending to be genuine to steal passwords or card details; avoided by checking the sender and never sharing OTPs.",
+   "question_ur": "فشنگ (Phishing) کیا ہے؟",
+   "answer_ur": "پاس ورڈز یا کارڈ کی تفصیلات چرانے کے لیے اصلی ہونے کا بہروپ بھرنے والی جعلی ای میلز یا سائٹس؛ بھیجنے والے کو چیک کر کے اور کبھی او ٹی پی شیئر نہ کر کے اس سے بچا جاتا ہے۔"
+  },
+  {
+   "rank": 23,
+   "question": "Do you have any questions for us?",
+   "times_asked": 3,
+   "panels_seen_in": 3,
+   "deck_ids": [
+    2,
+    14,
+    18
+   ],
+   "topic_guess": "Personal & HR",
+   "variants": [
+    "Do you have any questions for us?"
+   ],
+   "answer": "Ask one professional question, e.g., \"What IT subjects and grade levels will I be teaching, and what lab facilities are available?\"",
+   "question_ur": "کیا آپ کے پاس ہمارے لیے کوئی سوال ہے؟",
+   "answer_ur": "ایک پیشہ ورانہ سوال پوچھیں، مثلاً: \"میں کن آئی ٹی مضامین اور کن جماعتوں کو پڑھاؤں گا، اور لیب کی کیا سہولیات دستیاب ہیں؟\""
+  },
+  {
+   "rank": 24,
+   "question": "What is CPEC?",
+   "times_asked": 3,
+   "panels_seen_in": 3,
+   "deck_ids": [
+    3,
+    8,
+    16
+   ],
+   "topic_guess": "Pakistan Studies / GK / Current Affairs",
+   "variants": [
+    "What is CPEC?"
+   ],
+   "answer": "China–Pakistan Economic Corridor — road, rail, energy and Gwadar port projects linking Kashgar (China) to Gwadar.",
+   "question_ur": "سی پیک (CPEC) کیا ہے؟",
+   "answer_ur": "چین پاکستان اقتصادی راہداری — سڑک، ریل، توانائی اور گوادر بندرگاہ کے منصوبے جو کاشغر (چین) کو گوادر سے ملاتے ہیں۔"
+  },
+  {
+   "rank": 25,
+   "question": "What is an LMS?",
+   "times_asked": 3,
+   "panels_seen_in": 3,
+   "deck_ids": [
+    3,
+    7,
+    10
+   ],
+   "topic_guess": "Pedagogy & Teaching",
+   "variants": [
+    "What is an LMS?"
+   ],
+   "answer": "Learning Management System — software (e.g., Moodle, Google Classroom) to post lessons, homework and marks online.",
+   "question_ur": "ایل ایم ایس (LMS) کیا ہے؟",
+   "answer_ur": "لرننگ مینجمنٹ سسٹم — اسباق، ہوم ورک اور نمبرز آن لائن پوسٹ کرنے والا سافٹ ویئر (مثلاً موڈل، گوگل کلاس روم)۔"
+  },
+  {
+   "rank": 26,
+   "question": "What are the qualities of a good IT teacher?",
+   "times_asked": 3,
+   "panels_seen_in": 3,
+   "deck_ids": [
+    3,
+    7,
+    9
+   ],
+   "topic_guess": "Pedagogy & Teaching",
+   "variants": [
+    "What are the qualities of a good IT teacher?",
+    "What are the qualities of a good teacher?"
+   ],
+   "answer": "Subject command, clear explanation, live demonstration, patience with beginners, discipline in the lab, and up-to-date knowledge.",
+   "question_ur": "ایک اچھے آئی ٹی ٹیچر کی خوبیاں کیا ہیں؟",
+   "answer_ur": "مضمون پر عبور، واضح وضاحت، لائیو عملی مظاہرہ، نئے سیکھنے والوں کے ساتھ صبر، لیب میں نظم و ضبط، اور تازہ ترین علم۔"
+  },
+  {
+   "rank": 27,
+   "question": "What are the Arkan-e-Iman?",
+   "times_asked": 3,
+   "panels_seen_in": 3,
+   "deck_ids": [
+    4,
+    6,
+    11
+   ],
+   "topic_guess": "Islamiyat",
+   "variants": [
+    "What are the Arkan-e-Iman?"
+   ],
+   "answer": "Six: belief in Allah, His angels, His books, His messengers, the Day of Judgement, and qadr (divine decree), its good and evil.",
+   "question_ur": "ارکانِ ایمان کیا ہیں؟",
+   "answer_ur": "چھ: اللہ پر، اس کے فرشتوں پر، اس کی کتابوں پر، اس کے رسولوں پر، قیامت کے دن پر، اور اچھی و بری تقدیر پر ایمان لانا۔"
+  },
+  {
+   "rank": 28,
+   "question": "What is Iman-e-Mujmal?",
+   "times_asked": 3,
+   "panels_seen_in": 3,
+   "deck_ids": [
+    4,
+    6,
+    11
+   ],
+   "topic_guess": "Islamiyat",
+   "variants": [
+    "What is Iman-e-Mujmal?"
+   ],
+   "answer": "\"Amantu billahi kama huwa bi-asmaihi wa sifatihi, wa qabiltu jami' ahwkamihi\" — belief in Allah by His names and attributes, and acceptance of all His commands.",
+   "question_ur": "ایمانِ مجمل کیا ہے؟",
+   "answer_ur": "\"آمَنْتُ بِاللّٰہِ کَمَا ھُوَ بِاَسْمَائِہٖ وَصِفَاتِہٖ، وَقَبِلْتُ جَمِیْعَ اَحْکَامِہٖ\" — اللہ پر اس کے ناموں اور صفات کے ساتھ ایمان لانا، اور اس کے تمام احکام کو قبول کرنا۔"
+  },
+  {
+   "rank": 29,
+   "question": "What is Iman-e-Mufassal?",
+   "times_asked": 3,
+   "panels_seen_in": 3,
+   "deck_ids": [
+    4,
+    6,
+    11
+   ],
+   "topic_guess": "Islamiyat",
+   "variants": [
+    "What is Iman-e-Mufassal?"
+   ],
+   "answer": "\"Amantu billahi wa mala'ikatihi wa kutubihi wa rusulihi wal-yawm il-akhiri wal-qadri khairihi wa sharrihi min Allah ta'ala wal-ba'thi ba'd al-maut.\"",
+   "question_ur": "ایمانِ مفصل کیا ہے؟",
+   "answer_ur": "\"آمَنْتُ بِاللّٰہِ وَمَلٰئِکَتِہٖ وَکُتُبِہٖ وَرُسُلِہٖ وَالْیَوْمِ الْآخِرِ وَالْقَدْرِ خَیْرِہٖ وَشَرِّہٖ مِنَ اللّٰہِ تَعَالٰی وَالْبَعْثِ بَعْدَ الْمَوْتِ۔\""
+  },
+  {
+   "rank": 30,
+   "question": "What are the fara'iz of Hajj?",
+   "times_asked": 3,
+   "panels_seen_in": 3,
+   "deck_ids": [
+    4,
+    11,
+    13
+   ],
+   "topic_guess": "Islamiyat",
+   "variants": [
+    "What are the fara'iz of Hajj?"
+   ],
+   "answer": "Three: entering Ihram with niyyah, Wuquf at Arafat, and Tawaf al-Ifadah.",
+   "question_ur": "حج کے فرائض کیا ہیں؟",
+   "answer_ur": "تین: نیت کے ساتھ احرام باندھنا، وقوفِ عرفات، اور طوافِ افاضہ۔"
+  },
+  {
+   "rank": 31,
+   "question": "What are the wajibat of Hajj?",
+   "times_asked": 3,
+   "panels_seen_in": 3,
+   "deck_ids": [
+    4,
+    11,
+    13
+   ],
+   "topic_guess": "Islamiyat",
+   "variants": [
+    "What are the wajibat of Hajj?"
+   ],
+   "answer": "Sa'i between Safa and Marwah, staying at Muzdalifah, stoning the Jamarat, sacrificing an animal (for tamattu'/qiran), and Tahallul (shaving/cutting hair).",
+   "question_ur": "حج کے واجبات کیا ہیں؟",
+   "answer_ur": "صفا اور مروہ کے درمیان سعی، مزدلفہ میں قیام، جمرات کو کنکریاں مارنا (رمی)، قربانی کرنا (حجِ تمتع و قران کے لیے)، اور تحلل (حلق یا قصر کرانا)۔"
+  },
+  {
+   "rank": 32,
+   "question": "What is e-governance?",
+   "times_asked": 3,
+   "panels_seen_in": 3,
+   "deck_ids": [
+    5,
+    7,
+    14
+   ],
+   "topic_guess": "IT: Gov & Society",
+   "variants": [
+    "What is e-governance?"
+   ],
+   "answer": "Delivering government services online — applications, payments, records — to save time and reduce corruption.",
+   "question_ur": "ای گورننس (E-governance) کیا ہے؟",
+   "answer_ur": "وقت بچانے اور بدعنوانی کم کرنے کے لیے سرکاری خدمات آن لائن فراہم کرنا — درخواستیں، ادائیگیاں، ریکارڈز۔"
+  },
+  {
+   "rank": 33,
+   "question": "What is networking, and what are its types?",
+   "times_asked": 3,
+   "panels_seen_in": 3,
+   "deck_ids": [
+    6,
+    11,
+    16
+   ],
+   "topic_guess": "IT: Networking, Web & Internet",
+   "variants": [
+    "What is networking, and what are its types?"
+   ],
+   "answer": "Connecting computers to share data and devices. Types: LAN, MAN, WAN, plus PAN and WLAN; the Internet is the largest WAN.",
+   "question_ur": "نیٹ ورکنگ کیا ہے، اور اس کی اقسام کون سی ہیں؟",
+   "answer_ur": "ڈیٹا اور آلات شیئر کرنے کے لیے کمپیوٹرز کو آپس میں جوڑنا۔ اقسام: LAN، MAN، WAN، اس کے علاوہ PAN اور WLAN؛ انٹرنیٹ سب سے بڑا WAN ہے۔"
+  },
+  {
+   "rank": 34,
+   "question": "What is the difference between system software and application software?",
+   "times_asked": 3,
+   "panels_seen_in": 3,
+   "deck_ids": [
+    6,
+    9,
+    22
+   ],
+   "topic_guess": "IT: Software, Programming & Data",
+   "variants": [
+    "What is the difference between system software and application software?"
+   ],
+   "answer": "System software runs the computer (OS, drivers, utilities); application software does specific work (MS Word, Excel, browsers).",
+   "question_ur": "سسٹم سافٹ ویئر اور ایپلیکیشن سافٹ ویئر میں کیا فرق ہے؟",
+   "answer_ur": "سسٹم سافٹ ویئر کمپیوٹر کو چلاتا ہے (آپریٹنگ سسٹم، ڈرائیورز، یوٹیلیٹیز)؛ ایپلیکیشن سافٹ ویئر مخصوص کام کرتا ہے (ایم ایس ورڈ، ایکسل، براؤزرز)۔"
+  },
+  {
+   "rank": 35,
+   "question": "What is the difference between a bit and a byte?",
+   "times_asked": 3,
+   "panels_seen_in": 3,
+   "deck_ids": [
+    6,
+    16,
+    22
+   ],
+   "topic_guess": "IT: Hardware & Computer Basics",
+   "variants": [
+    "What is the difference between a bit and a byte?"
+   ],
+   "answer": "A bit is the smallest unit (0 or 1); a byte is 8 bits, used to represent one character.",
+   "question_ur": "بٹ (Bit) اور بائٹ (Byte) میں کیا فرق ہے؟",
+   "answer_ur": "بٹ سب سے چھوٹی اکائی ہے (0 یا 1)؛ بائٹ 8 بٹس کا ہوتا ہے، جو ایک حرف (character) کی نمائندگی کرنے کے لیے استعمال ہوتا ہے۔"
+  },
+  {
+   "rank": 36,
+   "question": "What is ransomware?",
+   "times_asked": 3,
+   "panels_seen_in": 3,
+   "deck_ids": [
+    7,
+    9,
+    18
+   ],
+   "topic_guess": "IT: Security & Cyber",
+   "variants": [
+    "What is ransomware?"
+   ],
+   "answer": "Malware that encrypts your files and demands money to unlock them; prevented by regular backups and updated antivirus.",
+   "question_ur": "رینسم ویئر (Ransomware) کیا ہے؟",
+   "answer_ur": "ایسا میلویئر جو آپ کی فائلوں کو انکرپٹ کر دیتا ہے اور انہیں کھولنے کے لیے رقم مانگتا ہے؛ باقاعدہ بیک اپ اور اپ ڈیٹ شدہ اینٹی وائرس سے اس سے بچا جاتا ہے۔"
+  },
+  {
+   "rank": 37,
+   "question": "What is the CPU?",
+   "times_asked": 3,
+   "panels_seen_in": 3,
+   "deck_ids": [
+    9,
+    11,
+    21
+   ],
+   "topic_guess": "IT: Hardware & Computer Basics",
+   "variants": [
+    "What does the CPU do?",
+    "What is the CPU, and what does it do?",
+    "What is the CPU?"
+   ],
+   "answer": "Central Processing Unit — the brain that executes instructions; it fetches, decodes, executes and stores results.",
+   "question_ur": "سی پی یو (CPU) کیا ہے؟",
+   "answer_ur": "سینٹرل پروسیسنگ یونٹ — ہدایات پر عمل کرنے والا دماغ؛ یہ ہدایات لاتا (fetch)، سمجھتا (decode)، عمل کرتا (execute) اور نتائج محفوظ کرتا ہے۔"
+  },
+  {
+   "rank": 38,
+   "question": "What is the difference between the Internet and the WWW?",
+   "times_asked": 3,
+   "panels_seen_in": 3,
+   "deck_ids": [
+    13,
+    19,
+    22
+   ],
+   "topic_guess": "IT: Networking, Web & Internet",
+   "variants": [
+    "What is the difference between the Internet and the WWW?"
+   ],
+   "answer": "The Internet is the network of networks (infrastructure); the World Wide Web is a service on it — web pages and links accessed through a browser, invented by Tim Berners-Lee in 1989.",
+   "question_ur": "انٹرنیٹ اور WWW میں کیا فرق ہے؟",
+   "answer_ur": "انٹرنیٹ نیٹ ورکس کا جال (بنیادی ڈھانچہ) ہے؛ ورلڈ وائیڈ ویب اس پر ایک سروس ہے — براؤزر کے ذریعے دیکھے جانے والے ویب صفحات اور لنکس، جسے ٹم برنرز لی نے 1989 میں ایجاد کیا۔"
+  },
+  {
+   "rank": 39,
+   "question": "What is the difference between LAN and WAN?",
+   "times_asked": 3,
+   "panels_seen_in": 3,
+   "deck_ids": [
+    13,
+    19,
+    22
+   ],
+   "topic_guess": "IT: Networking, Web & Internet",
+   "variants": [
+    "What is the difference between LAN and WAN?"
+   ],
+   "answer": "LAN covers a small area such as a school or office; WAN covers cities and countries. The Internet is the largest WAN; MAN sits between them for a city.",
+   "question_ur": "LAN اور WAN میں کیا فرق ہے؟",
+   "answer_ur": "LAN چھوٹے علاقے جیسے سکول یا دفتر کا احاطہ کرتا ہے؛ WAN شہروں اور ممالک کا احاطہ کرتا ہے۔ انٹرنیٹ سب سے بڑا WAN ہے؛ MAN شہر کے لیے ان کے درمیان آتا ہے۔"
+  },
+  {
+   "rank": 40,
+   "question": "What is pedagogy?",
+   "times_asked": 3,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    14,
+    20
+   ],
+   "topic_guess": "Pedagogy & Teaching",
+   "variants": [
+    "What is IT pedagogy?",
+    "What is pedagogy?"
+   ],
+   "answer": "Using technology purposefully in teaching: choosing digital tools that fit the topic and the class, rather than using a projector only for show.",
+   "question_ur": "پیڈاگوجی (Pedagogy) کیا ہے؟",
+   "answer_ur": "تدریس میں ٹیکنالوجی کا بامقصد استعمال: صرف دکھاوے کے لیے پروجیکٹر استعمال کرنے کے بجائے ایسے ڈیجیٹل ٹولز کا انتخاب کرنا جو موضوع اور کلاس کے مطابق ہوں۔"
+  },
+  {
+   "rank": 41,
+   "question": "What is open-source software?",
+   "times_asked": 3,
+   "panels_seen_in": 3,
+   "deck_ids": [
+    15,
+    18,
+    19
+   ],
+   "topic_guess": "IT: Software, Programming & Data",
+   "variants": [
+    "What is open source software?",
+    "What is open-source software?"
+   ],
+   "answer": "Software whose source code is free to view, modify and distribute — e.g., Linux, Firefox, LibreOffice, Python. Free for users and good for schools.",
+   "question_ur": "اوپن سورس سافٹ ویئر (Open-source software) کیا ہے؟",
+   "answer_ur": "ایسا سافٹ ویئر جس کا سورس کوڈ دیکھنے، تبدیل کرنے اور تقسیم کرنے کے لیے مفت ہے — مثلاً لینکس، فائر فاکس، لبرے آفس، پائتھن، ورڈپریس۔ صارفین کے لیے مفت اور سکولوں کے لیے اچھا ہے۔"
+  },
+  {
+   "rank": 42,
+   "question": "What is Tawheed?",
+   "times_asked": 3,
+   "panels_seen_in": 3,
+   "deck_ids": [
+    19,
+    20,
+    22
+   ],
+   "topic_guess": "Islamiyat",
+   "variants": [
+    "What is Tawheed?"
+   ],
+   "answer": "The oneness of Allah: He alone is the Creator and Sustainer, has no partner, son or equal, and only He is worthy of worship. Its three aspects: Rububiyyah, Uluhiyyah, Asma wa Sifat (Surah Ikhlas 112:1–4).",
+   "question_ur": "توحید کیا ہے؟",
+   "answer_ur": "اللہ کی وحدانیت: وہی اکیلا خالق اور پالنے والا ہے، اس کا کوئی شریک، بیٹا یا ہمسر نہیں، اور صرف وہی عبادت کے لائق ہے۔ اس کی تین اقسام: توحیدِ ربوبیت، توحیدِ الوہیت، توحیدِ اسما و صفات (سورۃ الاخلاص 112:1–4)۔"
+  },
+  {
+   "rank": 43,
+   "question": "Who founded Microsoft?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    1,
+    18
+   ],
+   "topic_guess": "Other",
+   "variants": [
+    "Who founded Microsoft?"
+   ],
+   "answer": "Bill Gates and Paul Allen, in 1975.",
+   "question_ur": "مائیکروسافٹ کی بنیاد کس نے رکھی؟",
+   "answer_ur": "بل گیٹس اور پال ایلن نے 1975 میں رکھی۔"
+  },
+  {
+   "rank": 44,
+   "question": "What is the smallest city in Pakistan?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    1,
+    11
+   ],
+   "topic_guess": "Pakistan Studies / GK / Current Affairs",
+   "variants": [
+    "What is the smallest city in Pakistan?"
+   ],
+   "answer": "Commonly cited: Ziarat (Balochistan) by area/population; Jhelum is also quoted in many texts. Say: \"Ziarat is generally cited as the smallest.\"",
+   "question_ur": "پاکستان کا سب سے چھوٹا شہر کون سا ہے؟",
+   "answer_ur": "عام طور پر رقبے اور آبادی کے لحاظ سے زیارت (بلوچستان) کا حوالہ دیا جاتا ہے؛ کئی کتابوں میں جہلم کا نام بھی آتا ہے۔ جواب دیں: \"عام طور پر زیارت کو سب سے چھوٹا شہر کہا جاتا ہے۔\""
+  },
+  {
+   "rank": 45,
+   "question": "What are the components of a computer?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    1,
+    11
+   ],
+   "topic_guess": "IT: Hardware & Computer Basics",
+   "variants": [
+    "What are the components of a computer?"
+   ],
+   "answer": "Input, CPU (ALU + control unit + registers), memory (RAM/ROM), storage, output — plus motherboard, power supply and buses.",
+   "question_ur": "کمپیوٹر کے اجزاء کون سے ہیں؟",
+   "answer_ur": "ان پٹ، سی پی یو (ALU + کنٹرول یونٹ + رجسٹرز)، میموری (RAM/ROM)، سٹوریج، آؤٹ پٹ — اس کے علاوہ مدر بورڈ، پاور سپلائی اور بسز۔"
+  },
+  {
+   "rank": 46,
+   "question": "Who invented the World Wide Web?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    1,
+    18
+   ],
+   "topic_guess": "Pakistan Studies / GK / Current Affairs",
+   "variants": [
+    "Who invented the World Wide Web?"
+   ],
+   "answer": "Sir Tim Berners-Lee, at CERN in 1989.",
+   "question_ur": "ورلڈ وائیڈ ویب (WWW) کس نے ایجاد کیا؟",
+   "answer_ur": "سر ٹم برنرز لی نے 1989 میں سرن (CERN) میں ایجاد کیا۔"
+  },
+  {
+   "rank": 47,
+   "question": "Who invented the computer mouse?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    1,
+    19
+   ],
+   "topic_guess": "IT: Hardware & Computer Basics",
+   "variants": [
+    "Who invented the computer mouse?"
+   ],
+   "answer": "Douglas Engelbart — demonstrated the first computer mouse in 1964 and patented it in 1967.",
+   "question_ur": "کمپیوٹر ماؤس کس نے ایجاد کیا؟",
+   "answer_ur": "ڈگلس اینگلبرٹ — انہوں نے 1964 میں پہلے کمپیوٹر ماؤس کا مظاہرہ کیا اور 1967 میں اس کا پیٹنٹ حاصل کیا۔"
+  },
+  {
+   "rank": 48,
+   "question": "When was Zakat made obligatory?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    1,
+    4
+   ],
+   "topic_guess": "Islamiyat",
+   "variants": [
+    "When was Zakat made obligatory?"
+   ],
+   "answer": "In 2 AH (after the Hijrah), when the system of collecting and distributing zakat was established in Madinah.",
+   "question_ur": "زکوٰۃ کب فرض ہوئی؟",
+   "answer_ur": "2 ہجری میں، ہجرت کے بعد، جب مدینہ منورہ میں زکوٰۃ جمع کرنے اور تقسیم کرنے کا نظام منظم کیا گیا۔"
+  },
+  {
+   "rank": 49,
+   "question": "What is a web browser? Give examples.",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    2,
+    9
+   ],
+   "topic_guess": "IT: Networking, Web & Internet",
+   "variants": [
+    "What is a web browser? Give examples."
+   ],
+   "answer": "Software used to open websites: Chrome, Firefox, Edge, Safari, Opera.",
+   "question_ur": "ویب براؤزر کیا ہے؟ مثالیں دیں۔",
+   "answer_ur": "ویب سائٹس کھولنے کے لیے استعمال ہونے والا سافٹ ویئر: کروم، فائر فاکس، ایج، سفاری، اوپیرا۔"
+  },
+  {
+   "rank": 50,
+   "question": "What is cybersecurity?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    2,
+    11
+   ],
+   "topic_guess": "IT: Security & Cyber",
+   "variants": [
+    "What is cybersecurity?"
+   ],
+   "answer": "Protecting computers, networks and data from theft, damage or unauthorised access — using passwords, antivirus, firewalls and updates.",
+   "question_ur": "سائبر سیکیورٹی کیا ہے؟",
+   "answer_ur": "کمپیوٹرز، نیٹ ورکس اور ڈیٹا کو چوری، نقصان یا غیر مجاز رسائی سے بچانا — پاس ورڈز، اینٹی وائرس، فائر والز اور اپ ڈیٹس کا استعمال کرتے ہوئے۔"
+  },
+  {
+   "rank": 51,
+   "question": "What is a computer virus?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    2,
+    9
+   ],
+   "topic_guess": "IT: Security & Cyber",
+   "variants": [
+    "What is a computer virus?"
+   ],
+   "answer": "A malicious program that copies itself and damages files or steals data. Protected against with antivirus software.",
+   "question_ur": "کمپیوٹر وائرس کیا ہے؟",
+   "answer_ur": "ایک نقصان دہ پروگرام جو اپنی نقول بناتا ہے اور فائلوں کو نقصان پہنچاتا ہے یا ڈیٹا چراتا ہے۔ اس سے اینٹی وائرس سافٹ ویئر کے ذریعے بچا جاتا ہے۔"
+  },
+  {
+   "rank": 52,
+   "question": "What is machine learning?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    2,
+    9
+   ],
+   "topic_guess": "IT: Software, Programming & Data",
+   "variants": [
+    "What is machine learning?"
+   ],
+   "answer": "A branch of AI where systems learn patterns from data instead of being explicitly programmed.",
+   "question_ur": "مشین لرننگ کیا ہے؟",
+   "answer_ur": "مصنوعی ذہانت کی ایک شاخ جہاں سسٹمز واضح طور پر پروگرام کیے جانے کے بجائے ڈیٹا سے پیٹرن سیکھتے ہیں۔"
+  },
+  {
+   "rank": 53,
+   "question": "What is a flowchart?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    2,
+    22
+   ],
+   "topic_guess": "IT: Software, Programming & Data",
+   "variants": [
+    "What is a flowchart?"
+   ],
+   "answer": "A diagram that shows the steps of a program or process using symbols (start/end, input, process, decision).",
+   "question_ur": "فلو چارٹ (Flowchart) کیا ہے؟",
+   "answer_ur": "ایک خاکہ جو علامتوں (آغاز/اختتام، ان پٹ، عمل، فیصلہ) کا استعمال کرتے ہوئے کسی پروگرام یا عمل کے مراحل کو ظاہر کرتا ہے۔"
+  },
+  {
+   "rank": 54,
+   "question": "Where do you see yourself in five years?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    2,
+    18
+   ],
+   "topic_guess": "Personal & HR",
+   "variants": [
+    "Where do you see yourself in five years?"
+   ],
+   "answer": "As a senior IT teacher who has helped students win competitions and has upgraded the school's computer lab.",
+   "question_ur": "آپ پانچ سال بعد خود کو کہاں دیکھتے ہیں؟",
+   "answer_ur": "ایک سینئر آئی ٹی ٹیچر کے طور پر جس نے طلبہ کو مقابلے جیتنے میں مدد دی ہو اور سکول کی کمپیوٹر لیب کو اپ گریڈ کیا ہو۔"
+  },
+  {
+   "rank": 55,
+   "question": "Who wrote the national anthem of Pakistan?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    3,
+    12
+   ],
+   "topic_guess": "Pakistan Studies / GK / Current Affairs",
+   "variants": [
+    "Who wrote the national anthem of Pakistan?"
+   ],
+   "answer": "Hafeez Jalandhari (words) and Ahmed G. Chagla (music), adopted 1954.",
+   "question_ur": "پاکستان کا قومی ترانہ کس نے لکھا؟",
+   "answer_ur": "حفیظ جالندھری (الفاظ) اور احمد جی چھاگلہ (موسیقی)، 1954 میں منظور ہوا۔"
+  },
+  {
+   "rank": 56,
+   "question": "What is the Ideology of Pakistan?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    3,
+    12
+   ],
+   "topic_guess": "Pakistan Studies / GK / Current Affairs",
+   "variants": [
+    "What is the Ideology of Pakistan?",
+    "What is the ideology of Pakistan?"
+   ],
+   "answer": "The Two-Nation Theory — Muslims and Hindus were two separate nations, so Muslims needed a separate homeland; based on Islamic principles.",
+   "question_ur": "نظریہ پاکستان کیا ہے؟",
+   "answer_ur": "دو قومی نظریہ — مسلمان اور ہندو دو الگ قومیں تھیں، اس لیے مسلمانوں کو اسلامی اصولوں پر مبنی ایک الگ وطن کی ضرورت تھی۔"
+  },
+  {
+   "rank": 57,
+   "question": "What is the Objective Resolution?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    3,
+    12
+   ],
+   "topic_guess": "Pakistan Studies / GK / Current Affairs",
+   "variants": [
+    "What is the Objective Resolution?"
+   ],
+   "answer": "The 1949 resolution that set the principles of Pakistan's constitution — sovereignty belongs to Allah, democracy, fundamental rights, and protection of minorities; now part of Article 2A of the 1973 Constitution.",
+   "question_ur": "قراردادِ مقاصد (Objective Resolution) کیا ہے؟",
+   "answer_ur": "1949 کی قرارداد جس نے پاکستان کے آئین کے اصول طے کیے — حاکمیتِ اعلیٰ اللہ کی ہے، جمہوریت، بنیادی حقوق، اور اقلیتوں کا تحفظ؛ اب یہ 1973 کے آئین کے آرٹیکل 2A کا حصہ ہے۔"
+  },
+  {
+   "rank": 58,
+   "question": "Which pass connects Pakistan and China?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    3,
+    8
+   ],
+   "topic_guess": "Pakistan Studies / GK / Current Affairs",
+   "variants": [
+    "Which pass connects Pakistan and China?"
+   ],
+   "answer": "Khunjerab Pass, on the Karakoram Highway.",
+   "question_ur": "کون سا درہ پاکستان اور چین کو ملاتا ہے؟",
+   "answer_ur": "درہ خنجراب، شاہراہِ قراقرم پر۔"
+  },
+  {
+   "rank": 59,
+   "question": "What is the total area of Pakistan?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    3,
+    12
+   ],
+   "topic_guess": "Pakistan Studies / GK / Current Affairs",
+   "variants": [
+    "What is the total area of Pakistan?"
+   ],
+   "answer": "About 881,913 km² including Kashmir territories (796,095 km² without).",
+   "question_ur": "پاکستان کا کل رقبہ کتنا ہے؟",
+   "answer_ur": "کشمیر کے علاقوں سمیت تقریباً 881,913 مربع کلومیٹر (ان کے بغیر 796,095 مربع کلومیٹر)۔"
+  },
+  {
+   "rank": 60,
+   "question": "What is the literacy rate of Pakistan?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    3,
+    8
+   ],
+   "topic_guess": "Pakistan Studies / GK / Current Affairs",
+   "variants": [
+    "What is the literacy rate of Pakistan?"
+   ],
+   "answer": "About 60–63% nationally; male around 73%, female around 52%, with Balochistan the lowest at about 43%.",
+   "question_ur": "پاکستان کی شرحِ خواندگی کتنی ہے؟",
+   "answer_ur": "قومی سطح پر تقریباً 60–63 فیصد؛ مرد تقریباً 73 فیصد، خواتین تقریباً 52 فیصد، جبکہ بلوچستان تقریباً 43 فیصد کے ساتھ سب سے کم ہے۔"
+  },
+  {
+   "rank": 61,
+   "question": "What is the difference between a teacher and a facilitator?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    3,
+    7
+   ],
+   "topic_guess": "Pedagogy & Teaching",
+   "variants": [
+    "What is the difference between a teacher and a facilitator?"
+   ],
+   "answer": "A teacher transfers knowledge; a facilitator guides students to discover it themselves — modern teaching blends both.",
+   "question_ur": "استاد (Teacher) اور سہولت کار (Facilitator) میں کیا فرق ہے؟",
+   "answer_ur": "استاد علم منتقل کرتا ہے؛ سہولت کار طلبہ کی رہنمائی کرتا ہے تاکہ وہ خود علم دریافت کریں — جدید تدریس دونوں کا امتزاج ہے۔"
+  },
+  {
+   "rank": 62,
+   "question": "What are the masarif of Zakat?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    4,
+    12
+   ],
+   "topic_guess": "Islamiyat",
+   "variants": [
+    "What are the masarif of Zakat?"
+   ],
+   "answer": "Eight categories from Surah At-Tawbah 9:60: the poor, the needy, administrators, those whose hearts are reconciled, freeing captives, debtors, in the way of Allah, and stranded travellers.",
+   "question_ur": "زکوٰۃ کے مصارف کیا ہیں؟",
+   "answer_ur": "سورۃ التوبہ 9:60 میں بیان کردہ آٹھ اقسام: فقراء، مساکین، عاملین، مؤلفۃ القلوب، رقاب (غلاموں کی آزادی)، غارمین (قرض دار)، فی سبیل اللہ، ابن السبیل (مسافر)۔"
+  },
+  {
+   "rank": 63,
+   "question": "What is the longest and shortest surah?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    4,
+    12
+   ],
+   "topic_guess": "Islamiyat",
+   "variants": [
+    "What is the longest and shortest surah?"
+   ],
+   "answer": "Longest: Surah Al-Baqarah (286 verses). Shortest: Surah Al-Kausar (3 verses).",
+   "question_ur": "سب سے طویل اور سب سے مختصر سورت کون سی ہے؟",
+   "answer_ur": "سب سے طویل: سورۃ البقرہ (286 آیات)۔ سب سے مختصر: سورۃ الکوثر (3 آیات)۔"
+  },
+  {
+   "rank": 64,
+   "question": "Who accompanied the Prophet ﷺ on the Hijrah?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    4,
+    22
+   ],
+   "topic_guess": "Islamiyat",
+   "variants": [
+    "Who accompanied the Prophet ﷺ on the Hijrah?"
+   ],
+   "answer": "Hazrat Abu Bakr (RA) — together they hid in the cave of Thawr before travelling to Madinah.",
+   "question_ur": "ہجرت کے سفر میں نبی کریم ﷺ کے ساتھ کون تھے؟",
+   "answer_ur": "حضرت ابوبکر رضی اللہ عنہ — دونوں مدینہ روانہ ہونے سے پہلے غارِ ثور میں چھپے رہے۔"
+  },
+  {
+   "rank": 65,
+   "question": "What is the meaning of Islam?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    4,
+    17
+   ],
+   "topic_guess": "Islamiyat",
+   "variants": [
+    "What is the meaning of \"Islam\"?",
+    "What is the meaning of Islam?"
+   ],
+   "answer": "Submission to Allah and peace; its root (s-l-m) means peace and safety — so a Muslim is one who submits to Allah and brings peace.",
+   "question_ur": "اسلام کے کیا معنی ہیں؟",
+   "answer_ur": "اللہ کے آگے سرِ تسلیم خم کرنا اور امن؛ اس کا مادہ (س-ل-م) امن اور سلامتی کے معنی رکھتا ہے — پس مسلمان وہ ہے جو اللہ کے آگے جھک جائے اور امن لائے۔"
+  },
+  {
+   "rank": 66,
+   "question": "What is the national animal, bird and flower of Pakistan?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    5,
+    10
+   ],
+   "topic_guess": "Pakistan Studies / GK / Current Affairs",
+   "variants": [
+    "What is the national animal, bird and flower of Pakistan?"
+   ],
+   "answer": "Animal: markhor; bird: chukar partridge; flower: jasmine.",
+   "question_ur": "پاکستان کا قومی جانور، پرندہ اور پھول کون سا ہے؟",
+   "answer_ur": "جانور: مارخور؛ پرندہ: چکور؛ پھول: چنبیلی (یاسمین)۔"
+  },
+  {
+   "rank": 67,
+   "question": "What is the national game of Pakistan?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    5,
+    16
+   ],
+   "topic_guess": "Pakistan Studies / GK / Current Affairs",
+   "variants": [
+    "What is the national game of Pakistan?"
+   ],
+   "answer": "Field hockey.",
+   "question_ur": "پاکستان کا قومی کھیل کون سا ہے؟",
+   "answer_ur": "فیلڈ ہاکی۔"
+  },
+  {
+   "rank": 68,
+   "question": "What is remote sensing?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    5,
+    15
+   ],
+   "topic_guess": "Pakistan Studies / GK / Current Affairs",
+   "variants": [
+    "What is remote sensing?"
+   ],
+   "answer": "Gathering information about the Earth from satellites or aircraft without physical contact — used for agriculture, disasters and defence.",
+   "question_ur": "ریموٹ سینسنگ کیا ہے؟",
+   "answer_ur": "بغیر جسمانی رابطے کے سیٹلائٹس یا طیاروں سے زمین کے بارے میں معلومات اکٹھا کرنا — زراعت، آفات اور دفاع کے لیے استعمال ہوتا ہے۔"
+  },
+  {
+   "rank": 69,
+   "question": "What is encryption?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    5,
+    18
+   ],
+   "topic_guess": "IT: Security & Cyber",
+   "variants": [
+    "What is encryption?"
+   ],
+   "answer": "Converting data into a secret code so only someone with the key can read it — used in banking apps and messaging.",
+   "question_ur": "انکرپشن (Encryption) کیا ہے؟",
+   "answer_ur": "ڈیٹا کو خفیہ کوڈ میں تبدیل کرنا تاکہ صرف چابی رکھنے والا شخص ہی اسے پڑھ سکے — بینکنگ ایپس اور میسجنگ میں استعمال ہوتا ہے۔"
+  },
+  {
+   "rank": 70,
+   "question": "Tell us about your family background.",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    6,
+    11
+   ],
+   "topic_guess": "Personal & HR",
+   "variants": [
+    "Tell us about your family background."
+   ],
+   "answer": "Father's work, family values, number of siblings, and that the family supports education. Keep it to 3–4 sentences.",
+   "question_ur": "اپنے خاندانی پس منظر کے بارے میں بتائیں۔",
+   "answer_ur": "والد کا پیشہ، خاندانی اقدار، بہن بھائیوں کی تعداد، اور یہ کہ خاندان تعلیم کی حمایت کرتا ہے۔ اسے 3 سے 4 جملوں تک محدود رکھیں۔"
+  },
+  {
+   "rank": 71,
+   "question": "What does your father do?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    6,
+    10
+   ],
+   "topic_guess": "Personal & HR",
+   "variants": [
+    "What does your father do?"
+   ],
+   "answer": "Answer plainly (e.g., government servant / teacher / businessman / farmer) and add one line about the values he taught you.",
+   "question_ur": "آپ کے والد کیا کرتے ہیں؟",
+   "answer_ur": "سادگی سے جواب دیں (مثلاً: سرکاری ملازم / استاد / کاروباری شخصیت / کسان) اور ان اقدار کے بارے میں ایک جملہ شامل کریں جو انہوں نے آپ کو سکھائیں۔"
+  },
+  {
+   "rank": 72,
+   "question": "Which tribe do you belong to?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    6,
+    10
+   ],
+   "topic_guess": "Personal & HR",
+   "variants": [
+    "Which tribe do you belong to?"
+   ],
+   "answer": "State your own tribe (e.g., a Baloch tribe of Khuzdar). Do not exaggerate; the panel already knows the area.",
+   "question_ur": "آپ کس قبیلے سے تعلق رکھتے ہیں؟",
+   "answer_ur": "اپنے قبیلے کا نام بتائیں (مثلاً خضدار کا ایک بلوچ قبیلہ)۔ مبالغہ آرائی نہ کریں؛ پینل پہلے ہی اس علاقے کو جانتا ہے۔"
+  },
+  {
+   "rank": 73,
+   "question": "What is WordPress?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    6,
+    11
+   ],
+   "topic_guess": "IT: Networking, Web & Internet",
+   "variants": [
+    "What is WordPress?"
+   ],
+   "answer": "A free, open-source content management system (CMS) created by Matt Mullenweg and Mike Little in 2003; it runs on PHP and MySQL and powers about 43% of websites.",
+   "question_ur": "ورڈپریس (WordPress) کیا ہے؟",
+   "answer_ur": "ایک مفت، اوپن سورس مواد کے انتظام کا نظام (CMS) جسے میٹ مولین ویگ اور مائیک لٹل نے 2003 میں بنایا؛ یہ PHP اور MySQL پر چلتا ہے اور تقریباً 43 فیصد ویب سائٹس اس پر بنی ہیں۔"
+  },
+  {
+   "rank": 74,
+   "question": "How does a router work?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    6,
+    11
+   ],
+   "topic_guess": "IT: Networking, Web & Internet",
+   "variants": [
+    "How does a router work?"
+   ],
+   "answer": "It connects two or more networks, assigns IP addresses (DHCP), and forwards data packets along the best path. In a school lab, one router shares one internet connection with all computers.",
+   "question_ur": "راؤٹر (Router) کیسے کام کرتا ہے؟",
+   "answer_ur": "یہ دو یا دو سے زیادہ نیٹ ورکس کو جوڑتا ہے، آئی پی ایڈریس تفویض کرتا ہے (DHCP)، اور بہترین راستے سے ڈیٹا پیکٹس آگے بھیجتا ہے۔ سکول کی لیب میں، ایک راؤٹر تمام کمپیوٹرز کے ساتھ ایک انٹرنیٹ کنکشن شیئر کرتا ہے۔"
+  },
+  {
+   "rank": 75,
+   "question": "On which prophet was the Injil revealed?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    6,
+    12
+   ],
+   "topic_guess": "Islamiyat",
+   "variants": [
+    "On which prophet was the Injil revealed?"
+   ],
+   "answer": "Hazrat Isa (Jesus), peace be upon him.",
+   "question_ur": "انجیل کس نبی پر نازل ہوئی؟",
+   "answer_ur": "حضرت عیسیٰ علیہ السلام پر۔"
+  },
+  {
+   "rank": 76,
+   "question": "What is the literacy rate of Balochistan?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    7,
+    13
+   ],
+   "topic_guess": "Pakistan Studies / GK / Current Affairs",
+   "variants": [
+    "What is the literacy rate of Balochistan?"
+   ],
+   "answer": "Around 41–42% overall — male higher, female lower; it is the lowest among the provinces.",
+   "question_ur": "بلوچستان کی شرحِ خواندگی کتنی ہے؟",
+   "answer_ur": "مجموعی طور پر تقریباً 43 فیصد، تمام صوبوں میں سب سے کم، جس میں دیہی علاقوں اور خواتین میں نمایاں فرق ہے۔"
+  },
+  {
+   "rank": 77,
+   "question": "What is Reko Diq?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    7,
+    8
+   ],
+   "topic_guess": "Pakistan Studies / GK / Current Affairs",
+   "variants": [
+    "What is Reko Diq?"
+   ],
+   "answer": "A large copper and gold deposit in Chagai, Balochistan — one of the world's biggest undeveloped copper-gold resources.",
+   "question_ur": "ریکو ڈک (Reko Diq) کیا ہے؟",
+   "answer_ur": "چاغی، بلوچستان میں تانبے اور سونے کا ایک بہت بڑا ذخیرہ — دنیا کے سب سے بڑے غیر ترقی یافتہ تانبے اور سونے کے ذخائر میں سے ایک۔"
+  },
+  {
+   "rank": 78,
+   "question": "What is the difference between http and https?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    7,
+    22
+   ],
+   "topic_guess": "IT: Networking, Web & Internet",
+   "variants": [
+    "What is the difference between HTTP and HTTPS?",
+    "What is the difference between http and https?"
+   ],
+   "answer": "HTTPS is the secure version of HTTP that encrypts data between the browser and the server, shown by a padlock.",
+   "question_ur": "http اور https میں کیا فرق ہے؟",
+   "answer_ur": "HTTPS، HTTP کا محفوظ ورژن ہے جو براؤزر اور سرور کے درمیان ڈیٹا کو انکرپٹ کرتا ہے، جسے تالے کے نشان (padlock) سے ظاہر کیا جاتا ہے۔"
+  },
+  {
+   "rank": 79,
+   "question": "What is two-factor authentication (2FA)?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    7,
+    18
+   ],
+   "topic_guess": "IT: Security & Cyber",
+   "variants": [
+    "What is two-factor authentication (2FA)?"
+   ],
+   "answer": "Logging in with something you know (password) plus something you have (OTP or phone) — much safer than a password alone.",
+   "question_ur": "ٹو فیکٹر آتھنٹیکیشن (2FA) کیا ہے؟",
+   "answer_ur": "کسی ایسی چیز کے ساتھ لاگ ان کرنا جو آپ جانتے ہیں (پاس ورڈ) اور اس کے ساتھ کوئی ایسی چیز جو آپ کے پاس ہے (OTP یا فون) — صرف پاس ورڈ کے مقابلے میں بہت زیادہ محفوظ۔"
+  },
+  {
+   "rank": 80,
+   "question": "What is technology pedagogy?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    8,
+    20
+   ],
+   "topic_guess": "Pedagogy & Teaching",
+   "variants": [
+    "How did you explain “technology pedagogy”?",
+    "What is technology pedagogy?"
+   ],
+   "answer": "Using technology purposefully in teaching: combining subject knowledge, teaching method and digital tools so that learning improves — not just using a projector for show.",
+   "question_ur": "ٹیکنالوجی پیڈاگوجی (Technology pedagogy) کیا ہے؟",
+   "answer_ur": "تدریس میں ٹیکنالوجی کا بامقصد استعمال: مضمون کے علم، تدریسی طریقہ کار اور ڈیجیٹل ٹولز کو اس طرح جوڑنا کہ سیکھنے کا عمل بہتر ہو — نہ کہ صرف دکھاوے کے لیے پروجیکٹر استعمال کرنا۔"
+  },
+  {
+   "rank": 81,
+   "question": "Explain the TPACK framework.",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    8,
+    14
+   ],
+   "topic_guess": "Pedagogy & Teaching",
+   "variants": [
+    "Explain the TPACK framework."
+   ],
+   "answer": "Technological Pedagogical Content Knowledge (Mishra & Koehler, 2006): a teacher needs content knowledge, pedagogical knowledge and technological knowledge, and must blend all three in the classroom.",
+   "question_ur": "ٹی پیک (TPACK) فریم ورک کی وضاحت کریں۔",
+   "answer_ur": "ٹیکنالوجیکل پیڈاگوجیکل کنٹینٹ نالج (مشرہ اور کوہلر، 2006): استاد کو مواد کا علم، تدریسی طریقہ کار کا علم اور ٹیکنالوجی کا علم درکار ہوتا ہے، اور اسے کمرہ جماعت میں ان تینوں کو یکجا کرنا چاہیے۔"
+  },
+  {
+   "rank": 82,
+   "question": "Explain the SAMR model.",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    8,
+    14
+   ],
+   "topic_guess": "Pedagogy & Teaching",
+   "variants": [
+    "Explain the SAMR model."
+   ],
+   "answer": "Four levels of technology use (Puentedura): Substitution, Augmentation, Modification, Redefinition — from replacing a tool to creating learning that was impossible without technology.",
+   "question_ur": "سیمر (SAMR) ماڈل کی وضاحت کریں۔",
+   "answer_ur": "ٹیکنالوجی کے استعمال کی چار سطحیں (پوینٹیڈورا): متبادل (Substitution)، اضافہ (Augmentation)، ترمیم (Modification)، ازسرِ نو تعریف (Redefinition) — کسی ٹول کو بدلنے سے لے کر ایسی تعلیم تخلیق کرنے تک جو ٹیکنالوجی کے بغیر ناممکن تھی۔"
+  },
+  {
+   "rank": 83,
+   "question": "What are the steps of a flipped lesson?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    8,
+    14
+   ],
+   "topic_guess": "Pedagogy & Teaching",
+   "variants": [
+    "What are the steps of a flipped lesson?"
+   ],
+   "answer": "Set one objective → give short pre-class content with 2–3 questions → check with a 3-question quiz at the start → in-class activity (practice, group work) → exit ticket.",
+   "question_ur": "فلپڈ لیسن (Flipped lesson) کے مراحل کیا ہیں؟",
+   "answer_ur": "ایک مقصد طے کریں ← 2–3 سوالات کے ساتھ مختصر پری کلاس مواد دیں ← آغاز میں 3 سوالات پر مشتمل کوئز لیں ← کلاس کے اندر سرگرمی (مشق، گروپ ورک) ← ایگزٹ ٹکٹ (اختتامی جائزہ)۔"
+  },
+  {
+   "rank": 84,
+   "question": "What is the drawback of a flipped classroom?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    8,
+    14
+   ],
+   "topic_guess": "Pedagogy & Teaching",
+   "variants": [
+    "What is the drawback of a flipped classroom?"
+   ],
+   "answer": "Students without internet or a device cannot prepare — so the school must provide offline material or lab time.",
+   "question_ur": "فلپڈ کلاس روم کا کیا نقصان ہے؟",
+   "answer_ur": "انٹرنیٹ یا ڈیوائس کے بغیر طلبہ تیاری نہیں کر سکتے — اس لیے سکول کو آف لائن مواد یا لیب کا وقت فراہم کرنا چاہیے۔"
+  },
+  {
+   "rank": 85,
+   "question": "What is the longest river of Pakistan?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    8,
+    12
+   ],
+   "topic_guess": "Pakistan Studies / GK / Current Affairs",
+   "variants": [
+    "What is the longest river of Pakistan?",
+    "Which is the longest river of Pakistan?"
+   ],
+   "answer": "The Indus, about 3,180 km, flowing from Tibet through Gilgit-Baltistan and the whole length of Pakistan to the Arabian Sea.",
+   "question_ur": "پاکستان کا سب سے طویل دریا کون سا ہے؟",
+   "answer_ur": "دریائے سندھ، تقریباً 3,180 کلومیٹر، جو تبت سے نکل کر گلگت بلتستان اور پورے پاکستان کی لمبائی میں بہتا ہوا بحیرہ عرب میں گرتا ہے۔"
+  },
+  {
+   "rank": 86,
+   "question": "What is the coastline length of Pakistan?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    8,
+    11
+   ],
+   "topic_guess": "Pakistan Studies / GK / Current Affairs",
+   "variants": [
+    "What is the coastline length of Pakistan?"
+   ],
+   "answer": "1,046 km along the Arabian Sea.",
+   "question_ur": "پاکستان کی ساحلی پٹی کی لمبائی کتنی ہے؟",
+   "answer_ur": "بحیرہ عرب کے ساتھ 1,046 کلومیٹر۔"
+  },
+  {
+   "rank": 87,
+   "question": "Name the largest province by area and the smallest by population.",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    8,
+    12
+   ],
+   "topic_guess": "Pakistan Studies / GK / Current Affairs",
+   "variants": [
+    "Name the largest province by area and the smallest by population.",
+    "Which is the largest province by area and the smallest by population?"
+   ],
+   "answer": "Balochistan is the largest by area and the smallest by population.",
+   "question_ur": "رقبے کے لحاظ سے سب سے بڑے اور آبادی کے لحاظ سے سب سے چھوٹے صوبے کا نام بتائیں۔",
+   "answer_ur": "بلوچستان رقبے کے لحاظ سے سب سے بڑا اور آبادی کے لحاظ سے سب سے چھوٹا صوبہ ہے۔"
+  },
+  {
+   "rank": 88,
+   "question": "What is hardware?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    9,
+    22
+   ],
+   "topic_guess": "IT: Hardware & Computer Basics",
+   "variants": [
+    "What is hardware?"
+   ],
+   "answer": "The physical parts of a computer you can touch: CPU, motherboard, RAM, hard disk, monitor, keyboard, mouse, printer.",
+   "question_ur": "ہارڈویئر کیا ہے؟",
+   "answer_ur": "کمپیوٹر کے وہ ظاہری حصے جنہیں آپ چھو سکتے ہیں: سی پی یو، مدر بورڈ، ریم، ہارڈ ڈسک، مانیٹر، کی بورڈ، ماؤس، پرنٹر۔"
+  },
+  {
+   "rank": 89,
+   "question": "What is software?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    9,
+    22
+   ],
+   "topic_guess": "IT: Software, Programming & Data",
+   "variants": [
+    "What is software?"
+   ],
+   "answer": "The programs and instructions that tell the hardware what to do — e.g., Windows, MS Office, browsers.",
+   "question_ur": "سافٹ ویئر کیا ہے؟",
+   "answer_ur": "وہ پروگرام اور ہدایات جو ہارڈویئر کو بتاتے ہیں کہ کیا کرنا ہے — مثلاً ونڈوز، ایم ایس آفس، براؤزرز۔"
+  },
+  {
+   "rank": 90,
+   "question": "What is the difference between SSD and HDD?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    9,
+    22
+   ],
+   "topic_guess": "IT: Hardware & Computer Basics",
+   "variants": [
+    "What is the difference between SSD and HDD?"
+   ],
+   "answer": "HDD stores data on spinning magnetic disks with a moving head — cheaper, slower, more fragile. SSD uses flash memory with no moving parts — faster, quieter, more durable, but costlier.",
+   "question_ur": "ایس ایس ڈی (SSD) اور ایچ ڈی ڈی (HDD) میں کیا فرق ہے؟",
+   "answer_ur": "HDD گھومنے والی مقناطیسی ڈسکس اور متحرک ہیڈ پر ڈیٹا محفوظ کرتی ہے — سستی، سست، زیادہ نازک۔ SSD فلیش میموری استعمال کرتی ہے جس میں کوئی متحرک پرزہ نہیں ہوتا — تیز، خاموش، زیادہ پائیدار، لیکن مہنگی۔"
+  },
+  {
+   "rank": 91,
+   "question": "What is a motherboard?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    9,
+    22
+   ],
+   "topic_guess": "IT: Hardware & Computer Basics",
+   "variants": [
+    "What is a motherboard?"
+   ],
+   "answer": "The main circuit board that connects the CPU, RAM, storage, ports and other components.",
+   "question_ur": "مدر بورڈ کیا ہے؟",
+   "answer_ur": "مین سرکٹ بورڈ جو سی پی یو، ریم، سٹوریج، پورٹس اور دیگر اجزاء کو آپس میں جوڑتا ہے۔"
+  },
+  {
+   "rank": 92,
+   "question": "What is an operating system?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    9,
+    19
+   ],
+   "topic_guess": "IT: Software, Programming & Data",
+   "variants": [
+    "What is an operating system?"
+   ],
+   "answer": "System software that manages hardware and runs applications. Examples: Windows, macOS, Linux, Android, iOS.",
+   "question_ur": "آپریٹنگ سسٹم کیا ہے؟",
+   "answer_ur": "سسٹم سافٹ ویئر جو ہارڈویئر کا انتظام کرتا ہے اور ایپلیکیشنز چلاتا ہے۔ مثالیں: ونڈوز، میک او ایس، لینکس، اینڈرائیڈ، آئی او ایس۔"
+  },
+  {
+   "rank": 93,
+   "question": "What is cyber crime?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    9,
+    15
+   ],
+   "topic_guess": "IT: Security & Cyber",
+   "variants": [
+    "What is cyber crime?"
+   ],
+   "answer": "Illegal activity using computers or the internet — hacking, fraud, identity theft, online defamation; in Pakistan covered by PECA 2016 and enforced by the FIA.",
+   "question_ur": "سائبر کرائم کیا ہے؟",
+   "answer_ur": "کمپیوٹرز یا انٹرنیٹ کا استعمال کرتے ہوئے غیر قانونی سرگرمی — ہیکنگ، فراڈ، شناخت کی چوری، آن لائن ہتکِ عزت؛ پاکستان میں یہ PECA 2016 کے تحت آتا ہے اور FIA اس کا نفاذ کرتی ہے۔"
+  },
+  {
+   "rank": 94,
+   "question": "What is hacking?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    9,
+    18
+   ],
+   "topic_guess": "IT: Security & Cyber",
+   "variants": [
+    "What is hacking?"
+   ],
+   "answer": "Gaining unauthorised access to a computer or account; done for good by ethical hackers (with permission) and illegally by black-hat hackers.",
+   "question_ur": "ہیکنگ کیا ہے؟",
+   "answer_ur": "کسی کمپیوٹر یا اکاؤنٹ تک غیر مجاز رسائی حاصل کرنا؛ ایتھیکل ہیکرز (اجازت کے ساتھ) اچھے مقصد کے لیے کرتے ہیں اور بلیک ہیٹ ہیکرز غیر قانونی طور پر۔"
+  },
+  {
+   "rank": 95,
+   "question": "What is ChatGPT?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    9,
+    15
+   ],
+   "topic_guess": "IT: Networking, Web & Internet",
+   "variants": [
+    "What is ChatGPT?"
+   ],
+   "answer": "An AI chatbot by OpenAI that generates human-like text; useful for lesson ideas and explanations, but its answers must be checked because it can be wrong.",
+   "question_ur": "چیٹ جی پی ٹی (ChatGPT) کیا ہے؟",
+   "answer_ur": "اوپن اے آئی کا ایک مصنوعی ذہانت چیٹ بوٹ جو انسانوں جیسا متن تخلیق کرتا ہے؛ سبق کے آئیڈیاز اور وضاحت کے لیے مفید ہے، لیکن اس کے جوابات کی جانچ کرنی چاہیے کیونکہ یہ غلط ہو سکتے ہیں۔"
+  },
+  {
+   "rank": 96,
+   "question": "What is the role of an IT teacher?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    9,
+    19
+   ],
+   "topic_guess": "Pedagogy & Teaching",
+   "variants": [
+    "What is the role of an IT teacher?"
+   ],
+   "answer": "To teach computer skills, prepare practical lessons, maintain the lab, guide safe and ethical use, and keep students updated with technology.",
+   "question_ur": "آئی ٹی ٹیچر کا کیا کردار ہے؟",
+   "answer_ur": "کمپیوٹر کی مہارتیں سکھانا، عملی اسباق تیار کرنا، لیب کا انتظام کرنا، محفوظ اور اخلاقی استعمال کی رہنمائی کرنا، اور طلبہ کو ٹیکنالوجی سے باخبر رکھنا۔"
+  },
+  {
+   "rank": 97,
+   "question": "What is the meaning of your name, Aimal?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    9,
+    10
+   ],
+   "topic_guess": "Personal & HR",
+   "variants": [
+    "What is the meaning of the name \"Aimal\"?",
+    "What is the meaning of your name, Aimal?"
+   ],
+   "answer": "Aimal is an Arabic/Urdu name meaning \"hope\" or \"aspiration\" — a good answer is \"my name means hope, and it reminds me to keep working toward my goals.\"",
+   "question_ur": "آپ کے نام \"ایمل\" کے کیا معنی ہیں؟",
+   "answer_ur": "ایمل ایک عربی/اردو نام ہے جس کے معنی \"امید\" یا \"آرزو/تمنا\" ہیں — ایک اچھا جواب یہ ہے کہ \"میرے نام کے معنی امید ہیں، اور یہ مجھے اپنے مقاصد کے لیے جدوجہد جاری رکھنے کی یاد دلاتا ہے\"۔"
+  },
+  {
+   "rank": 98,
+   "question": "What is an antivirus?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    10,
+    21
+   ],
+   "topic_guess": "IT: Security & Cyber",
+   "variants": [
+    "What does antivirus do?",
+    "What is an antivirus?"
+   ],
+   "answer": "Software that detects, blocks and removes malware — e.g., Windows Defender, Kaspersky, Avast.",
+   "question_ur": "اینٹی وائرس کیا ہے؟",
+   "answer_ur": "ایسا سافٹ ویئر جو میلویئر کا پتہ لگاتا ہے، اسے روکتا ہے اور ختم کرتا ہے — مثلاً ونڈوز ڈیفنڈر، کیسپرسکی، ایواسٹ۔"
+  },
+  {
+   "rank": 99,
+   "question": "What is your father's occupation?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    11,
+    18
+   ],
+   "topic_guess": "Personal & HR",
+   "variants": [
+    "What is your father's occupation?"
+   ],
+   "answer": "Answer plainly (e.g., government servant / teacher / businessman) and add one line about what you learned from him.",
+   "question_ur": "آپ کے والد کا پیشہ کیا ہے؟",
+   "answer_ur": "سادگی سے جواب دیں (مثلاً: سرکاری ملازم / استاد / کاروباری شخصیت) اور یہ شامل کریں کہ آپ نے ان سے کیا سیکھا۔"
+  },
+  {
+   "rank": 100,
+   "question": "Explain Hajj in detail.",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    11,
+    13
+   ],
+   "topic_guess": "Islamiyat",
+   "variants": [
+    "Explain Hajj in detail."
+   ],
+   "answer": "The fifth pillar of Islam: a pilgrimage to Makkah in Dhul-Hijjah, performed once in a lifetime by those who can afford it. It includes Ihram, Tawaf around the Ka'bah, Sa'i between Safa and Marwah, Wuquf at Arafat on 9 Dhul-Hijjah, Muzdalifah, stoning the Jamarat, sacrifice, and Tahallul.",
+   "question_ur": "حج کی تفصیل سے وضاحت کریں۔",
+   "answer_ur": "اسلام کا پانچواں رکن: ذوالحجہ میں مکہ مکرمہ کی زیارت، جو استطاعت رکھنے والوں پر زندگی میں ایک بار فرض ہے۔ اس میں احرام، طوافِ کعبہ، صفا و مروہ کے درمیان سعی، 9 ذوالحجہ کو وقوفِ عرفات، مزدلفہ، رمی جمرات، قربانی، اور تحلل شامل ہیں۔"
+  },
+  {
+   "rank": 101,
+   "question": "What is Ihram?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    11,
+    13
+   ],
+   "topic_guess": "Other",
+   "variants": [
+    "What is Ihram?"
+   ],
+   "answer": "The sacred state of Hajj/Umrah — two white unstitched cloths for men, modest dress for women, entered at the Miqat after niyyah and talbiyah.",
+   "question_ur": "احرام کیا ہے؟",
+   "answer_ur": "حج/عمرہ کی مقدس حالت: مردوں کے لیے دو سفید ان سلے کپڑے، خواتین کے لیے باوقار لباس، جو میقات سے نیت اور تلبیہ کے ساتھ شروع ہوتا ہے۔"
+  },
+  {
+   "rank": 102,
+   "question": "What is a primary key?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    11,
+    22
+   ],
+   "topic_guess": "IT: Software, Programming & Data",
+   "variants": [
+    "What is a primary key?"
+   ],
+   "answer": "A field that uniquely identifies each record in a table, e.g., a student's roll number or CNIC.",
+   "question_ur": "پرائمری کی (Primary key) کیا ہے؟",
+   "answer_ur": "ایک ایسی فیلڈ جو ٹیبل میں ہر ریکارڈ کی منفرد شناخت کرتی ہے، مثلاً طالب علم کا رول نمبر یا شناختی کارڈ نمبر۔"
+  },
+  {
+   "rank": 103,
+   "question": "What is the Strait of Hormuz?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    11,
+    17
+   ],
+   "topic_guess": "Pakistan Studies / GK / Current Affairs",
+   "variants": [
+    "What is the Strait of Hormuz?"
+   ],
+   "answer": "A narrow strait between Iran and Oman linking the Persian Gulf to the Gulf of Oman; roughly a fifth of the world's oil passes through it, making it the most important energy chokepoint.",
+   "question_ur": "آبنائے ہرمز کیا ہے؟",
+   "answer_ur": "ایران اور عمان کے درمیان ایک تنگ آبنائے جو خلیج فارس کو خلیج عمان سے ملاتی ہے؛ دنیا کا تقریباً پانچواں حصہ تیل یہاں سے گزرتا ہے، جس سے یہ توانائی کی سب سے اہم گزرگاہ بن جاتی ہے۔"
+  },
+  {
+   "rank": 104,
+   "question": "When was Roza made obligatory?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    12,
+    15
+   ],
+   "topic_guess": "Islamiyat",
+   "variants": [
+    "When was Roza made obligatory?"
+   ],
+   "answer": "In 2 AH, in the month of Sha'ban/Ramadan, after the Hijrah.",
+   "question_ur": "روزہ کب فرض ہوا؟",
+   "answer_ur": "ہجرت کے بعد 2 ہجری میں، شعبان/رمضان کے مہینے میں۔"
+  },
+  {
+   "rank": 105,
+   "question": "Who is exempt from fasting?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    12,
+    15
+   ],
+   "topic_guess": "Islamiyat",
+   "variants": [
+    "Who are exempt from fasting?",
+    "Who is exempt from fasting?"
+   ],
+   "answer": "The sick, travellers, the elderly, children, and pregnant or nursing women — missed fasts are made up later or fidyah is given.",
+   "question_ur": "روزے سے کس کو رخصت ہے؟",
+   "answer_ur": "بیمار، مسافر، بوڑھے، بچے، اور حاملہ یا دودھ پلانے والی خواتین — چھوٹے ہوئے روزے بعد میں رکھے جاتے ہیں یا فدیہ دیا جاتا ہے۔"
+  },
+  {
+   "rank": 106,
+   "question": "What is Umrah?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    12,
+    13
+   ],
+   "topic_guess": "Islamiyat",
+   "variants": [
+    "What is Umrah?"
+   ],
+   "answer": "A smaller pilgrimage to Makkah that can be performed any time of the year — Ihram, Tawaf and Sa'i; not a substitute for Hajj.",
+   "question_ur": "عمرہ کیا ہے؟",
+   "answer_ur": "مکہ مکرمہ کی ایک مختصر زیارت جو سال کے کسی بھی وقت کی جا سکتی ہے — احرام، طواف اور سعی؛ یہ حج کا متبادل نہیں ہے۔"
+  },
+  {
+   "rank": 107,
+   "question": "What is the Suleiman Range?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    13,
+    16
+   ],
+   "topic_guess": "Other",
+   "variants": [
+    "What is the Suleiman Range?"
+   ],
+   "answer": "The mountain range forming the border between Balochistan and Punjab/KP, running through Zhob, Qilla Saifullah, Musakhel, Loralai and Duki.",
+   "question_ur": "کوہِ سلیمان کیا ہے؟",
+   "answer_ur": "پہاڑی سلسلہ جو بلوچستان اور پنجاب/کے پی کے درمیان سرحد بناتا ہے، اور ژوب، قلعہ سیف اللہ، موسیٰ خیل، لورالائی اور دکی سے گزرتا ہے۔"
+  },
+  {
+   "rank": 108,
+   "question": "How is information communication changing the world?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    14,
+    20
+   ],
+   "topic_guess": "Pakistan Studies / GK / Current Affairs",
+   "variants": [
+    "How is information and communication changing the world?",
+    "How is information communication changing the world?"
+   ],
+   "answer": "It has removed distance: news, education, trade, banking and government services now move instantly, so the world has become a global village.",
+   "question_ur": "انفارمیشن کمیونیکیشن دنیا کو کیسے بدل رہی ہے؟",
+   "answer_ur": "اس نے فاصلے ختم کر دیے ہیں: خبریں، تعلیم، تجارت، بینکنگ اور سرکاری خدمات اب فوراً منتقل ہوتی ہیں، جس سے دنیا ایک عالمی گاؤں (global village) بن گئی ہے۔"
+  },
+  {
+   "rank": 109,
+   "question": "What did you learn in this interview?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    14,
+    22
+   ],
+   "topic_guess": "Personal & HR",
+   "variants": [
+    "What did you learn from this interview?",
+    "What did you learn in this interview?"
+   ],
+   "answer": "Answer honestly: e.g., \"I need to prepare ICT-in-education topics more deeply, and I learned how to keep my answers short.\"",
+   "question_ur": "آپ نے اس انٹرویو میں کیا سیکھا؟",
+   "answer_ur": "ایمانداری سے جواب دیں: مثلاً \"مجھے تعلیم میں آئی سی ٹی کے موضوعات کی مزید گہری تیاری کرنی چاہیے، اور میں نے سیکھا کہ اپنے جوابات کو مختصر کیسے رکھنا ہے۔\""
+  },
+  {
+   "rank": 110,
+   "question": "What is system software? Give examples.",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    15,
+    18
+   ],
+   "topic_guess": "IT: Software, Programming & Data",
+   "variants": [
+    "What is system software? Give examples."
+   ],
+   "answer": "Software that runs and manages the computer: Windows, Linux, macOS, Android, device drivers, compilers and antivirus.",
+   "question_ur": "سسٹم سافٹ ویئر کیا ہے؟ مثالیں دیں۔",
+   "answer_ur": "وہ سافٹ ویئر جو کمپیوٹر کو چلاتا اور منظم کرتا ہے: ونڈوز، لینکس، میک او ایس، اینڈرائیڈ، ڈیوائس ڈرائیورز، کمپائلرز اور اینٹی وائرس۔"
+  },
+  {
+   "rank": 111,
+   "question": "What is application software? Give examples.",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    15,
+    18
+   ],
+   "topic_guess": "IT: Software, Programming & Data",
+   "variants": [
+    "What is application software? Give examples."
+   ],
+   "answer": "Software for a specific task: MS Word, Excel, PowerPoint, Photoshop, browsers, accounting packages.",
+   "question_ur": "ایپلیکیشن سافٹ ویئر کیا ہے؟ مثالیں دیں۔",
+   "answer_ur": "مخصوص کام کے لیے سافٹ ویئر: ایم ایس ورڈ، ایکسل، پاور پوائنٹ، فوٹوشاپ، براؤزرز، اکاؤنٹنگ پیکجز۔"
+  },
+  {
+   "rank": 112,
+   "question": "What is AI?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    15,
+    19
+   ],
+   "topic_guess": "IT: Software, Programming & Data",
+   "variants": [
+    "What is AI?"
+   ],
+   "answer": "Artificial Intelligence — machines that perform tasks needing human intelligence, such as understanding language, recognising images and learning from data.",
+   "question_ur": "مصنوعی ذہانت (AI) کیا ہے؟",
+   "answer_ur": "ایسے کمپیوٹر سسٹمز جو وہ کام انجام دیتے ہیں جن کے لیے عام طور پر انسانی ذہانت درکار ہوتی ہے — آواز کی شناخت، ترجمہ، تصویر کا تجزیہ اور چیٹ بوٹس۔"
+  },
+  {
+   "rank": 113,
+   "question": "Which is the largest lake of Pakistan?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    17,
+    20
+   ],
+   "topic_guess": "Pakistan Studies / GK / Current Affairs",
+   "variants": [
+    "Which is the largest lake of Pakistan?"
+   ],
+   "answer": "Manchar Lake, Sindh — the largest freshwater lake in Pakistan and one of the largest in Asia, about 350–520 km² depending on season.",
+   "question_ur": "پاکستان کی سب سے بڑی جھیل کون سی ہے؟",
+   "answer_ur": "منچھر جھیل، سندھ — پاکستان کی سب سے بڑی میٹھے پانی کی جھیل اور ایشیا کی بڑی جھیلوں میں سے ایک، موسم کے لحاظ سے تقریباً 350–520 مربع کلومیٹر۔"
+  },
+  {
+   "rank": 114,
+   "question": "What is the difference between data and information?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    17,
+    19
+   ],
+   "topic_guess": "IT: Software, Programming & Data",
+   "variants": [
+    "What is the difference between data and information?"
+   ],
+   "answer": "Data is raw facts (numbers, words); information is processed data that means something, e.g., a list of marks becomes a result analysis.",
+   "question_ur": "ڈیٹا اور معلومات (Information) میں کیا فرق ہے؟",
+   "answer_ur": "ڈیٹا خام حقائق ہیں (اعداد، الفاظ)؛ معلومات پراسیس شدہ ڈیٹا ہے جس کا کوئی مطلب ہو، مثلاً نمبروں کی فہرست نتیجے کے تجزیے میں بدل جاتی ہے۔"
+  },
+  {
+   "rank": 115,
+   "question": "Who invented the mouse?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    18,
+    20
+   ],
+   "topic_guess": "IT: Hardware & Computer Basics",
+   "variants": [
+    "Who invented the mouse?"
+   ],
+   "answer": "Douglas Engelbart, in 1964.",
+   "question_ur": "ماؤس کس نے ایجاد کیا؟",
+   "answer_ur": "ڈگلس اینجل بارٹ نے 1964 میں۔"
+  },
+  {
+   "rank": 116,
+   "question": "Why do you want this job?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    18,
+    19
+   ],
+   "topic_guess": "Personal & HR",
+   "variants": [
+    "Why do you want this job?"
+   ],
+   "answer": "Because I have the subject knowledge, I enjoy teaching, and I can set up and manage a computer lab in this district.",
+   "question_ur": "آپ یہ ملازمت کیوں چاہتے ہیں؟",
+   "answer_ur": "کیونکہ میرے پاس مضمون کا علم ہے، مجھے پڑھانے کا شوق ہے، اور میں اس ضلع میں کمپیوٹر لیب قائم کر کے اس کا انتظام سنبھال سکتا ہوں۔"
+  },
+  {
+   "rank": 117,
+   "question": "What is your weakness?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    18,
+    20
+   ],
+   "topic_guess": "Personal & HR",
+   "variants": [
+    "What is your weakness?"
+   ],
+   "answer": "One real weakness with a remedy — e.g., “I used to speak too fast; I now pause and check understanding.”",
+   "question_ur": "آپ کی کمزوری کیا ہے؟",
+   "answer_ur": "حل کے ساتھ ایک ایماندارانہ، محفوظ کمزوری — مثلاً: \"میں بہت زیادہ تفصیل بول جاتا ہوں، اس لیے اب میں اپنے جوابات کا وقت نوٹ کرتا ہوں۔\""
+  },
+  {
+   "rank": 118,
+   "question": "What did you learn from the previous interview?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    18,
+    20
+   ],
+   "topic_guess": "Other",
+   "variants": [
+    "What did you learn from the previous interview?",
+    "What did you learn from your previous interview?"
+   ],
+   "answer": "Say it honestly: e.g., \"to prepare ICT-in-education topics and to keep answers short.\"",
+   "question_ur": "آپ نے پچھلے انٹرویو سے کیا سیکھا؟",
+   "answer_ur": "ایمانداری سے کہیں: مثلاً \"تعلیم میں آئی سی ٹی کے موضوعات تیار کرنا اور جوابات کو مختصر رکھنا۔\""
+  },
+  {
+   "rank": 119,
+   "question": "Who invented the WWW?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    19,
+    20
+   ],
+   "topic_guess": "IT: Networking, Web & Internet",
+   "variants": [
+    "Who invented the WWW?"
+   ],
+   "answer": "Sir Tim Berners-Lee at CERN, 1989–1990.",
+   "question_ur": "ورلڈ وائیڈ ویب (WWW) کا موجد کون ہے؟",
+   "answer_ur": "سر ٹم برنرز لی، سرن (CERN) میں، 1989–1990۔"
+  },
+  {
+   "rank": 120,
+   "question": "What is a DBMS?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    19,
+    22
+   ],
+   "topic_guess": "IT: Software, Programming & Data",
+   "variants": [
+    "What is a DBMS?"
+   ],
+   "answer": "Database Management System — software to create, manage and secure databases, e.g., MySQL, PostgreSQL, Oracle.",
+   "question_ur": "ڈی بی ایم ایس کیا ہے؟",
+   "answer_ur": "ڈیٹابیس مینجمنٹ سسٹم — ڈیٹابیس بنانے، سنبھالنے اور محفوظ رکھنے کا سافٹ ویئر، مثلاً مائی ایس کیو ایل، پوسٹگریس کیو ایل، اوریکل۔"
+  },
+  {
+   "rank": 121,
+   "question": "What is the purpose of fasting?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    20,
+    21
+   ],
+   "topic_guess": "Islamiyat",
+   "variants": [
+    "What is the purpose of fasting?"
+   ],
+   "answer": "Taqwa (piety), self-control and empathy for the poor.",
+   "question_ur": "روزے کا مقصد کیا ہے؟",
+   "answer_ur": "تقویٰ (پرہیزگاری)، ضبطِ نفس اور غریبوں کے لیے ہمدردی۔"
+  },
+  {
+   "rank": 122,
+   "question": "What is Hajj?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    20,
+    21
+   ],
+   "topic_guess": "Islamiyat",
+   "variants": [
+    "What is Hajj?"
+   ],
+   "answer": "Pilgrimage to Makkah in the month of Dhu al-Hijjah, obligatory once for those able to perform it.",
+   "question_ur": "حج کیا ہے؟",
+   "answer_ur": "ذوالحجہ کے مہینے میں مکہ مکرمہ کا سفرِ عبادت، جو استطاعت رکھنے والوں پر ایک بار فرض ہے۔"
+  },
+  {
+   "rank": 123,
+   "question": "What are the main parts of a computer?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    21,
+    22
+   ],
+   "topic_guess": "IT: Hardware & Computer Basics",
+   "variants": [
+    "What are the main parts of a computer?"
+   ],
+   "answer": "Input, CPU, memory (RAM/ROM), storage and output — connected by the motherboard.",
+   "question_ur": "کمپیوٹر کے اہم حصے کیا ہیں؟",
+   "answer_ur": "ان پٹ، سی پی یو، میموری (ریم/روم)، اسٹوریج اور آؤٹ پٹ — جو مدر بورڈ سے جڑے ہوتے ہیں۔"
+  },
+  {
+   "rank": 124,
+   "question": "Examples of input devices?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    21,
+    22
+   ],
+   "topic_guess": "IT: Hardware & Computer Basics",
+   "variants": [
+    "Examples of input devices?",
+    "What are examples of input devices?"
+   ],
+   "answer": "Keyboard, mouse, scanner, microphone, webcam.",
+   "question_ur": "ان پٹ آلات کی مثالیں؟",
+   "answer_ur": "کی بورڈ، ماؤس، اسکینر، مائیکروفون، ویب کیم۔"
+  },
+  {
+   "rank": 125,
+   "question": "Examples of output devices?",
+   "times_asked": 2,
+   "panels_seen_in": 2,
+   "deck_ids": [
+    21,
+    22
+   ],
+   "topic_guess": "IT: Hardware & Computer Basics",
+   "variants": [
+    "Examples of output devices?",
+    "What are examples of output devices?"
+   ],
+   "answer": "Monitor, printer, speaker, projector.",
+   "question_ur": "آؤٹ پٹ آلات کی مثالیں؟",
+   "answer_ur": "مانیٹر، پرنٹر، اسپیکر، پروجیکٹر۔"
+  }
+ ]
+}
