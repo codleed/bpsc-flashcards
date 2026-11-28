@@ -38,6 +38,7 @@ import com.bpsc.flashcards.data.toCardsStatus
 import com.bpsc.flashcards.data.UpdateStatus
 import com.bpsc.flashcards.ui.AuthScreen
 import com.bpsc.flashcards.ui.DecksScreen
+import com.bpsc.flashcards.ui.InterviewTab
 import com.bpsc.flashcards.ui.StudyScreen
 import com.bpsc.flashcards.ui.theme.BpscFlashTheme
 import com.bpsc.flashcards.ui.theme.DarkPaper
@@ -194,6 +195,18 @@ fun AppRoot(
                 (updateStatus as? UpdateStatus.Downloaded)?.let { updater.install(it.file) }
             },
             onDismissUpdate = { updateDismissed = true },
+            interviewTab = {
+                val context = LocalContext.current
+                val interviewPrefs = remember { com.bpsc.flashcards.interview.InterviewPrefs(context) }
+                val interviewHistory = remember { com.bpsc.flashcards.interview.InterviewHistoryStore(context) }
+                InterviewTab(
+                    decks = decks,
+                    pool = store.interviewPool(),
+                    repeated = store.interviewRepeated(),
+                    prefs = interviewPrefs,
+                    history = interviewHistory,
+                )
+            },
             accountLabel = when (val auth = authState) {
                 is AuthState.SignedIn -> auth.email ?: "Signed in with Google"
                 is AuthState.Guest -> "Guest"

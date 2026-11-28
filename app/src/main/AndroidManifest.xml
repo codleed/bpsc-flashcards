@@ -3,6 +3,9 @@
 
     <uses-permission android:name="android.permission.INTERNET" />
 
+    <!-- Mock interview: the candidate's voice goes to the Live API. -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+
     <!-- Self-update: the app downloads a new APK and asks the system to install it. -->
     <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
 

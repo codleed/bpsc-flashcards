@@ -57,6 +57,17 @@ class QuestionsStore(context: Context) {
 
     fun deck(id: Int): Deck = _decks.value.first { it.id == id }
 
+    /** The interview picker's view of the local bank (no reads, fully offline). */
+    fun interviewPool(): List<com.bpsc.flashcards.interview.PoolDeck> =
+        com.bpsc.flashcards.interview.InterviewBank.toPoolDecks(snapshot.decks, snapshot.questions)
+
+    /** Panel frequency weights from the bundled repeated-questions asset. */
+    fun interviewRepeated(): List<com.bpsc.flashcards.interview.RepeatedEntry> = runCatching {
+        com.bpsc.flashcards.interview.InterviewBank.parseRepeated(
+            appContext.assets.open("repeated_questions.json").bufferedReader().use { it.readText() },
+        )
+    }.getOrElse { emptyList() }
+
     /**
      * Legacy progress key ("d<deck>-n<n>") -> current card id, for the one-time
      * migration in [ProgressStore]. Built from the local bank, zero reads.

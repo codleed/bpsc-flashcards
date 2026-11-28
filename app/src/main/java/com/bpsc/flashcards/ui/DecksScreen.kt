@@ -124,7 +124,7 @@ import java.util.Locale
  * inventing a second one.
  */
 
-private enum class HomeSection { DECKS, SEARCH, THEME }
+private enum class HomeSection { DECKS, SEARCH, INTERVIEW, THEME }
 
 private fun count(n: Int): String = NumberFormat.getIntegerInstance(Locale.US).format(n)
 
@@ -211,6 +211,7 @@ fun DecksScreen(
     onDownloadUpdate: () -> Unit = {},
     onInstallUpdate: () -> Unit = {},
     onDismissUpdate: () -> Unit = {},
+    interviewTab: @Composable () -> Unit = {},
     accountLabel: String? = null,
     onSignOut: () -> Unit = {},
 ) {
@@ -291,6 +292,8 @@ fun DecksScreen(
                             onOpenCard = onOpenCard,
                         )
 
+                        HomeSection.INTERVIEW -> interviewTab()
+
                         HomeSection.THEME -> ThemeBody(
                             lang = lang,
                             theme = theme,
@@ -314,6 +317,7 @@ fun DecksScreen(
                                 query = ""
                             }
                             1 -> section = HomeSection.SEARCH
+                            2 -> section = HomeSection.INTERVIEW
                             else -> section = HomeSection.THEME
                         }
                     },
@@ -1099,7 +1103,7 @@ private fun GlassBottomBar(
     onSelect: (Int) -> Unit,
     modifier: Modifier = Modifier,
 ) {
-    // Shared liquid-glass sliding bar; 3 slots tile 252dp + inset.
+    // Shared liquid-glass sliding bar; 4 slots tile 252dp + inset.
     Box(
         modifier
             .fillMaxWidth()
@@ -1108,13 +1112,14 @@ private fun GlassBottomBar(
     ) {
         GlassSlidingBar(
             selected = selected,
-            slotCount = 3,
+            slotCount = 4,
             slotWidth = NavSlot,
             backdrop = backdrop,
         ) {
             NavTab(R.drawable.ic_grid, "Decks", selected == 0, colors, Modifier.weight(1f)) { onSelect(0) }
             NavTab(R.drawable.ic_search, "Search", selected == 1, colors, Modifier.weight(1f)) { onSelect(1) }
-            NavTab(R.drawable.ic_sliders, "Theme", selected == 2, colors, Modifier.weight(1f)) { onSelect(2) }
+            NavTab(R.drawable.ic_mic, "Interview", selected == 2, colors, Modifier.weight(1f)) { onSelect(2) }
+            NavTab(R.drawable.ic_sliders, "Theme", selected == 3, colors, Modifier.weight(1f)) { onSelect(3) }
         }
     }
 }
