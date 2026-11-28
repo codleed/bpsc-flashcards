@@ -8,7 +8,7 @@ A native Android app (Kotlin + Jetpack Compose, Material 3) for practicing the B
 - Tap a card to flip it: question on the front, the speakable answer on the back.
 - **PREV / NEXT** under every card to move through the deck at your own pace (dimmed at the ends).
 - **Search** on the home screen across every question and answer, in both languages — e.g. "Arkan". Tapping a result opens that deck at that card (browse mode, with a "start practice" option at the end).
-- Mark **GOT IT** (mastered) or **AGAIN** (kept in the round). Progress persists on the device.
+- Mark **GOT IT** (mastered) or **AGAIN** (kept in the round). Progress lives on the device first, and syncs to your account (Google or email sign-in, guest mode otherwise) — debounced, never per tap.
 - Light "ink & paper" and dark "night revision" themes.
 
 ## Language and theme

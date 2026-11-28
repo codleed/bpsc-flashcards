@@ -30,6 +30,7 @@ import com.bpsc.flashcards.data.AuthStore
 import com.bpsc.flashcards.data.CardsStatus
 import com.bpsc.flashcards.data.InstallTracker
 import com.bpsc.flashcards.data.ProgressStore
+import com.bpsc.flashcards.data.ProgressSyncer
 import com.bpsc.flashcards.data.QuestionsStore
 import com.bpsc.flashcards.data.ThemeMode
 import com.bpsc.flashcards.data.toCardsStatus
@@ -44,6 +45,15 @@ import kotlinx.coroutines.launch
 
 class MainActivity : ComponentActivity() {
 
+    private lateinit var syncer: ProgressSyncer
+
+    // App going to the background is the other push point (the debounced one
+    // covers taps); a failure here just means the next change tries again.
+    override fun onStop() {
+        super.onStop()
+        if (::syncer.isInitialized) lifecycleScope.launch { syncer.flush() }
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         val questionsStore = QuestionsStore(applicationContext)
@@ -51,11 +61,14 @@ class MainActivity : ComponentActivity() {
         // Guests are first-class: an anonymous session so progress has a uid to
         // sync under and can later link to a real account without data loss.
         lifecycleScope.launch { authStore.ensureSignedIn() }
-        val store = ProgressStore(applicationContext)
+        // The bank must load first: its ids drive the one-time legacy-key
+        // migration for progress saved before cards got content-derived ids.
+        val store = ProgressStore(applicationContext, questionsStore.legacyProgressIds())
         val updater = AppUpdater(applicationContext)
         val systemDark = (resources.configuration.uiMode and Configuration.UI_MODE_NIGHT_MASK) ==
-            Configuration.UI_MODE_NIGHT_YES
+            Configuration.UI_MODE_NIGHT_MASK
         val prefs = AppPrefs(applicationContext, systemDark)
+        syncer = ProgressSyncer(applicationContext, authStore, store, prefs)
         // Anonymous, opt-in install counting; no-op unless the user enabled it.
         lifecycleScope.launch { InstallTracker.onAppStart(applicationContext) }
         val animationsOff = Settings.Global.getFloat(
@@ -63,6 +76,7 @@ class MainActivity : ComponentActivity() {
             Settings.Global.ANIMATOR_DURATION_SCALE,
             1f,
         ) == 0f
+        syncer.start(lifecycleScope)
 
         setContent {
             val lang by prefs.lang.collectAsState()

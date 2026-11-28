@@ -57,6 +57,13 @@ class QuestionsStore(context: Context) {
 
     fun deck(id: Int): Deck = _decks.value.first { it.id == id }
 
+    /**
+     * Legacy progress key ("d<deck>-n<n>") -> current card id, for the one-time
+     * migration in [ProgressStore]. Built from the local bank, zero reads.
+     */
+    fun legacyProgressIds(): Map<String, String> =
+        snapshot.questions.associate { "d${it.deckId}-n${it.n}" to it.id }
+
     // ---------------------------------------------------------------- loading
 
     private fun loadLocalSnapshot(): Snapshot {

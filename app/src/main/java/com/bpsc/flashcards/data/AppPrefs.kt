@@ -37,6 +37,11 @@ class AppPrefs(context: Context, systemDark: Boolean) {
 
     fun setLangNow(lang: AppLang) = setLang(lang)
 
+    fun setTheme(theme: ThemeMode) {
+        write(KEY_THEME, if (theme == ThemeMode.DARK) "dark" else "light")
+        _theme.value = theme
+    }
+
     fun toggleLang() = setLang(if (_lang.value == AppLang.UR) AppLang.EN else AppLang.UR)
 
     fun toggleTheme() {
