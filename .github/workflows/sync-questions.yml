@@ -1,0 +1,68 @@
+# The automatic half of the content pipeline: whenever questions.json lands on
+# main (the Hermes workflow), it is diffed against Firestore and only the new
+# or changed questions are written, with removals soft-deleted. Then
+# app/src/main/assets/seed-meta.json is committed back so the next APK release
+# knows the current server version — that is what makes a fresh install cost
+# zero content reads. This workflow is path-filtered to questions.json, so the
+# seed-meta.json commit-back cannot re-trigger it.
+
+name: Sync questions to Firestore
+
+on:
+  push:
+    branches: [main]
+    paths: ["app/src/main/assets/questions.json"]
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run: print the plan, write nothing"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install sync dependencies
+        run: npm ci
+        working-directory: scripts/sync-questions
+
+      - name: Sync questions.json to Firestore
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+        run: |
+          if [ -z "${FIREBASE_SERVICE_ACCOUNT}" ]; then
+            echo "::error::FIREBASE_SERVICE_ACCOUNT secret is not set — add the service account JSON to the repo secrets"
+            exit 1
+          fi
+          ARGS=""
+          if [ "${{ inputs.dry_run }}" = "true" ]; then ARGS="--dry-run"; fi
+          npm run sync -- $ARGS
+        working-directory: scripts/sync-questions
+
+      - name: Commit regenerated seed-meta.json
+        if: inputs.dry_run != true
+        run: |
+          if git diff --quiet -- app/src/main/assets/seed-meta.json; then
+            echo "seed-meta.json unchanged — nothing to commit"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add app/src/main/assets/seed-meta.json
+          git commit -m "chore: seed-meta.json after questions sync [skip ci]"
+          # Rebase over anything that landed meanwhile, then push; retry once.
+          git pull --rebase --autostash || true
+          git push || { git pull --rebase --autostash && git push; }

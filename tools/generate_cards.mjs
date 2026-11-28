@@ -9,6 +9,7 @@
 import { readdirSync, readFileSync, writeFileSync, mkdirSync, existsSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { questionId } from "../scripts/sync-questions/src/ids.mjs";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const repoRoot = process.env.BPSC_DIR ?? join(here, "..", ".."); // BPSC/ — holds the md files
@@ -287,6 +288,13 @@ const decksOut = repeatedCardDeck
       ...decks.filter((d) => d.id !== REPEATED_DECK_ID),
     ]
   : decks;
+
+// Stamp permanent ids: content-derived (see scripts/sync-questions/src/ids.mjs),
+// so they never change when a card's other fields are edited. The app and the
+// Firestore sync script derive the same ids from the same text.
+for (const d of decksOut) {
+  d.questions = d.questions.map((q) => ({ ...q, id: questionId(d.id, q.q) }));
+}
 
 const json = JSON.stringify({ generated: "from md", decks: decksOut });
 

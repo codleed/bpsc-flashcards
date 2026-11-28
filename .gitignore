@@ -7,6 +7,16 @@ local.properties
 # Release signing — never commit the keystore or its passwords
 keystore/
 
+# Firebase — never commit the service account key or the downloaded app config
+scripts/sync-questions/node_modules/
+scripts/sync-questions/serviceAccount.json
+app/google-services.json
+app/src/debug/google-services.json
+app/src/release/google-services.json
+firestore-debug.log
+ui-debug.log
+firebase-debug.log
+
 # IDE
 *.iml
 .idea/

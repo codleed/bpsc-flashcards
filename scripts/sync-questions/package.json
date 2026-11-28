@@ -1,0 +1,18 @@
+{
+  "name": "bpsc-sync-questions",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Syncs app/src/main/assets/questions.json into Firestore (adds/changes only, soft deletes, versioned meta).",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "sync": "node src/cli.mjs",
+    "test": "node --test test/ids.test.mjs test/sync.test.mjs",
+    "test:emulator": "node test/emulator.mjs"
+  },
+  "dependencies": {
+    "firebase-admin": "14.5.1"
+  }
+}
