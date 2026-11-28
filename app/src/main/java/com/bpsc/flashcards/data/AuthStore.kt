@@ -76,7 +76,7 @@ class AuthStore(context: Context) {
 
     /** Google sign-in via Credential Manager. Links onto the guest session when possible. */
     suspend fun signInWithGoogle(context: Context): SignInOutcome {
-        val a = auth ?: return SignInOutcome.Failed("Firebase is not configured")
+        val a = auth ?: return notConfigured()
         val token = runCatching { GoogleSignInHelper.fetchIdToken(context) }.getOrElse {
             _error.value = userMessage(it)
             return SignInOutcome.Failed(userMessage(it))
@@ -85,7 +85,7 @@ class AuthStore(context: Context) {
     }
 
     suspend fun signUpWithEmail(email: String, password: String): SignInOutcome {
-        val a = auth ?: return SignInOutcome.Failed("Firebase is not configured")
+        val a = auth ?: return notConfigured()
         val current = a.currentUser
         if (current != null && current.isAnonymous) {
             // Link the guest session to the new email account: same uid.
@@ -104,7 +104,7 @@ class AuthStore(context: Context) {
     }
 
     suspend fun signInWithEmail(email: String, password: String): SignInOutcome {
-        val a = auth ?: return SignInOutcome.Failed("Firebase is not configured")
+        val a = auth ?: return notConfigured()
         val current = a.currentUser
         if (current != null && current.isAnonymous) {
             return runCatching {
@@ -169,6 +169,16 @@ class AuthStore(context: Context) {
                 onSuccess = { SignInOutcome.SignedInExisting(it.user!!.uid) },
                 onFailure = { SignInOutcome.Failed(userMessage(it)).also { o -> _error.value = (o as SignInOutcome.Failed).reason } },
             )
+    }
+
+    /**
+     * Without google-services.json Firebase never initializes; say so instead of
+     * silently doing nothing when the user taps sign-in.
+     */
+    private fun notConfigured(): SignInOutcome.Failed {
+        val message = "Sign-in needs the Firebase app config (google-services.json) — not present in this build."
+        _error.value = message
+        return SignInOutcome.Failed(message)
     }
 
     /** Sign out, then quietly start a fresh anonymous session so the app stays usable. */
