@@ -1,7 +1,6 @@
 package com.bpsc.flashcards.data
 
 import android.content.Context
-import com.google.firebase.FirebaseApp
 import com.google.firebase.Timestamp
 import com.google.firebase.firestore.FirebaseFirestore
 import com.google.firebase.firestore.DocumentSnapshot
@@ -272,8 +271,7 @@ class QuestionsStore(context: Context) {
         )
     }
 
-    private fun firebaseAvailable(): Boolean =
-        runCatching { FirebaseApp.getApps(appContext).isNotEmpty() }.getOrDefault(false)
+    private fun firebaseAvailable(): Boolean = firebaseConfigured(appContext)
 
     // ---------------------------------------------------------------- fallback
 

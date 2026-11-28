@@ -33,6 +33,10 @@ android {
     namespace = "com.bpsc.flashcards"
     compileSdk = 35
 
+    testOptions {
+        unitTests.isReturnDefaultValues = true
+    }
+
     defaultConfig {
         applicationId = "com.bpsc.flashcards"
         minSdk = 26
@@ -110,9 +114,18 @@ dependencies {
     // Firestore content sync. The google-services plugin (conditionally applied
     // above) supplies the config; without google-services.json the store falls
     // back to the legacy hosted-JSON updater and never touches this code.
-    implementation(platform("com.google.firebase:firebase-bom:35.2.0"))
+    // BOM pinned at 34.9.0: firebase-auth 25.x (shipped by newer BOMs) is compiled
+// with Kotlin 2.4 metadata, which this project's compiler cannot read.
+implementation(platform("com.google.firebase:firebase-bom:34.9.0"))
     implementation("com.google.firebase:firebase-firestore")
+    implementation("com.google.firebase:firebase-auth")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-play-services:1.11.0")
+
+    // Google sign-in via Credential Manager (no Play-services-auth dependency,
+    // no deprecated GoogleSignInClient).
+    implementation("androidx.credentials:credentials:1.6.0")
+    implementation("androidx.credentials:credentials-play-services-auth:1.6.0")
+    implementation("com.google.android.libraries.identity.googleid:googleid:1.1.1")
 
     testImplementation("junit:junit:4.13.2")
     // The real org.json implementation for JVM unit tests (the android.jar stub

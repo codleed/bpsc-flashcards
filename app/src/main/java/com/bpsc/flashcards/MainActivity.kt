@@ -19,12 +19,14 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.toArgb
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalView
 import androidx.core.view.WindowCompat
 import androidx.lifecycle.lifecycleScope
 import com.bpsc.flashcards.data.AppLang
 import com.bpsc.flashcards.data.AppPrefs
 import com.bpsc.flashcards.data.AppUpdater
+import com.bpsc.flashcards.data.AuthStore
 import com.bpsc.flashcards.data.CardsStatus
 import com.bpsc.flashcards.data.InstallTracker
 import com.bpsc.flashcards.data.ProgressStore
@@ -45,6 +47,10 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         val questionsStore = QuestionsStore(applicationContext)
+        val authStore = AuthStore(applicationContext)
+        // Guests are first-class: an anonymous session so progress has a uid to
+        // sync under and can later link to a real account without data loss.
+        lifecycleScope.launch { authStore.ensureSignedIn() }
         val store = ProgressStore(applicationContext)
         val updater = AppUpdater(applicationContext)
         val systemDark = (resources.configuration.uiMode and Configuration.UI_MODE_NIGHT_MASK) ==
@@ -67,6 +73,7 @@ class MainActivity : ComponentActivity() {
                     AppRoot(
                         store = questionsStore,
                         progressStore = store,
+                        authStore = authStore,
                         prefs = prefs,
                         updater = updater,
                         lang = lang,
@@ -85,6 +92,7 @@ data class StudyTarget(val deckId: Int, val cardId: String? = null)
 fun AppRoot(
     store: QuestionsStore,
     progressStore: ProgressStore,
+    authStore: AuthStore,
     prefs: AppPrefs,
     updater: AppUpdater,
     lang: AppLang,
@@ -95,6 +103,10 @@ fun AppRoot(
     val states by progressStore.states.collectAsState()
     val cardsStatus by store.status.map { it.toCardsStatus() }
         .collectAsState(initial = CardsStatus.Idle)
+    val authState by authStore.state.collectAsState()
+    val authError by authStore.error.collectAsState()
+    val authScope = rememberCoroutineScope()
+    val activityContext = LocalContext.current
     val updateStatus by updater.status.collectAsState()
     val updateRelease by updater.release.collectAsState()
     val scope = rememberCoroutineScope()
@@ -148,6 +160,20 @@ fun AppRoot(
                 (updateStatus as? UpdateStatus.Downloaded)?.let { updater.install(it.file) }
             },
             onDismissUpdate = { updateDismissed = true },
+            authState = authState,
+            authError = authError,
+            onGoogleSignIn = {
+                authStore.clearError()
+                authScope.launch { authStore.signInWithGoogle(activityContext) }
+            },
+            onEmailSignIn = { email, password, signUp ->
+                authStore.clearError()
+                authScope.launch {
+                    if (signUp) authStore.signUpWithEmail(email, password)
+                    else authStore.signInWithEmail(email, password)
+                }
+            },
+            onSignOut = { authStore.signOut() },
         )
     } else {
         val deck = remember(open.deckId) { store.deck(open.deckId) }

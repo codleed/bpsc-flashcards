@@ -88,6 +88,7 @@ import androidx.compose.ui.unit.sp
 import androidx.compose.ui.util.lerp
 import com.bpsc.flashcards.R
 import com.bpsc.flashcards.data.AppLang
+import com.bpsc.flashcards.data.AuthState
 import com.bpsc.flashcards.data.CardsStatus
 import com.bpsc.flashcards.data.CardStatus
 import com.bpsc.flashcards.data.Deck
@@ -211,6 +212,11 @@ fun DecksScreen(
     onDownloadUpdate: () -> Unit = {},
     onInstallUpdate: () -> Unit = {},
     onDismissUpdate: () -> Unit = {},
+    authState: AuthState = AuthState.Unknown,
+    authError: String? = null,
+    onGoogleSignIn: () -> Unit = {},
+    onEmailSignIn: (String, String, Boolean) -> Unit = { _, _, _ -> },
+    onSignOut: () -> Unit = {},
 ) {
     val strings = LocalAppStrings.current
     val colors = rememberPaperColors(dark = theme == ThemeMode.DARK)
@@ -295,6 +301,11 @@ fun DecksScreen(
                             colors = colors,
                             onToggleLang = onToggleLang,
                             onToggleTheme = onToggleTheme,
+                            authState = authState,
+                            authError = authError,
+                            onGoogleSignIn = onGoogleSignIn,
+                            onEmailSignIn = onEmailSignIn,
+                            onSignOut = onSignOut,
                         )
                     }
                 }
@@ -1193,6 +1204,11 @@ private fun ThemeBody(
     colors: PaperColors,
     onToggleLang: () -> Unit,
     onToggleTheme: () -> Unit,
+    authState: AuthState,
+    authError: String?,
+    onGoogleSignIn: () -> Unit,
+    onEmailSignIn: (String, String, Boolean) -> Unit,
+    onSignOut: () -> Unit,
 ) {
     // Floral background image (Pexels, free): faint, recorded into `backdrop`.
     // The liquid-glass toggles are clear with no tint; the floral page gives
@@ -1227,7 +1243,19 @@ private fun ThemeBody(
         item {
             Text("Preferences", style = PaperType.eyebrow, color = colors.ink)
             Spacer(Modifier.height(8.dp))
-            Text("Language & theme", style = PaperType.title, color = colors.ink)
+            Text("Account & preferences", style = PaperType.title, color = colors.ink)
+        }
+
+
+        item {
+            Spacer(Modifier.height(26.dp))
+            AccountSection(
+                authState = authState,
+                authError = authError,
+                onGoogleSignIn = onGoogleSignIn,
+                onEmailSignIn = onEmailSignIn,
+                onSignOut = onSignOut,
+            )
         }
 
         item {
@@ -1304,7 +1332,8 @@ private fun ThemeBody(
         item {
             Spacer(Modifier.height(26.dp))
             Text(
-                "Progress is saved on this device. Updating the app keeps it.",
+                "Progress syncs to your account when you're signed in; otherwise it stays on " +
+                    "this device. Updating the app keeps it either way.",
                 style = PaperType.small,
                 color = colors.ink,
             )
