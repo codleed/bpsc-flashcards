@@ -1,0 +1,59 @@
+{
+  "vectors": [
+    {
+      "description": "deck 1 n1",
+      "deckId": 1,
+      "n": 1,
+      "q": "What are the Arkan of Islam?",
+      "a": "Five: Shahadah, Salah, Zakah, Sawm (fasting), Hajj.",
+      "q_ur": "ارکانِ اسلام کیا ہیں؟",
+      "a_ur": "پانچ: شہادت (کلمہ)، نماز، زکوٰۃ، روزہ، حج۔",
+      "expectedId": "270c94fd17cddfa615214e5a6b2ce6c50c09647e12a4e33b89923bfd09e2c2e1",
+      "expectedContentHash": "46a7a0e6e495fb3d6475931c8a46a6a928d5fd7f803b5e6b29c9a4664867d627"
+    },
+    {
+      "description": "deck 1 n2",
+      "deckId": 1,
+      "n": 2,
+      "q": "What are the Arkan-e-Iman?",
+      "a": "Six: belief in Allah, His angels, His books, His messengers, the Day of Judgement, and qadr (divine decree), its good and evil.",
+      "q_ur": "ارکانِ ایمان کیا ہیں؟",
+      "a_ur": "چھ: اللہ پر، اس کے فرشتوں پر، اس کی کتابوں پر، اس کے رسولوں پر، قیامت کے دن پر، اور اچھی و بری تقدیر پر ایمان لانا۔",
+      "expectedId": "4d78884cea642ef00a38e5e3e851940676dac5c0a50a53f34f0662ea256f8ead",
+      "expectedContentHash": "9aa4dfcd5b3c2020d5c4f480d4b18d68b2cfa0ca029a70e89a7b338e2b07222b"
+    },
+    {
+      "description": "deck 5 n1",
+      "deckId": 5,
+      "n": 1,
+      "q": "What is the father of the computer?",
+      "a": "Charles Babbage — designer of the Difference Engine and Analytical Engine in the 1830s. John von Neumann is called the father of the modern computer.",
+      "q_ur": "کمپیوٹر کا بانی کون ہے؟",
+      "a_ur": "چارلس بیبیج — 1830 کی دہائی میں ڈفرنس انجن اور اینالیٹیکل انجن کے ڈیزائنر۔ جان وان نیومن کو جدید کمپیوٹر کا بانی کہا جاتا ہے۔",
+      "expectedId": "182788e77448671034331056f6fc89cc5bbaee97b6c090b93cca057ebc3e7c06",
+      "expectedContentHash": "45265c7efe83496ae46acbb3ed38f4cdba56439896b0614e24d30d49071e123b"
+    },
+    {
+      "description": "deck 5 n2",
+      "deckId": 5,
+      "n": 2,
+      "q": "What is the Internet?",
+      "a": "A global network of interconnected computer networks using TCP/IP to share information.",
+      "q_ur": "انٹرنیٹ کیا ہے؟",
+      "a_ur": "آپس میں جڑے ہوئے کمپیوٹر نیٹ ورکس کا ایک عالمی جال جو معلومات شیئر کرنے کے لیے TCP/IP استعمال کرتا ہے۔",
+      "expectedId": "2bf3edab898496f9cdd00d0f93ef2fe1305b6ed176692d6a9c4ef46d307cf1a0",
+      "expectedContentHash": "869be9d32bdf036ece71f258c80205c30e8f6f01a75f9bfcf2606ee893dd811b"
+    },
+    {
+      "description": "no urdu",
+      "deckId": 9,
+      "n": 1,
+      "q": "  What is   RAM? ",
+      "a": "Random Access Memory.",
+      "q_ur": null,
+      "a_ur": null,
+      "expectedId": "977c5140d26aa1436ae980abba68c136b3f30f193e5bfc7fd41a672d0a363fb1",
+      "expectedContentHash": "391afc3a5a2cb9db3360c55292b1e15d2d5a2a8b5b182184ae4f80b564788bee"
+    }
+  ]
+}

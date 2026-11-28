@@ -6,6 +6,14 @@ plugins {
     id("org.jetbrains.kotlin.plugin.compose")
 }
 
+// google-services.json is gitignored and added by hand (see the Firebase setup
+// checklist). Apply the plugin only when the file is present so the repo builds
+// without it: the app then runs on the bundled-JSON path only, and the Firestore
+// sync sits idle. Once you drop the file in, this activates on the next build.
+if (file("google-services.json").exists()) {
+    apply(plugin = "com.google.gms.google-services")
+}
+
 // Release signing for the in-app updater. The keystore is gitignored; without it
 // (e.g. a fresh clone) release builds fall back to the debug signing config.
 val keystoreProps = Properties().apply {
@@ -98,4 +106,16 @@ dependencies {
     // Real backdrop sampling for the liquid-glass nav: lens + vibrancy
     // drawn from the deck list scrolling underneath the bar.
     implementation("io.github.kyant0:backdrop:1.0.1")
+
+    // Firestore content sync. The google-services plugin (conditionally applied
+    // above) supplies the config; without google-services.json the store falls
+    // back to the legacy hosted-JSON updater and never touches this code.
+    implementation(platform("com.google.firebase:firebase-bom:35.2.0"))
+    implementation("com.google.firebase:firebase-firestore")
+    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-play-services:1.11.0")
+
+    testImplementation("junit:junit:4.13.2")
+    // The real org.json implementation for JVM unit tests (the android.jar stub
+    // only throws).
+    testImplementation("org.json:json:20240303")
 }

@@ -25,23 +25,26 @@ import androidx.lifecycle.lifecycleScope
 import com.bpsc.flashcards.data.AppLang
 import com.bpsc.flashcards.data.AppPrefs
 import com.bpsc.flashcards.data.AppUpdater
-import com.bpsc.flashcards.data.Bank
+import com.bpsc.flashcards.data.CardsStatus
 import com.bpsc.flashcards.data.InstallTracker
 import com.bpsc.flashcards.data.ProgressStore
+import com.bpsc.flashcards.data.QuestionsStore
 import com.bpsc.flashcards.data.ThemeMode
+import com.bpsc.flashcards.data.toCardsStatus
 import com.bpsc.flashcards.data.UpdateStatus
 import com.bpsc.flashcards.ui.DecksScreen
 import com.bpsc.flashcards.ui.StudyScreen
 import com.bpsc.flashcards.ui.theme.BpscFlashTheme
 import com.bpsc.flashcards.ui.theme.DarkPaper
 import com.bpsc.flashcards.ui.theme.LightPaper
+import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.launch
 
 class MainActivity : ComponentActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        val bank = Bank(applicationContext)
+        val questionsStore = QuestionsStore(applicationContext)
         val store = ProgressStore(applicationContext)
         val updater = AppUpdater(applicationContext)
         val systemDark = (resources.configuration.uiMode and Configuration.UI_MODE_NIGHT_MASK) ==
@@ -62,8 +65,8 @@ class MainActivity : ComponentActivity() {
             BpscFlashTheme(darkTheme = theme == ThemeMode.DARK) {
                 Surface(color = MaterialTheme.colorScheme.background, modifier = Modifier.fillMaxSize()) {
                     AppRoot(
-                        bank = bank,
-                        store = store,
+                        store = questionsStore,
+                        progressStore = store,
                         prefs = prefs,
                         updater = updater,
                         lang = lang,
@@ -80,17 +83,18 @@ data class StudyTarget(val deckId: Int, val cardId: String? = null)
 
 @Composable
 fun AppRoot(
-    bank: Bank,
-    store: ProgressStore,
+    store: QuestionsStore,
+    progressStore: ProgressStore,
     prefs: AppPrefs,
     updater: AppUpdater,
     lang: AppLang,
     theme: ThemeMode,
     reduceMotion: Boolean,
 ) {
-    val decks by bank.decks.collectAsState()
-    val states by store.states.collectAsState()
-    val cardsStatus by bank.status.collectAsState()
+    val decks by store.decks.collectAsState()
+    val states by progressStore.states.collectAsState()
+    val cardsStatus by store.status.map { it.toCardsStatus() }
+        .collectAsState(initial = CardsStatus.Idle)
     val updateStatus by updater.status.collectAsState()
     val updateRelease by updater.release.collectAsState()
     val scope = rememberCoroutineScope()
@@ -113,11 +117,12 @@ fun AppRoot(
         window.isNavigationBarContrastEnforced = false
     }
 
-    // Pull the newest cards and check for a newer app version whenever we land on
-    // the deck list. Both are network calls that never block the UI.
+    // Pull the newest cards (Firestore delta, or the hosted-JSON fallback) and check
+    // for a newer app version whenever we land on the deck list. Both are network
+    // calls that never block the UI.
     LaunchedEffect(target) {
         if (target == null) {
-            scope.launch { bank.refresh() }
+            scope.launch { store.sync() }
             updater.check()
         }
     }
@@ -135,7 +140,7 @@ fun AppRoot(
             showUpdate = !updateDismissed && updateRelease != null,
             onToggleLang = { prefs.toggleLang() },
             onToggleTheme = { prefs.toggleTheme() },
-            onRefresh = { scope.launch { bank.refresh() } },
+            onRefresh = { scope.launch { store.sync() } },
             onOpenDeck = { deckId -> target = StudyTarget(deckId) },
             onOpenCard = { deckId, cardId -> target = StudyTarget(deckId, cardId) },
             onDownloadUpdate = { updateRelease?.let { scope.launch { updater.download(it) } } },
@@ -145,15 +150,15 @@ fun AppRoot(
             onDismissUpdate = { updateDismissed = true },
         )
     } else {
-        val deck = remember(open.deckId) { bank.deck(open.deckId) }
+        val deck = remember(open.deckId) { store.deck(open.deckId) }
         BackHandler { target = null }
         StudyScreen(
             deck = deck,
             states = states,
             lang = lang,
             reduceMotion = reduceMotion,
-            onMark = { id, status -> store.mark(id, status) },
-            onResetDeck = { store.resetDeck(deck) },
+            onMark = { id, status -> progressStore.mark(id, status) },
+            onResetDeck = { progressStore.resetDeck(deck) },
             onExit = { target = null },
             startCardId = open.cardId,
         )

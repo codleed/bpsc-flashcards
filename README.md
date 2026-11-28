@@ -1,6 +1,6 @@
 # BPSC Flashcards
 
-A native Android app (Kotlin + Jetpack Compose, Material 3) for practicing the BPSC IT Teacher interview Q&A bank as flash cards. All 900 cards across 18 decks are bundled, and the app refreshes cards live from a hosted JSON file so new questions reach installed phones without reinstalling the app.
+A native Android app (Kotlin + Jetpack Compose, Material 3) for practicing the BPSC IT Teacher interview Q&A bank as flash cards. All 1,164 cards across 8 decks are bundled, and the app applies live content updates by delta sync from Firestore (falling back to a hosted JSON file), so new questions reach installed phones without reinstalling the app.
 
 ## The app
 
@@ -24,11 +24,11 @@ The deck list has two toggles: **English / اردو** and **light / dark**. Both
 
 Cards are content, not code. On every launch the app:
 
-1. Shows the cached/bundled cards instantly (works fully offline).
-2. Fetches `questions.json` from `REMOTE_CARDS_URL` (top of `app/src/main/java/com/bpsc/flashcards/data/Bank.kt`).
-3. Saves it locally and swaps it in. A failed fetch keeps the last good copy and shows a retry hint.
+1. Shows the cards from its **local database** instantly — seeded from the bundled `questions.json` on first run, so a fresh install works fully offline and costs zero content reads.
+2. Reads `meta/content` from Firestore (1 read). If the version matches the local one, it stops. Otherwise it pulls only the questions whose `updatedAt` is newer than the local watermark and applies them to the local database (upserts and soft deletes).
+3. If Firestore is unavailable (offline, or `google-services.json` not yet installed), it falls back to the hosted `questions.json` at `REMOTE_CARDS_URL` (top of `app/src/main/java/com/bpsc/flashcards/data/Cards.kt`), exactly like before. A failed fetch keeps the last good copy and shows a retry hint.
 
-To host your own copy, serve any `questions.json` matching the deck schema and point the constant at it. The JSON is generated from the source markdown files (see below).
+Git stays the source of truth: a push that changes `app/src/main/assets/questions.json` runs the sync script (`.github/workflows/sync-questions.yml`), which writes only new or changed questions to Firestore and soft-deletes removals. The workflow then commits `app/src/main/assets/seed-meta.json` back to the repo — that file is what keeps a fresh install at zero content reads. See `firestore.rules` for who may read or write what, and `scripts/sync-questions/` for the sync itself.
 
 ## App updates (self-hosted)
 
