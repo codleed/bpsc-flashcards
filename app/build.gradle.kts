@@ -127,6 +127,9 @@ implementation(platform("com.google.firebase:firebase-bom:34.9.0"))
     implementation("androidx.credentials:credentials-play-services-auth:1.6.0")
     implementation("com.google.android.libraries.identity.googleid:googleid:1.1.1")
 
+    // Mock interview: the Live API WebSocket, opened directly with the user's own key.
+    implementation("com.squareup.okhttp3:okhttp:4.12.0")
+
     testImplementation("junit:junit:4.13.2")
     // The real org.json implementation for JVM unit tests (the android.jar stub
     // only throws).

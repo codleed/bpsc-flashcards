@@ -226,8 +226,6 @@ sealed interface ServerMessage {
     data class OutputTranscript(val text: String) : ServerMessage
     data object TurnComplete : ServerMessage
     data object Interrupted : ServerMessage
-    /** The panel started a question; drives the on-screen script position. */
-    data class Progress(val questionId: String) : ServerMessage
     /** Connection ends soon; the client reconnects with the resumption handle. */
     data class GoAway(val secondsLeft: Int?) : ServerMessage
     /** New handle to resume with after a drop. */
