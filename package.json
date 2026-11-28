@@ -1,0 +1,16 @@
+{
+  "name": "bpsc-flashcards",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Tooling for the BPSC Flashcards content pipeline (questions.json -> Firestore) and rules tests.",
+  "scripts": {
+    "sync": "npm --prefix scripts/sync-questions run sync",
+    "sync:dry": "npm --prefix scripts/sync-questions run sync -- --dry-run",
+    "test:rules": "firebase emulators:exec --only firestore --project demo-test \"node scripts/test-rules.mjs\""
+  },
+  "devDependencies": {
+    "@firebase/rules-unit-testing": "6.0.0",
+    "firebase-tools": "15.37.0"
+  }
+}

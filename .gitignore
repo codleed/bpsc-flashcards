@@ -2,7 +2,10 @@
 .gradle/
 build/
 .kotlin/
-local.properties
+local.properties/
+
+# Node tooling (Firebase sync script + rules tests)
+node_modules/
 
 # Release signing — never commit the keystore or its passwords
 keystore/
