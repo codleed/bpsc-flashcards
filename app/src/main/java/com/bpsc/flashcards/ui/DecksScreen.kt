@@ -88,7 +88,6 @@ import androidx.compose.ui.unit.sp
 import androidx.compose.ui.util.lerp
 import com.bpsc.flashcards.R
 import com.bpsc.flashcards.data.AppLang
-import com.bpsc.flashcards.data.AuthState
 import com.bpsc.flashcards.data.CardsStatus
 import com.bpsc.flashcards.data.CardStatus
 import com.bpsc.flashcards.data.Deck
@@ -212,10 +211,7 @@ fun DecksScreen(
     onDownloadUpdate: () -> Unit = {},
     onInstallUpdate: () -> Unit = {},
     onDismissUpdate: () -> Unit = {},
-    authState: AuthState = AuthState.Unknown,
-    authError: String? = null,
-    onGoogleSignIn: () -> Unit = {},
-    onEmailSignIn: (String, String, Boolean) -> Unit = { _, _, _ -> },
+    accountLabel: String? = null,
     onSignOut: () -> Unit = {},
 ) {
     val strings = LocalAppStrings.current
@@ -301,10 +297,7 @@ fun DecksScreen(
                             colors = colors,
                             onToggleLang = onToggleLang,
                             onToggleTheme = onToggleTheme,
-                            authState = authState,
-                            authError = authError,
-                            onGoogleSignIn = onGoogleSignIn,
-                            onEmailSignIn = onEmailSignIn,
+                            accountLabel = accountLabel,
                             onSignOut = onSignOut,
                         )
                     }
@@ -1204,10 +1197,7 @@ private fun ThemeBody(
     colors: PaperColors,
     onToggleLang: () -> Unit,
     onToggleTheme: () -> Unit,
-    authState: AuthState,
-    authError: String?,
-    onGoogleSignIn: () -> Unit,
-    onEmailSignIn: (String, String, Boolean) -> Unit,
+    accountLabel: String?,
     onSignOut: () -> Unit,
 ) {
     // Floral background image (Pexels, free): faint, recorded into `backdrop`.
@@ -1243,19 +1233,7 @@ private fun ThemeBody(
         item {
             Text("Preferences", style = PaperType.eyebrow, color = colors.ink)
             Spacer(Modifier.height(8.dp))
-            Text("Account & preferences", style = PaperType.title, color = colors.ink)
-        }
-
-
-        item {
-            Spacer(Modifier.height(26.dp))
-            AccountSection(
-                authState = authState,
-                authError = authError,
-                onGoogleSignIn = onGoogleSignIn,
-                onEmailSignIn = onEmailSignIn,
-                onSignOut = onSignOut,
-            )
+            Text("Language & theme", style = PaperType.title, color = colors.ink)
         }
 
         item {
@@ -1331,12 +1309,24 @@ private fun ThemeBody(
 
         item {
             Spacer(Modifier.height(26.dp))
+            Text("ACCOUNT", style = PaperType.micro, color = colors.ink)
+            Spacer(Modifier.height(8.dp))
             Text(
-                "Progress syncs to your account when you're signed in; otherwise it stays on " +
-                    "this device. Updating the app keeps it either way.",
-                style = PaperType.small,
+                accountLabel ?: "Not signed in",
+                style = PaperType.title,
                 color = colors.ink,
             )
+            if (accountLabel != null) {
+                Spacer(Modifier.height(6.dp))
+                Text(
+                    "Your mastered cards and settings sync across devices. " +
+                        "Updating the app keeps them either way.",
+                    style = PaperType.small,
+                    color = colors.ink,
+                )
+                Spacer(Modifier.height(12.dp))
+                ActionChip("Sign out", onClick = onSignOut)
+            }
         }
         }
     }

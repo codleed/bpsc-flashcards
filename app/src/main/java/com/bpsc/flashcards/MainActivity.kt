@@ -26,6 +26,7 @@ import androidx.lifecycle.lifecycleScope
 import com.bpsc.flashcards.data.AppLang
 import com.bpsc.flashcards.data.AppPrefs
 import com.bpsc.flashcards.data.AppUpdater
+import com.bpsc.flashcards.data.AuthState
 import com.bpsc.flashcards.data.AuthStore
 import com.bpsc.flashcards.data.CardsStatus
 import com.bpsc.flashcards.data.InstallTracker
@@ -35,6 +36,7 @@ import com.bpsc.flashcards.data.QuestionsStore
 import com.bpsc.flashcards.data.ThemeMode
 import com.bpsc.flashcards.data.toCardsStatus
 import com.bpsc.flashcards.data.UpdateStatus
+import com.bpsc.flashcards.ui.AuthScreen
 import com.bpsc.flashcards.ui.DecksScreen
 import com.bpsc.flashcards.ui.StudyScreen
 import com.bpsc.flashcards.ui.theme.BpscFlashTheme
@@ -58,9 +60,6 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         val questionsStore = QuestionsStore(applicationContext)
         val authStore = AuthStore(applicationContext)
-        // Guests are first-class: an anonymous session so progress has a uid to
-        // sync under and can later link to a real account without data loss.
-        lifecycleScope.launch { authStore.ensureSignedIn() }
         // The bank must load first: its ids drive the one-time legacy-key
         // migration for progress saved before cards got content-derived ids.
         val store = ProgressStore(applicationContext, questionsStore.legacyProgressIds())
@@ -81,19 +80,43 @@ class MainActivity : ComponentActivity() {
         setContent {
             val lang by prefs.lang.collectAsState()
             val theme by prefs.theme.collectAsState()
+            val authState by authStore.state.collectAsState()
+            val authError by authStore.error.collectAsState()
             // App chrome stays English in every language; `lang` only flips card text.
             BpscFlashTheme(darkTheme = theme == ThemeMode.DARK) {
                 Surface(color = MaterialTheme.colorScheme.background, modifier = Modifier.fillMaxSize()) {
-                    AppRoot(
-                        store = questionsStore,
-                        progressStore = store,
-                        authStore = authStore,
-                        prefs = prefs,
-                        updater = updater,
-                        lang = lang,
-                        theme = theme,
-                        reduceMotion = animationsOff,
-                    )
+                    // The app lives behind the auth screen: signed out (or still
+                    // restoring the session) shows it, and only a signed-in
+                    // session opens the decks.
+                    when (authState) {
+                        is AuthState.SignedIn, is AuthState.Guest -> AppRoot(
+                            store = questionsStore,
+                            progressStore = store,
+                            authStore = authStore,
+                            prefs = prefs,
+                            updater = updater,
+                            lang = lang,
+                            theme = theme,
+                            reduceMotion = animationsOff,
+                        )
+
+                        is AuthState.Unknown -> Unit
+
+                        is AuthState.SignedOut -> AuthScreen(
+                            onGoogleSignIn = {
+                                authStore.clearError()
+                                lifecycleScope.launch { authStore.signInWithGoogle(this@MainActivity) }
+                            },
+                            onEmailSignIn = { email, password, signUp ->
+                                authStore.clearError()
+                                lifecycleScope.launch {
+                                    if (signUp) authStore.signUpWithEmail(email, password)
+                                    else authStore.signInWithEmail(email, password)
+                                }
+                            },
+                            error = authError,
+                        )
+                    }
                 }
             }
         }
@@ -118,9 +141,6 @@ fun AppRoot(
     val cardsStatus by store.status.map { it.toCardsStatus() }
         .collectAsState(initial = CardsStatus.Idle)
     val authState by authStore.state.collectAsState()
-    val authError by authStore.error.collectAsState()
-    val authScope = rememberCoroutineScope()
-    val activityContext = LocalContext.current
     val updateStatus by updater.status.collectAsState()
     val updateRelease by updater.release.collectAsState()
     val scope = rememberCoroutineScope()
@@ -174,18 +194,10 @@ fun AppRoot(
                 (updateStatus as? UpdateStatus.Downloaded)?.let { updater.install(it.file) }
             },
             onDismissUpdate = { updateDismissed = true },
-            authState = authState,
-            authError = authError,
-            onGoogleSignIn = {
-                authStore.clearError()
-                authScope.launch { authStore.signInWithGoogle(activityContext) }
-            },
-            onEmailSignIn = { email, password, signUp ->
-                authStore.clearError()
-                authScope.launch {
-                    if (signUp) authStore.signUpWithEmail(email, password)
-                    else authStore.signInWithEmail(email, password)
-                }
+            accountLabel = when (val auth = authState) {
+                is AuthState.SignedIn -> auth.email ?: "Signed in with Google"
+                is AuthState.Guest -> "Guest"
+                else -> null
             },
             onSignOut = { authStore.signOut() },
         )
