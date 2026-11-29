@@ -43,7 +43,9 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.shadow
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.drawscope.ContentDrawScope
+import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalDensity
@@ -52,6 +54,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.bpsc.flashcards.R
+import com.bpsc.flashcards.data.Analytics
 import com.bpsc.flashcards.data.AppLang
 import com.bpsc.flashcards.data.Card
 import com.bpsc.flashcards.data.CardStatus
@@ -109,6 +112,17 @@ fun StudyScreen(
     }
 
     val sessionDone = index >= queue.size
+
+    // One event per finished round — the completion half of the study funnel.
+    // The effect re-fires when a revisit round starts (sessionDone flips back),
+    // so each round is counted exactly once. Browsing from a search hit is not
+    // a round: the counter never reaches the end on its own.
+    LaunchedEffect(sessionDone) {
+        if (sessionDone && !browse) {
+            Analytics.studyRoundComplete(deck.id, round, queue.size)
+        }
+    }
+
     val knownInDeck = deck.cards.count { states[it.id] == CardStatus.KNOWN }
     val againInDeck = deck.cards.count { states[it.id] == CardStatus.AGAIN }
 
@@ -126,15 +140,21 @@ fun StudyScreen(
         val backdrop = rememberLayerBackdrop(onDraw = backdropDraw)
         Box(Modifier.fillMaxSize().padding(insets)) {
             // Recorded page layer; the glass card is NOT part of it (no glass-on-glass loop).
-            // A faint floral backdrop (Pexels, free) gives the liquid glass
-            // real colour + detail to refract, and is recorded into `backdrop`.
+            // Full-opacity background image gives the liquid glass real colour +
+            // detail to refract, and is recorded into `backdrop`.
             Box(Modifier.fillMaxSize().layerBackdrop(backdrop)) {
                 Image(
-                    painter = painterResource(R.drawable.floral_background),
+                    painter = painterResource(R.drawable.flashcard_background),
                     contentDescription = null,
                     contentScale = ContentScale.Crop,
-                    modifier = Modifier.fillMaxSize().alpha(0.18f),
+                    modifier = Modifier.fillMaxSize().alpha(1f),
                 )
+            }
+            // Dark-mode only: dim the bright full-opacity photo so it isn't
+            // glaring on a dark screen. A pure scrim layer; not recorded into
+            // `backdrop`, so glass still samples the photo, just shaded.
+            if (backgroundColor.value.luminance() < 0.5f) {
+                Box(Modifier.fillMaxSize().background(Color.Black.copy(alpha = 0.45f)))
             }
             Column(Modifier.fillMaxSize()) {
             Row(
@@ -404,6 +424,10 @@ private fun CardFace(backdrop: Backdrop, content: @Composable () -> Unit) {
                 shape = { shape },
                 effects = {
                     vibrancy()
+                    // Frosted-glass blur on what's behind the card. Blur only
+                    // touches the sampled backdrop; the card's own text is drawn
+                    // on top afterwards and stays crisp.
+                    blur(16.dp.toPx())
                     lens(
                         refractionHeight = 24.dp.toPx(),
                         refractionAmount = 48.dp.toPx(),
@@ -463,6 +487,10 @@ private fun ActionBar(
     }
 }
 
+// Dark navigation ink for prev/next + counter.
+private val NavInk = Color(0xFF111111)
+private val NavInkDisabled = Color(0xFF111111).copy(alpha = 0.38f)
+
 @Composable
 private fun NavRow(
     index: Int,
@@ -484,7 +512,8 @@ private fun NavRow(
         Text(
             strings.counter(index + 1, total),
             style = InkType.counter,
-            color = MaterialTheme.colorScheme.onSurfaceVariant,
+            // Dark navigation text for legibility on the photo background.
+            color = NavInk,
             modifier = Modifier.weight(1f),
             textAlign = TextAlign.Center,
         )
@@ -500,7 +529,8 @@ private fun NavRow(
 @Composable
 private fun NavButton(label: String, icon: Int, enabled: Boolean, onClick: () -> Unit) {
     val scheme = MaterialTheme.colorScheme
-    val color = if (enabled) scheme.onSurfaceVariant else scheme.outlineVariant
+    // Dark navigation ink; disabled items stay slightly lighter.
+    val color = if (enabled) NavInk else NavInkDisabled
     Row(
         Modifier
             .clip(RoundedCornerShape(8.dp))
@@ -629,3 +659,11 @@ private fun SecondaryButton(label: String, onClick: () -> Unit) {
         Text(label, style = InkType.eyebrow)
     }
 }
+
+
+
+
+
+
+
+

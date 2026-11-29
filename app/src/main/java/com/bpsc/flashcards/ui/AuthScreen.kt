@@ -67,7 +67,7 @@ fun AuthScreen(
 
     Box(modifier.fillMaxSize().background(colors.paper)) {
         Image(
-            painter = painterResource(R.drawable.floral_background),
+            painter = painterResource(R.drawable.interview_background),
             contentDescription = null,
             contentScale = ContentScale.Crop,
             modifier = Modifier.fillMaxSize().alpha(0.7f),
@@ -254,3 +254,6 @@ internal fun ActionChip(
         Text(label, style = PaperType.small, color = colors.ink)
     }
 }
+
+
+

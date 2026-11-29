@@ -87,6 +87,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.util.lerp
 import com.bpsc.flashcards.R
+import com.bpsc.flashcards.data.Analytics
 import com.bpsc.flashcards.data.AppLang
 import com.bpsc.flashcards.data.CardsStatus
 import com.bpsc.flashcards.data.CardStatus
@@ -97,6 +98,7 @@ import com.kyant.backdrop.Backdrop
 import com.kyant.backdrop.backdrops.layerBackdrop
 import com.kyant.backdrop.backdrops.rememberLayerBackdrop
 import com.kyant.backdrop.drawBackdrop
+import com.kyant.backdrop.effects.blur
 import com.kyant.backdrop.effects.lens
 import com.kyant.backdrop.effects.vibrancy
 import com.kyant.backdrop.highlight.Highlight
@@ -154,6 +156,7 @@ private fun WhatsAppButton(colors: PaperColors, modifier: Modifier = Modifier) {
         )
         try {
             context.startActivity(schemeIntent)
+            Analytics.contactDeveloper()
         } catch (_: ActivityNotFoundException) {
             try {
                 context.startActivity(httpIntent)
@@ -947,6 +950,9 @@ private val ArabicRange: CharRange = '\u0600'..'\u06FF'
 /** The ink capsule's inset from its own rounded edge to the row of tabs. */
 private val NavInset = 8.dp
 
+/** Frosted-glass blur for the bottom bar track: hides anything behind it. */
+private val BottomNavBlur = 16.dp
+
 /**
  * Liquid-glass bottom bar (Backdrop "Glass Bottom Bar").
  *
@@ -1046,6 +1052,10 @@ private fun GlassSlidingBar(
                     shape = { RoundedCornerShape(barCorner) },
                     effects = {
                         vibrancy()
+                        // Real frosted glass: blur whatever is behind the bar so
+                        // its text/screenshots aren't readable through it, then
+                        // lens refraction on top. Padding covers the lens edges.
+                        blur(BottomNavBlur.toPx())
                         lens(
                             refractionHeight = barLensHeight.toPx(),
                             refractionAmount = barLensAmount.toPx(),
@@ -1119,7 +1129,7 @@ private fun GlassBottomBar(
             NavTab(R.drawable.ic_grid, "Decks", selected == 0, colors, Modifier.weight(1f)) { onSelect(0) }
             NavTab(R.drawable.ic_search, "Search", selected == 1, colors, Modifier.weight(1f)) { onSelect(1) }
             NavTab(R.drawable.ic_mic, "Interview", selected == 2, colors, Modifier.weight(1f)) { onSelect(2) }
-            NavTab(R.drawable.ic_sliders, "Theme", selected == 3, colors, Modifier.weight(1f)) { onSelect(3) }
+            NavTab(R.drawable.ic_sliders, "Settings", selected == 3, colors, Modifier.weight(1f)) { onSelect(3) }
         }
     }
 }
@@ -1140,10 +1150,14 @@ private fun NavTab(
     // too pale to read against the paper-coloured glass pill.
     val darkSurface = colors.paper.luminance() < 0.5f
     val ink by animateColorAsState(
-        targetValue = if (active) {
-            if (darkSurface) Color.White else colors.navActiveInk
+        // Dark theme: EVERY tab's icon + label is white, selected or not, so
+        // the bar reads on any backdrop. Light theme keeps navActiveInk/muted.
+        targetValue = if (darkSurface) {
+            Color.White
+        } else if (active) {
+            colors.navActiveInk
         } else {
-            if (darkSurface) colors.navIcon else colors.muted
+            colors.muted
         },
         animationSpec = tween(durationMillis = 240, delayMillis = 110),
         label = "nav-ink",
@@ -1205,8 +1219,8 @@ private fun ThemeBody(
     accountLabel: String?,
     onSignOut: () -> Unit,
 ) {
-    // Floral background image (Pexels, free): faint, recorded into `backdrop`.
-    // The liquid-glass toggles are clear with no tint; the floral page gives
+    // Page background image, recorded into `backdrop`.
+    // The liquid-glass toggles are clear with no tint; the image gives
     // the glass something to sit over and be read against.
     //
     // The toggles render INSIDE the screen-level `layerBackdrop`, so - exactly
@@ -1225,7 +1239,7 @@ private fun ThemeBody(
     Box(Modifier.fillMaxSize()) {
         Box(Modifier.fillMaxSize().layerBackdrop(themeBackdrop)) {
             Image(
-                painter = painterResource(R.drawable.floral_background),
+                painter = painterResource(R.drawable.interview_background),
                 contentDescription = null,
                 contentScale = ContentScale.Crop,
                 modifier = Modifier.fillMaxSize().alpha(0.7f),
@@ -1238,7 +1252,7 @@ private fun ThemeBody(
         item {
             Text("Preferences", style = PaperType.eyebrow, color = colors.ink)
             Spacer(Modifier.height(8.dp))
-            Text("Language & theme", style = PaperType.title, color = colors.ink)
+            Text("Settings", style = PaperType.title, color = colors.ink)
         }
 
         item {
@@ -1298,6 +1312,9 @@ private fun ThemeBody(
                 onCheckedChange = { on ->
                     shareAnonymousUsage = on
                     InstallTracker.setConsent(context, on)
+                    // Firebase Analytics rides this same switch: off by default,
+                    // on only while the user keeps it on.
+                    Analytics.setEnabled(on)
                     if (on) analyticsScope.launch { InstallTracker.onAppStart(context) }
                 },
             )
@@ -1305,7 +1322,8 @@ private fun ThemeBody(
             Text(
                 "Share anonymous app usage. Sends a random per-install ID plus app " +
                     "version and device model — never a name, account, contacts, location, " +
-                    "or anything that identifies you — so the developer can count installs. " +
+                    "or card content — so the developer can count installs and see which " +
+                    "features get used. " +
                     "Off by default; nothing is sent unless you turn this on.",
                 style = PaperType.small,
                 color = colors.ink,
@@ -1409,3 +1427,8 @@ private fun GlassToggle(
         }
     }
 }
+
+
+
+
+
