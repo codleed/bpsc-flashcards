@@ -1,11 +1,33 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-  Debug-only overlay. Lets `node tools/mock-update.mjs` serve the fake update
-  manifest over plain HTTP so the update flow can be tested without publishing a
-  release. Cleartext is DISABLED in the release build (default for API 28+), so
-  this never applies to the APK users download.
+  Debug-only overlay. Two things, neither of which reaches the release build:
+
+  1. Cleartext HTTP, so `node tools/mock-update.mjs` can serve the fake update
+     manifest over plain HTTP (http://192.168.100.83:8787/version.json) and the
+     update flow can be rehearsed without publishing a release. Cleartext is
+     DISABLED in the release build (default for API 28+), so this never applies
+     to the APK users download.
+  2. The preview harness: the mock-interview tab without the auth gate.
 -->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
-    <application android:usesCleartextTraffic="true" />
+    <application android:usesCleartextTraffic="true">
+        <activity
+            android:name=".InterviewPreviewActivity"
+            android:exported="true"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.BpscFlash"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".interview.InterviewStatesPreviewActivity"
+            android:exported="true"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.BpscFlash" />
+    </application>
+
 </manifest>

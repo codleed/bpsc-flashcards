@@ -144,6 +144,25 @@ class LiveProtocolTest {
         assertEquals(LiveProtocol.ErrorCode.LIVE_ERROR, LiveProtocol.classifyError("connection reset"))
     }
 
+    /**
+     * The real close OkHttp reports for a rejected key. It used to be dropped
+     * on the floor (no onClosing override), which left the app spinning on
+     * "connecting" with no message; it must classify as a key problem.
+     */
+    @Test
+    fun `the live api close reason for a bad key classifies as a key problem`() {
+        assertEquals(
+            LiveProtocol.ErrorCode.MISSING_KEY,
+            LiveProtocol.classifyError("API key not valid. Please pass a valid API key."),
+        )
+        assertEquals(
+            LiveProtocol.ErrorCode.MODEL_NOT_FOUND,
+            LiveProtocol.classifyError("models/gemini-3.8-live is not found or does not support the requested operation."),
+        )
+        // A close with no reason at all is a drop, not a key problem.
+        assertEquals(LiveProtocol.ErrorCode.LIVE_ERROR, LiveProtocol.classifyError(""))
+    }
+
     @Test
     fun `system instruction guards the reference answers and names the wrap up`() {
         assertTrue(instruction.contains("Never read them out or reveal them"))

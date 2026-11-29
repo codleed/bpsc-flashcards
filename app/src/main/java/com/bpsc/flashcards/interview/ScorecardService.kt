@@ -1,5 +1,7 @@
 package com.bpsc.flashcards.interview
 
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
 import okhttp3.MediaType.Companion.toMediaType
 import okhttp3.OkHttpClient
 import okhttp3.Request
@@ -19,11 +21,21 @@ import java.util.concurrent.TimeUnit
 object ScorecardService {
 
     /**
-     * A widely available text model (the prototype used an AI-Studio-only
-     * preview, which BYO keys elsewhere may not have). One call per interview
-     * sits far inside the free tier's text limits.
+     * Text models for the scorecard, fastest first.
+     *
+     * `gemini-4-hydrogen` is the prototype's choice and the only one that
+     * answers in seconds (~6 s). The newer `gemini-3.8-flash` takes over two
+     * minutes on the same prompt, which used to outlast the HTTP read timeout
+     * and lose the whole interview. Google also retires pinned ids without
+     * notice (gemini-2.5-flash now 404s), so the chain falls through instead of
+     * leaving the candidate without a scorecard.
      */
-    const val MODEL = "gemini-2.5-flash"
+    val MODEL_CHAIN = listOf(
+        "gemini-3.1-flash-lite",
+        "gemini-3.5-flash-lite",
+        "gemini-4-hydrogen",
+        "gemini-3.8-flash",
+    )
 
     const val SYSTEM_INSTRUCTION =
         "You are an impartial Balochistan Public Service Commission (BPSC) IT Teacher interview evaluator. " +
@@ -171,18 +183,50 @@ class ScorecardClient(private val apiKey: String) {
 
     private val client = OkHttpClient.Builder()
         .connectTimeout(30, TimeUnit.SECONDS)
-        .readTimeout(120, TimeUnit.SECONDS) // the judgement call can think
+        // The judgement call can think for a long time: a slow model on this
+        // prompt has been measured at ~155 s, and a timeout here throws away an
+        // interview that was already given.
+        .readTimeout(240, TimeUnit.SECONDS)
         .build()
+
+    /** A rejected call that already knows why (so the caller can decide to retry). */
+    private class ScorecardHttpException(
+        val code: LiveProtocol.ErrorCode,
+        message: String,
+    ) : Exception(message)
+
+    /** Server-side wobble that a different model may not have. */
+    private val TRANSIENT_ERROR = Regex("503|unavailable|overloaded|high demand|deadline|timeout")
 
     /** @return the parsed scorecard, or an error message (quota/key/network). */
     suspend fun score(
         transcript: String,
         questions: List<InterviewQuestion>,
-        model: String = ScorecardService.MODEL,
-    ): Result<ScorecardResult> {
+        models: List<String> = ScorecardService.MODEL_CHAIN,
+    ): Result<ScorecardResult> = withContext(Dispatchers.IO) {
         val prompt = ScorecardService.buildPrompt(transcript, questions)
         val body = ScorecardService.buildRequestBody(prompt)
             .toRequestBody(JSON_MEDIA)
+        var lastError: Throwable? = null
+        for (model in models) {
+            val result = attempt(model, body)
+            result.getOrNull()?.let { return@withContext Result.success(it) }
+            val error = result.exceptionOrNull() ?: continue
+            lastError = error
+            android.util.Log.d("BPSC", "score failed model=$model: ${error.javaClass.simpleName}: ${error.message}")
+            // Only a retired/unavailable model or a transient server hiccup is
+            // worth trying elsewhere; a bad key or a spent quota would fail on
+            // every model, and retrying it just wastes the candidate's time.
+            val code = (error as? ScorecardHttpException)?.code
+            val retryable = code == LiveProtocol.ErrorCode.MODEL_NOT_FOUND ||
+                error is java.io.InterruptedIOException || // read timeout
+                TRANSIENT_ERROR.containsMatchIn(error.message.orEmpty().lowercase())
+            if (!retryable) return@withContext Result.failure(error)
+        }
+        Result.failure(lastError ?: IllegalStateException("Scoring failed."))
+    }
+
+    private suspend fun attempt(model: String, body: okhttp3.RequestBody): Result<ScorecardResult> {
         val request = Request.Builder()
             .url("https://generativelanguage.googleapis.com/v1beta/models/$model:generateContent?key=$apiKey")
             .post(body)
@@ -190,23 +234,33 @@ class ScorecardClient(private val apiKey: String) {
         return runCatching {
             client.newCall(request).execute().use { response ->
                 val text = response.body?.string().orEmpty()
+                android.util.Log.d("BPSC", "score model=$model code=${response.code} len=${text.length}")
                 if (!response.isSuccessful) {
-                    val message = runCatching { JSONObject(text).optString("message") }.getOrNull()
-                    error(scorecardErrorMessage(text, message))
+                    // Google puts the readable reason under `error.message`; the
+                    // top-level `message` key only exists in some proxies' errors.
+                    val apiMessage = runCatching {
+                        JSONObject(text).optJSONObject("error")?.optString("message")
+                            ?.takeIf { it.isNotBlank() }
+                            ?: JSONObject(text).optString("message").takeIf { it.isNotBlank() }
+                    }.getOrNull()
+                    val classified = LiveProtocol.classifyError(apiMessage ?: text)
+                    throw ScorecardHttpException(classified, scorecardErrorMessage(classified, apiMessage))
                 }
-                ScorecardService.parseResult(ScorecardService.extractText(text))
+                val payload = ScorecardService.extractText(text)
+                if (payload.isBlank()) error("The panel returned an empty scorecard. Try again.")
+                ScorecardService.parseResult(payload)
             }
         }
     }
 
-    private fun scorecardErrorMessage(body: String, apiMessage: String?): String {
-        val classified = LiveProtocol.classifyError(apiMessage ?: body)
-        return when (classified) {
-            LiveProtocol.ErrorCode.QUOTA_EXCEEDED -> "Your key's free quota is used up — the scorecard needs one text call. Try again later or use another key."
-            LiveProtocol.ErrorCode.MISSING_KEY -> "That Gemini API key didn't work — check it in settings."
-            LiveProtocol.ErrorCode.MODEL_NOT_FOUND -> "The scoring model is unavailable on your key: $apiMessage"
-            LiveProtocol.ErrorCode.LIVE_ERROR -> apiMessage ?: "Scoring failed."
-        }
+    private fun scorecardErrorMessage(
+        classified: LiveProtocol.ErrorCode,
+        apiMessage: String?,
+    ): String = when (classified) {
+        LiveProtocol.ErrorCode.QUOTA_EXCEEDED -> "Your key's free quota is used up — the scorecard needs one text call. Try again later or use another key."
+        LiveProtocol.ErrorCode.MISSING_KEY -> "That Gemini API key didn't work — check it in settings."
+        LiveProtocol.ErrorCode.MODEL_NOT_FOUND -> "The scoring model is unavailable on your key: ${apiMessage ?: "not found"}"
+        LiveProtocol.ErrorCode.LIVE_ERROR -> apiMessage ?: "Scoring failed."
     }
 
     private companion object {

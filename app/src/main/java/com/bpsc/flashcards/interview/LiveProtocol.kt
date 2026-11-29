@@ -14,6 +14,14 @@ object LiveProtocol {
     const val REPORT_PROGRESS = "report_progress"
     const val WRAP_UP = "WRAP_UP"
 
+    /**
+     * The panel only starts talking when the candidate opens the floor: the
+     * Live API sends `setupComplete` and then waits. The prototype sends this
+     * same turn right after connecting; without it the session sits silent
+     * (and the screen looks like it never left "connecting").
+     */
+    const val BEGIN = "Begin the interview now."
+
     // ---------------------------------------------------------------- client
 
     /** Opens the session: audio out, the panel instruction, the progress tool. */

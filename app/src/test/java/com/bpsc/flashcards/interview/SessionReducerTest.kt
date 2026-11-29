@@ -87,6 +87,20 @@ class SessionReducerTest {
         assertEquals(1, state.turns.size) // what was said is still scoreable
     }
 
+    /**
+     * A session the server rejected never reaches LIVE, and its message has to
+     * survive the stop that follows — that message is the only thing the
+     * screen has to show, and the only reason the hang was invisible.
+     */
+    @Test
+    fun `a connecting failure keeps its message through the stop`() {
+        var state = SessionReducer.reduce(InterviewUiState(questions = questions), InterviewEvent.Connecting("gemini-x"))
+        state = SessionReducer.reduce(state, InterviewEvent.Failed("That Gemini API key didn't work — check it in settings."))
+        state = SessionReducer.reduce(state, InterviewEvent.Ended)
+        assertEquals("That Gemini API key didn't work — check it in settings.", state.error)
+        assertEquals(InterviewUiState.Phase.ENDED, state.phase)
+    }
+
     @Test
     fun `scorecard transcript merges same-role fragments into readable turns`() {
         val turns = listOf(
