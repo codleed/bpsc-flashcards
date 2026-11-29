@@ -119,6 +119,9 @@ dependencies {
 implementation(platform("com.google.firebase:firebase-bom:34.9.0"))
     implementation("com.google.firebase:firebase-firestore")
     implementation("com.google.firebase:firebase-auth")
+    // Analytics. Collects nothing until Analytics.start() flips it on, and that
+    // only happens inside the app's own opt-in switch (see data/Analytics.kt).
+    implementation("com.google.firebase:firebase-analytics")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-play-services:1.11.0")
 
     // Google sign-in via Credential Manager (no Play-services-auth dependency,

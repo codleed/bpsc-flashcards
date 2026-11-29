@@ -109,6 +109,11 @@ class AppUpdater(private val context: Context) {
         val newer = info?.takeIf { it.versionCode > installedCode }
         _release.value = newer ?: existing
         val known = _release.value
+        // A genuinely new release (not one we already knew about) is the moment
+        // worth counting; every later launch re-checking sees UpToDate instead.
+        if (newer != null && newer.versionCode != existing?.versionCode) {
+            Analytics.updateAvailable(newer.versionName, newer.versionCode)
+        }
         _status.value = if (known != null) UpdateStatus.Available(known) else UpdateStatus.UpToDate
     }
 
@@ -196,7 +201,10 @@ class AppUpdater(private val context: Context) {
                     return@withContext UpdateStatus.Failed("checksum mismatch").also { _status.value = it }
                 }
 
-                UpdateStatus.Downloaded(file).also { _status.value = it }
+                UpdateStatus.Downloaded(file).also {
+                    _status.value = it
+                    Analytics.updateDownloaded(release.versionCode)
+                }
             } catch (e: Exception) {
                 UpdateStatus.Failed(e.message ?: "download failed").also { _status.value = it }
             }
@@ -224,6 +232,8 @@ class AppUpdater(private val context: Context) {
         }
         try {
             appContext.startActivity(intent)
+            // The version arriving is the published release, not what runs now.
+            Analytics.updateInstallStarted(_release.value?.versionCode ?: installedCode)
         } catch (e: Exception) {
             Log.w(TAG, "could not launch installer: ${e.message}")
             openInstallPermissionSettings()

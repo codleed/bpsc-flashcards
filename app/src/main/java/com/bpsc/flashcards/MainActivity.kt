@@ -23,16 +23,19 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalView
 import androidx.core.view.WindowCompat
 import androidx.lifecycle.lifecycleScope
+import com.bpsc.flashcards.data.Analytics
 import com.bpsc.flashcards.data.AppLang
 import com.bpsc.flashcards.data.AppPrefs
 import com.bpsc.flashcards.data.AppUpdater
 import com.bpsc.flashcards.data.AuthState
 import com.bpsc.flashcards.data.AuthStore
 import com.bpsc.flashcards.data.CardsStatus
+import com.bpsc.flashcards.data.CardStatus
 import com.bpsc.flashcards.data.InstallTracker
 import com.bpsc.flashcards.data.ProgressStore
 import com.bpsc.flashcards.data.ProgressSyncer
 import com.bpsc.flashcards.data.QuestionsStore
+import com.bpsc.flashcards.data.SyncStatus
 import com.bpsc.flashcards.data.ThemeMode
 import com.bpsc.flashcards.data.toCardsStatus
 import com.bpsc.flashcards.data.UpdateStatus
@@ -71,6 +74,9 @@ class MainActivity : ComponentActivity() {
         syncer = ProgressSyncer(applicationContext, authStore, store, prefs)
         // Anonymous, opt-in install counting; no-op unless the user enabled it.
         lifecycleScope.launch { InstallTracker.onAppStart(applicationContext) }
+        // Analytics rides the same consent flag: collection stays off until the
+        // user turns the Privacy toggle on, here or in Settings.
+        Analytics.start(applicationContext, InstallTracker.isConsented(applicationContext))
         val animationsOff = Settings.Global.getFloat(
             contentResolver,
             Settings.Global.ANIMATOR_DURATION_SCALE,
@@ -141,12 +147,36 @@ fun AppRoot(
     val states by progressStore.states.collectAsState()
     val cardsStatus by store.status.map { it.toCardsStatus() }
         .collectAsState(initial = CardsStatus.Idle)
+    // Raw sync state, for one analytics event per sync outcome (the mapped
+    // CardsStatus is the same facts in the UI's shape).
+    val syncStatus by store.status.collectAsState(initial = SyncStatus.Idle)
     val authState by authStore.state.collectAsState()
     val updateStatus by updater.status.collectAsState()
     val updateRelease by updater.release.collectAsState()
     val scope = rememberCoroutineScope()
     var target by remember { mutableStateOf<StudyTarget?>(null) }
     var updateDismissed by remember { mutableStateOf(false) }
+
+    // Preferences become user properties so the console can segment by language
+    // and theme without the app ever sending the content itself.
+    LaunchedEffect(lang) { Analytics.userProperty("app_language", if (lang == AppLang.UR) "urdu" else "english") }
+    LaunchedEffect(theme) {
+        Analytics.userProperty("app_theme", if (theme == ThemeMode.DARK) "dark" else "light")
+    }
+
+    // Deck list vs. study screen: the two full-screen surfaces of the app.
+    LaunchedEffect(target) {
+        Analytics.screen(if (target == null) "decks" else "study")
+    }
+
+    // One event per sync outcome: fresh cards applied, or the sync failed.
+    LaunchedEffect(syncStatus) {
+        when (val s = syncStatus) {
+            is SyncStatus.Synced -> Analytics.contentSynced(s.changed, s.total)
+            is SyncStatus.Stale -> Analytics.log("content_sync_failed")
+            else -> Unit
+        }
+    }
 
     // The window is edge-to-edge on Android 15 (targetSdk 35), so the system bar
     // icons need to flip with in-app light/dark — the activity theme stays light.
@@ -188,8 +218,15 @@ fun AppRoot(
             onToggleLang = { prefs.toggleLang() },
             onToggleTheme = { prefs.toggleTheme() },
             onRefresh = { scope.launch { store.sync() } },
-            onOpenDeck = { deckId -> target = StudyTarget(deckId) },
-            onOpenCard = { deckId, cardId -> target = StudyTarget(deckId, cardId) },
+            onOpenDeck = { deckId ->
+                Analytics.deckOpen(deckId, fromSearch = false)
+                target = StudyTarget(deckId)
+            },
+            onOpenCard = { deckId, cardId ->
+                // Search hits land mid-deck: same event, different entry point.
+                Analytics.deckOpen(deckId, fromSearch = true)
+                target = StudyTarget(deckId, cardId)
+            },
             onDownloadUpdate = { updateRelease?.let { scope.launch { updater.download(it) } } },
             onInstallUpdate = {
                 (updateStatus as? UpdateStatus.Downloaded)?.let { updater.install(it.file) }
@@ -222,7 +259,10 @@ fun AppRoot(
             states = states,
             lang = lang,
             reduceMotion = reduceMotion,
-            onMark = { id, status -> progressStore.mark(id, status) },
+            onMark = { id, status ->
+                Analytics.studyMark(deckId = open.deckId, known = status == CardStatus.KNOWN)
+                progressStore.mark(id, status)
+            },
             onResetDeck = { progressStore.resetDeck(deck) },
             onExit = { target = null },
             startCardId = open.cardId,

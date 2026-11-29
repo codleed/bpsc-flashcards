@@ -71,6 +71,42 @@ and reinstall, losing their saved progress.
 The release build blocks cleartext HTTP; a debug build reads a local manifest so
 you can rehearse the flow with `node tools/mock-update.mjs`.
 
+## Usage analytics
+
+Firebase Analytics is bundled (`data/Analytics.kt`) but **silent by default**.
+Collection is off until the user turns on **Settings → Privacy → Share anonymous
+app usage**, and the same switch also flips it back off. With no
+`google-services.json`, every call is a no-op.
+
+The point is the question "do people actually study?" — answered with the shape
+of usage, never its content:
+
+| Event | Params |
+|---|---|
+| `screen_view` (auto-collected by the SDK, plus explicit interview routes) | `screen_name` |
+| `deck_open` | `deck_id`, `from_search` |
+| `study_mark` | `deck_id`, `status` (known / again) |
+| `study_round_complete` | `deck_id`, `round`, `cards` |
+| `interview_start` / `interview_complete` / `interview_discard` | `duration_min`, `lang_mode`, `deck_count` / `score` |
+| `content_synced` / `content_sync_failed` | `changed`, `total_cards` |
+| `update_available` / `update_downloaded` / `update_install_started` | `version_code` |
+| `contact_developer` | — |
+
+User properties: `app_language`, `app_theme`. No card text, question, email,
+account id or device identifier is ever sent — those stay in the app.
+
+Install counting stays the separate opt-in `InstallTracker` (same switch) that
+POSTs a random per-install UUID to the Netlify function. Firebase Analytics adds
+everything it auto-collects on top (`first_open`, `session_start`, `app_update`,
+crashes), which is what the console's Users and Retention dashboards need.
+
+Read the numbers in the Firebase console → Analytics, or
+`firebase login` + [console.firebase.google.com](https://console.firebase.google.com)
+→ BPSC Flashcards → Analytics. Events take up to 24h to show in standard
+dashboards; DebugView (`adb shell setprop debug.firebase.analytics.app
+com.bpsc.flashcards`) shows them within seconds. DebugView still respects the
+consent gate, so turn the Privacy toggle on in the app to watch events.
+
 ## Fixing search crash (2026-11-25)
 
 Searching any word that matched a card crashed the app with

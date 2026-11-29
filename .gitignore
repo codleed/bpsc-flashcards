@@ -25,6 +25,10 @@ firebase-debug.log
 .idea/
 captures/
 
+# Local scratch: device log/UI dumps, exported prefs, ad-hoc test scripts
+/_*
+/build-check*.log
+
 # OS
 .DS_Store
 Thumbs.db
