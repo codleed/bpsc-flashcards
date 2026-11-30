@@ -1369,7 +1369,7 @@ private fun ThemeBody(
  * of what is behind it — never a backdrop it is recorded into.
  */
 @Composable
-private fun GlassToggle(
+internal fun GlassToggle(
     options: List<String>, // exactly two: OFF label, ON label
     checked: Boolean,
     colors: PaperColors,

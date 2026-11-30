@@ -122,6 +122,7 @@ class MainActivity : ComponentActivity() {
                                 }
                             },
                             error = authError,
+                            onEdit = { authStore.clearError() },
                         )
                     }
                 }
