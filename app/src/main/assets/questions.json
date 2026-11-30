@@ -1780,6 +1780,46 @@
      "id": "29d3a0e65a13d515af547effbd1c31dde7abc8101ad22722da09a08e7beb681e",
      "q": "Hijr-e-Aswad wala dispute kya tha?",
      "a": "The tribes disagreed over who would place the Black Stone when the Ka'bah was rebuilt. The Prophet ﷺ, then a young man, settled it by placing it with his own hands — an early sign of his trustworthiness."
+    },
+    {
+     "id": "017b943124b612f3e06cd301ab7a20bda83c02ea67ada37e5044d905fdca3c18",
+     "n": 185,
+     "q": "In which Ghazwa was Prophet Muhammad ﷺ's tooth broken?",
+     "a": "In the Battle of Uhud (3 AH / 625 CE). A Quraysh fighter struck him; reports name Abdullah bin Qamiya, and some sources also mention Utba bin Abi Waqqas.",
+     "q_ur": "In which Ghazwa was Prophet Muhammad ﷺ's tooth broken?",
+     "a_ur": "غزوہ احد (3 ہجری) میں کافروں نے نبی ﷺ کا دانت توڑا؛ روایات میں عبداللہ بن قمیہ کا نام آتا ہے۔"
+    },
+    {
+     "id": "20e04e9e9d348df6aacc54be9ab0328e75eda07f564dda0730ba8914c14a60eb",
+     "n": 186,
+     "q": "What was the name of that Ghazwa, and who fought in it?",
+     "a": "Ghazwa-e-Uhud, fought in 3 AH (625 CE) near Mount Uhud between about 700 Muslims and roughly 3,000 Quraysh of Makkah led by Abu Sufyan.",
+     "q_ur": "What was the name of that Ghazwa, and who fought in it?",
+     "a_ur": "غزوہ احد، 3 ہجری میں احد پہاڑ کے قریب مسلمانوں اور مکہ کے قریش کے درمیان لڑا گیا۔"
+    },
+    {
+     "id": "d21f3929e898cb90fa539b168d257d6ffd73fe9ab6a1f59c5ceed29834ad8e2e",
+     "n": 187,
+     "q": "Namaz kab farz hui aur us se pehle namaz thi ya nahi?",
+     "a": "The five daily prayers were made obligatory on the night of Isra and Mi'raj, about ten years before the Hijrah. Prayer did exist before that — the Prophet ﷺ and Muslims prayed, but not in the present five-time form.",
+     "q_ur": "Namaz kab farz hui aur us se pehle namaz thi ya nahi?",
+     "a_ur": "پانچ وقت کی نماز اسراء و معراج کی رات فرض ہوئی؛ اس سے پہلے بھی نماز تھی مگر پانچ اوقات والی شکل نہ تھی۔"
+    },
+    {
+     "id": "24759c6dc3b9a2180b0989e17a52ab94686d64e0a947c46dd80693b6e92e16d0",
+     "n": 188,
+     "q": "Roza kya matlab hai aur hum roza kyun rakhte hain?",
+     "a": "Roza means fasting — abstaining from food, drink and desires from dawn to sunset with the intention of worship. We fast because Allah commanded it, to gain taqwa, self-control and sympathy for the poor.",
+     "q_ur": "Roza kya matlab hai aur hum roza kyun rakhte hain?",
+     "a_ur": "روزہ means صبح سے غروب تک نیت کے ساتھ کھانے پینے اور خواہشات سے رکنا؛ مقصد تقویٰ، خود پر قابو اور غرباء کی ہمدردی ہے۔"
+    },
+    {
+     "id": "20f340ac44a8db3e55f40043e2427fd9f83d7401e34ffee6c1b12788ddf8119c",
+     "n": 189,
+     "q": "Hajj ka matlab kya hai aur is ke faraiz kya hain?",
+     "a": "Hajj is the pilgrimage to Makkah in Dhu al-Hijjah, obligatory once for those able. Its pillars: Ihram, Tawaf, Sa'i, Wuquf at Arafat, Muzdalifah, stoning the Jamarat, sacrifice and shaving/cutting hair.",
+     "q_ur": "Hajj ka matlab kya hai aur is ke faraiz kya hain?",
+     "a_ur": "حج مکہ کا زیارت نامہ ہے؛ ارکان: احرام، طواف، سعی، عرفات میں وقوف، مزدلفہ، جمرات، قربانی اور حلق/قصر۔"
     }
    ]
   },
@@ -3095,6 +3135,62 @@
      "id": "9875a95351ad88d86700dc05907fc1f5a2d959829e005fa5f6279deaa634f062",
      "q": "Human rights aur fundamental rights me farq?",
      "a": "Human rights are universal rights of every person (e.g., UDHR 1948); fundamental rights are those written in our Constitution (Articles 8–28) and enforceable in our courts."
+    },
+    {
+     "id": "13a7bf2753ed84ed057df261b20ddb6a6314ff5afd9d7ab728d0b99b10bab777",
+     "n": 176,
+     "q": "How many seats are there in a Provincial Assembly?",
+     "a": "Balochistan Assembly has 65 seats (51 general, 11 for women, 3 for non-Muslims). Punjab 371, Sindh 168, KP 145.",
+     "q_ur": "How many seats are there in a Provincial Assembly?",
+     "a_ur": "بلوچستان اسمبلی کے 65 seat ہیں (51 عام، 11 خواتین، 3 اقلیتیں)؛ پنجاب 371، سندھ 168، کے پی 145۔"
+    },
+    {
+     "id": "ac00df7c1826e12601e6df2fdd132d38bc262e3989bd9aacfa22629f71012ea6",
+     "n": 177,
+     "q": "How many seats are in the Upper House and the Lower House?",
+     "a": "The Senate (upper house) has 96 seats — 23 from each province and 4 from Islamabad. The National Assembly (lower house) has 336 — 266 general, 60 women and 10 minorities.",
+     "q_ur": "How many seats are in the Upper House and the Lower House?",
+     "a_ur": "سینیٹ 96 نشستیں (ہر صوبے سے 23، اسلام آباد 4)؛ قومی اسمبلی 336 (266 عام، 60 خواتین، 10 اقلیتیں)۔"
+    },
+    {
+     "id": "a96f38a5c93b80ca8f914e2d4d35625c6bac14768c87a9a531a52f66821128ba",
+     "n": 178,
+     "q": "What is the difference between the Upper House and the Lower House?",
+     "a": "The Senate gives equal representation to the provinces and has six-year terms; the National Assembly is based on population, has five-year terms, controls money bills and elects the Prime Minister.",
+     "q_ur": "What is the difference between the Upper House and the Lower House?",
+     "a_ur": "سینیٹ میں صوبوں کو برابر نمائندگی اور چھ سالہ مدت؛ قومی اسمبلی آبادی کے حساب سے، پانچ سالہ مدت اور مالیاتی قوانین کا اختیار۔"
+    },
+    {
+     "id": "9a3a9d8cf4ae853e12e23561102b0a0ffba77921cc758619b23057778b726fe8",
+     "n": 179,
+     "q": "Which country held elections yesterday, and who won?",
+     "a": "Spain held a snap general election on 29 November 2026. Alberto Núñez Feijóo's conservative People's Party (PP) won the most seats, about 132–134, and with Vox (52) passed the 176-seat majority; Pedro Sánchez lost.",
+     "q_ur": "Which country held elections yesterday, and who won?",
+     "a_ur": "ہسپانیہ میں 29 نومبر 2026 کو انتخابات ہوئے؛ فیجو کی پی پی جیتی اور واکس کے ساتھ اکثریت ملی، سانچیز کی حکومت ختم۔"
+    },
+    {
+     "id": "f3208254871f76b53f3a228ba0f96c3014e3085cc80e3b6a03bcc20e2dd1b87e",
+     "n": 180,
+     "q": "Should Pakistan create new provinces, and who can create them?",
+     "a": "Supporters say smaller units improve service delivery; opponents fear cost, division and political instability. Legally the Constitution names four provinces: a new one needs an amendment under Article 239 — two-thirds of both houses and two-thirds of the affected provincial assembly. As of November 2026 there is no agreed draft or final decision.",
+     "q_ur": "Should Pakistan create new provinces, and who can create them?",
+     "a_ur": "نئے صوبے کے لیے آئین کے آرٹیکل 239 کے تحت دونوں ایوانوں اور متعلقہ صوبائی اسمبلی کے دو تہائی ووٹ چاہیے؛ نومبر 2026 تک کوئی حتمی منصوبہ نہیں۔"
+    },
+    {
+     "id": "42512174c0cd635b40646e0c55af8db2beb88dffed3b8e647641b2261411f03d",
+     "n": 181,
+     "q": "Local government kya hai?",
+     "a": "The third tier of government, closest to citizens — union councils, municipal committees and district councils — handling local services such as water, sanitation, roads and local taxes.",
+     "q_ur": "Local government kya hai?",
+     "a_ur": "مقامی حکومت حکومت کی تیسری سطح ہے — یونین کونسل، میونسپل کمیٹی اور ضلعی کونسل — جو پانی، صفائی اور سڑکوں کا کام کرتی ہے۔"
+    },
+    {
+     "id": "95645dda3b56d3b3a27d21470773cb86587e4377abb1b93ddade1a89e70e0f15",
+     "n": 182,
+     "q": "Local ka matlab kya hai?",
+     "a": "'Local' means relating to a particular place or area nearby — e.g., local school, local government, local language. In Urdu: مقامی یا علاقائی.",
+     "q_ur": "Local ka matlab kya hai?",
+     "a_ur": "'Local' کا مطلب ہے کسی مقام یا علاقے سے متعلق — مثلاً مقامی اسکول، مقامی حکومت، مقامی زبان۔"
     }
    ]
   },
@@ -3832,6 +3928,62 @@
      "id": "7ae628ebbab49e914dfea36c1a9fe1426d9d9c0da08236f482440805ef4f3c4b",
      "q": "Chaghi kyun mashoor hai?",
      "a": "Because Pakistan's 1998 nuclear tests were carried out at Ras Koh Hills in Chagai; it is also famous for the Saindak and Reko Diq copper-gold deposits and lies on the Iran–Afghanistan border."
+    },
+    {
+     "id": "e78feaeae87d292619c05ebf5a76bc9bdd0a851cff34b0350edd25bfae0cfb80",
+     "n": 99,
+     "q": "Loralai ke borders kya hain?",
+     "a": "Loralai is bordered by Killa Saifullah and Zhob to the north, Musakhel/Barkhan to the east, Duki and Kohlu/Sibi to the south-east, and Ziarat and Pishin to the west.",
+     "q_ur": "Loralai ke borders kya hain?",
+     "a_ur": "لورالائی کی سرحدیں شمال میں کیلا سیف اللہ اور ژوب، مشرق میں موسیٰ خیل/بارخان، جنوب مشرق میں ڈوکی اور کوہلو، مغرب میں زیارت اور پشین سے ملتی ہیں۔"
+    },
+    {
+     "id": "ff6c6e5b1a347eeca7f4bd5a09f335d31be293e84c9b0758656c612892706961",
+     "n": 100,
+     "q": "Darakhala ko Darakhala q kehte hain?",
+     "a": "Darakhala is a locality in Wadh tehsil, Khuzdar district. Locally 'dara' means a pass/valley and 'khala' is part of the local Brahui/Balochi place name. Confirm the exact etymology from local elders before quoting it.",
+     "q_ur": "Darakhala ko Darakhala q kehte hain?",
+     "a_ur": "درہ خالہ، خضدار کی تحصیل واڑھ میں ایک مقام ہے؛ نام کی درست مقامی تشریح بزرگوں سے تصدیق کریں۔"
+    },
+    {
+     "id": "ad86ce60eb3f99e54f6f16eab4823c59eb110bb4b2707a5bee61dc2545b0af05",
+     "n": 101,
+     "q": "Darakhala/Wadh me konsi faslen hoti hain?",
+     "a": "Main crops: wheat, barley, mustard, cumin, gram, masoor and fodder; fruits include almonds, apricots, apples, grapes and pomegranate. Farming depends heavily on rain and karez/spate irrigation.",
+     "q_ur": "Darakhala/Wadh me konsi faslen hoti hain?",
+     "a_ur": "اہم فصلیں: گندم، جو، سرسوں، جیرا، چنا، مسور اور چارہ؛ پھلوں میں بادام، خوبانی، انگور اور انار۔"
+    },
+    {
+     "id": "aec9091e32daa22c9cedbbcc8a4ebcebab6a3b4cc5fe5763072678d578f388a9",
+     "n": 102,
+     "q": "Darakhala me kya madaniyat / virasa hai?",
+     "a": "The Wadh area has Harappan archaeological sites such as Nindo Damb, a protected site; the local culture is Brahui/Balochi with traditional jirga, folk music, tents and livestock-based customs.",
+     "q_ur": "Darakhala me kya madaniyat / virasa hai?",
+     "a_ur": "واڑھ میں نندو ڈمب جیسے ہڑپہ دور کے آثار ہیں؛ مقامی ثقافت براہوی/بلوچی روایات، جرگہ اور مویشی پر مبنی ہے۔"
+    },
+    {
+     "id": "1c5ff83e9c7598a52aae7c77fd322593a9734f616c65da13878906bd14695a8d",
+     "n": 103,
+     "q": "Chromite ki grade kaise maloom karte hain?",
+     "a": "Grade is determined by laboratory analysis of chromium oxide (Cr2O3) content — usually XRF or chemical/ICP assay — along with the chromium-to-iron ratio and physical tests such as specific gravity. Higher Cr2O3 (e.g. 50%+) means higher grade.",
+     "q_ur": "Chromite ki grade kaise maloom karte hain?",
+     "a_ur": "کرومائٹ کی گریڈ لیبارٹری میں Cr2O3 کی مقدار اور Cr:Fe تناسب سے طے ہوتی ہے؛ زیادہ Cr2O3 یعنی بہتر گریڈ۔"
+    },
+    {
+     "id": "32b7c7c6a182fb6d604e2d9bb732e23e9d58b935210c7333db6a6861989f72c0",
+     "n": 104,
+     "q": "Pakistan, Iran aur Afghanistan ka tripoint aur wetland kahan hai?",
+     "a": "The Pakistan–Iran–Afghanistan tripoint is in Balochistan near Maki, west of the Godzareh depression — Pakistan's westernmost point. The Hamoun wetland/lakes lie across the Iran–Afghanistan border nearby in the Sistan basin.",
+     "q_ur": "Pakistan, Iran aur Afghanistan ka tripoint aur wetland kahan hai?",
+     "a_ur": "پاکستان، ایران اور افغانستان کا مثلث نقطہ بلوچستان کے مغربی کنارے مکی کے قریب ہے؛ ہامون جھیلوں کی دلدل اسی سیستان طاس میں ہے۔"
+    },
+    {
+     "id": "fe4df1ccf69dbc4f65f33f3697dc814d72565fbfdcc0343bdd1e30b466f667e0",
+     "n": 105,
+     "q": "Indus river kahan se nikalta hai?",
+     "a": "The Indus rises on the Tibetan Plateau near Mount Kailash (Gangotri/Gangeshwar glacier), flows through Gilgit-Baltistan and the length of Pakistan, and empties into the Arabian Sea near Karachi.",
+     "q_ur": "Indus river kahan se nikalta hai?",
+     "a_ur": "سندھ دریا تبت کی سطح مرتفع، کوہ کیلاش کے قریب سے نکلتا ہے اور کراچی کے قریب بحرِ عرب میں گرتا ہے۔"
     }
    ]
   },
@@ -6393,6 +6545,94 @@
      "a": "Digitization means converting information into digital form (a paper file scanned into a PDF). Digitalization means using digital technology to improve a process or service (online admission, e-governance). The first changes the format; the second changes the way work is done.",
      "q_ur": "ڈیجیٹائزیشن اور ڈیجیٹلائزیشن میں کیا فرق ہے؟",
      "a_ur": "ڈیجیٹائزیشن: معلومات کو ڈیجیٹل شکل میں بدلنا (کاغذی فائل کا اسکین یا پی ڈی ایف)۔ ڈیجیٹلائزیشن: کام اور خدمات بہتر کرنے کے لیے ڈیجیٹل ٹیکنالوجی کا استعمال (آن لائن داخلہ، ای-گورننس)۔ پہلی فارمیٹ بدلتی ہے، دوسری طریقہ کار بدلتی ہے۔"
+    },
+    {
+     "id": "f4ae538d0836ec76c2b7bbd8af172ec37eb341b0984c834d9017deb067169f33",
+     "n": 344,
+     "q": "What is IT?",
+     "a": "Information Technology — the use of computers, software and networks to create, store, process and communicate information.",
+     "q_ur": "What is IT?",
+     "a_ur": "انفارمیشن ٹیکنالوجی: کمپیوٹر، سافٹ ویئر اور نیٹ ورک کے ذریعے معلومات بنانا، محفوظ کرنا، پروسیس کرنا اور پہنچانا۔"
+    },
+    {
+     "id": "ede15e3086a4929020ab3ea23ecec36a556310b5d8993a658d339c00ccf65c32",
+     "n": 345,
+     "q": "What is IT as a subject, and what does it cover?",
+     "a": "As a school subject IT covers computer fundamentals, hardware and software, operating systems, MS Office, internet and email, programming basics, databases, networking, multimedia and cyber safety.",
+     "q_ur": "What is IT as a subject, and what does it cover?",
+     "a_ur": "آئی ٹی کے مضامین: کمپیوٹر بنیادی باتیں، ہارڈویئر/سافٹ ویئر، آپریٹنگ سسٹم، MS Office، انٹرنیٹ، پروگرامنگ، ڈیٹابیس، نیٹ ورکنگ، ملٹی میڈیا اور سائبر سیفٹی۔"
+    },
+    {
+     "id": "f4b7b0ed056246c793eda8ebdf2a3b3400178400609eec232fb2912e7ce5417e",
+     "n": 346,
+     "q": "Processing kahan hoti hai?",
+     "a": "Processing happens in the CPU — mainly in the ALU (arithmetic and logic) and CU (control unit), using data held in RAM.",
+     "q_ur": "Processing kahan hoti hai?",
+     "a_ur": "پروسیسنگ CPU میں ہوتی ہے — ALU حساب/logic اور CU کنٹرول، جبکہ ڈیٹا RAM میں رہتا ہے۔"
+    },
+    {
+     "id": "7b7c19ab1b67915e4d04f91832af3c623761a6c05f4229f158dba9915fab4664",
+     "n": 347,
+     "q": "AI kya hai aur kaise kaam karta hai?",
+     "a": "AI is technology that lets machines perform tasks needing human intelligence. It works by learning patterns from large amounts of data using algorithms and models, then applying those patterns to new input.",
+     "q_ur": "AI kya hai aur kaise kaam karta hai?",
+     "a_ur": "اے آئی بڑے ڈیٹا سے الگورتھم کے ذریعے پیٹرن سیکھتی ہے اور نئے ان پٹ پر اطلاق کر کے جواب دیتی ہے۔"
+    },
+    {
+     "id": "51ab1c3fa0ead961bf653bc62624321c3d23e01160e8f0a22eeae5f5831bc53b",
+     "n": 348,
+     "q": "What is the role of AI in the health department?",
+     "a": "AI helps in disease detection from scans and X-rays, early diagnosis, patient record analysis, drug discovery, remote consultation and alerts about disease outbreaks — with doctors making the final decision.",
+     "q_ur": "What is the role of AI in the health department?",
+     "a_ur": "اے آئی اسکین/ایکس رے سے امراض کی تشخیص، مریضوں کے ریکارڈ کے تجزے اور وبائی انتباہ میں مدد دیتی ہے؛ حتمی فیصلہ ڈاکٹر کا ہوتا ہے۔"
+    },
+    {
+     "id": "9ffb2f456349201e46daecf4d912d1c97922e883ff8a133de63d1d4895713399",
+     "n": 349,
+     "q": "Self-driving car kaise chalti hai?",
+     "a": "It uses cameras, radar, lidar, GPS and sensors to see the road, and AI software to interpret the data and control steering, braking and speed. It still needs human oversight in most conditions.",
+     "q_ur": "Self-driving car kaise chalti hai?",
+     "a_ur": "خودکار گاڑی کیمرے، ریڈار، لائیڈار، GPS اور سینسر سے راستہ دیکھتی ہے اور اے آئی اسٹیئرنگ، بریک اور رفتار کنٹرول کرتی ہے۔"
+    },
+    {
+     "id": "a7edf02462762fca8016016dc2bb74be985025bbe7ccb3989e54986696237fe4",
+     "n": 350,
+     "q": "Chips kya hain?",
+     "a": "Chips (integrated circuits) are tiny silicon devices containing millions of transistors that process or store data — CPU, GPU and memory chips are examples.",
+     "q_ur": "Chips kya hain?",
+     "a_ur": "چپس سلیکان کی بنی ہوئی چھوٹی الیکٹرانک سرکٹس ہیں جن میں لاکھوں ٹرانزسٹر ہوتے ہیں — CPU، GPU اور میموری چپس مثالیں ہیں۔"
+    },
+    {
+     "id": "34fb866d490230036e0a66ac3afba7e639429fdc26b5e00a8e860f69a32a5c33",
+     "n": 351,
+     "q": "Sensor kya hai?",
+     "a": "A sensor is a device that detects a physical quantity such as heat, light, sound, motion or pressure and converts it into an electrical signal a computer can read.",
+     "q_ur": "Sensor kya hai?",
+     "a_ur": "سینسر وہ آلہ ہے جو گرمی، روشنی، آواز، حرکت یا دباؤ کو محسوس کر کے برقی سگنل میں بدلتا ہے۔"
+    },
+    {
+     "id": "6f55cdc01a792e9ddc6a087965e792446b78b0e01d9752a0b4ba30c044415c3f",
+     "n": 352,
+     "q": "If an AI module does not have the information you ask for, how does it respond?",
+     "a": "It should say honestly that it does not know or that its knowledge is limited, and ask for more context — it must not invent an answer. Sometimes it gives an outdated or wrong answer, so verify it.",
+     "q_ur": "If an AI module does not have the information you ask for, how does it respond?",
+     "a_ur": "اچھا اے آئی ماڈل صاف کہتا ہے کہ اسے معلوم نہیں یا اس کی معلومات محدود ہیں؛ جواب گھڑنے کے بجائے تصدیق کی تلقین کرتا ہے۔"
+    },
+    {
+     "id": "b258c8c6d3e8063d8bb5c254a3970c3193063911dbf8babecdc0806db5c4f693",
+     "n": 353,
+     "q": "Which antivirus was developed by two Pakistani brothers?",
+     "a": "Amjad and Basit Farooq Alvi of Lahore created the 'Brain' boot-sector virus in 1986 to protect their software, and then developed an antivirus against it — work that inspired the early commercial antivirus industry.",
+     "q_ur": "Which antivirus was developed by two Pakistani brothers?",
+     "a_ur": "لاہور کے امجد اور باسط فاروقی علیوی نے 1986 میں 'Brain' وائرس اور اس کا اینٹی وائرس بنایا۔"
+    },
+    {
+     "id": "92d583c56533b76468291905f5b93747e66954dc8139e053eb8b780fcf1a6607",
+     "n": 354,
+     "q": "Arfa Karim kis liye mashoor hain aur kitni umar me?",
+     "a": "Arfa Karim of Rawalpindi became the world's youngest Microsoft Certified Professional in 2004 at the age of 9 (some sources say 10); she was a child computing prodigy and an inspiration to Pakistani students.",
+     "q_ur": "Arfa Karim kis liye mashoor hain aur kitni umar me?",
+     "a_ur": "ارفع کریم 2004 میں 9 سال کی عمر میں مائیکروسافٹ سرٹیفائیڈ پروفیشنل بنیں؛ وہ پاکستانی طلبہ کے لیے مشعلِ راہ تھیں۔"
     }
    ]
   },
@@ -7214,6 +7454,30 @@
      "id": "149e451bd731c2121ac24cb6c1f0a4fc745d52b599f20fdab6fcc34f6e2e98b8",
      "q": "Aapko IT teacher kyun hona hai?",
      "a": "Because I enjoy explaining technology to beginners and can give students in this district skills that lead to study and work."
+    },
+    {
+     "id": "00a657f92b4e925b29038cdb591f8743b9ace5328db43979c219cb209f805c4e",
+     "n": 109,
+     "q": "AI ki aapke ilaqe me kya relevance hai?",
+     "a": "Even in remote areas AI now matters through phone apps: voice translation, farming advice, health triage, online tutoring and government services. As a teacher I can show students practical local uses and warn about errors and privacy.",
+     "q_ur": "AI ki aapke ilaqe me kya relevance hai?",
+     "a_ur": "دور دراز علاقوں میں بھی اے آئی فون ایپس، ترجمہ، زراعت، صحت اور آن لائن تعلیم میں استعمال ہوتی ہے؛ طلبہ کو عملی استعمال اور احتیاط سکھاؤں گا۔"
+    },
+    {
+     "id": "53aedc0b3b9d53d62c38643911c4c86d505acbf9d2cc6d41ff4e0e45e15c6c41",
+     "n": 110,
+     "q": "Apne ilaqe ke nojawanon ko kya IT education de sakte ho jis se unki income ban jaye?",
+     "a": "Teach marketable skills — typing, MS Office, Canva/design, basic web and Android development, data entry, freelance profile writing and digital marketing — then give real small projects and introduce them to freelancing platforms.",
+     "q_ur": "Apne ilaqe ke nojawanon ko kya IT education de sakte ho jis se unki income ban jaye?",
+     "a_ur": "ٹائپنگ، MS Office، ڈیزائن، ویب/اینڈرائیڈ، ڈیٹا انٹری اور فری لانسنگ کی عملی تربیت دے کر مقامی نوجوانوں کو آمدنی کا راستہ دکھایا جا سکتا ہے۔"
+    },
+    {
+     "id": "8dfa9a37db47aaa5c29ce702af3ecaa84ebdd61bb24e60bc4a174de3671cdf92",
+     "n": 111,
+     "q": "Bachon ko information flow ke nuqsanat se kaise bachayen?",
+     "a": "Teach source-checking and digital literacy, set screen-time and privacy rules, enable parental controls, discuss fake news, cyberbullying and stranger danger, and keep communication open so children ask before sharing.",
+     "q_ur": "Bachon ko information flow ke nuqsanat se kaise bachayen?",
+     "a_ur": "ماخذ کی تصدیق، ڈیجیٹل خواندگی، اسکرین ٹائم کی حد، والدین کی نگرانی اور جعلی خبریں/سائبر بلنگ پر بات کر کے بچوں کو بچایا جا سکتا ہے۔"
     }
    ]
   },
@@ -8203,6 +8467,118 @@
      "id": "72aa67696726ff7eac390ec3710ae466bfa44d26f56aba3f99b1d1ab50c1c976",
      "q": "Largest country kaunsa hai?",
      "a": "Russia — about 17.1 million km², roughly one-eighth of the world's land."
+    },
+    {
+     "id": "12f827a16de549a0dd7acd1e3af548cc2afbc43a7311576ba5900cf86a4ac147",
+     "n": 132,
+     "q": "Dunya ka garam tareen city kaunsa hai?",
+     "a": "There is no single agreed hottest city. By land-surface temperature the Lut Desert in Iran holds the record; Dallol in Ethiopia is often called the hottest inhabited place, and Jacobabad is often cited in Pakistan. Death Valley holds the air-temperature record.",
+     "q_ur": "Dunya ka garam tareen city kaunsa hai?",
+     "a_ur": "گرم ترین مقام کے لیے لوط صحرا (ایران) ریکارڈ رکھتا ہے؛ ڈالول (ایتھوپیا) آباد جگہوں میں، جیکب آباد پاکستان میں، اور ڈیتھ ویلی ہوا کے درجہ حرارت میں۔"
+    },
+    {
+     "id": "ebcafa3ef64246634e833fd78abb64d968dd33249d6fa1a891f2b7c85cc8fb77",
+     "n": 133,
+     "q": "When was ChatGPT launched?",
+     "a": "OpenAI launched ChatGPT on 30 November 2022; it reached one million users within about five days.",
+     "q_ur": "When was ChatGPT launched?",
+     "a_ur": "اوپن اے آئی نے چیٹ جی پی ٹی 30 نومبر 2022 کو لانچ کیا۔"
+    },
+    {
+     "id": "c31730d9e911e8a65aaf3957cdf9b9aa83d2a9a8a51d94e834385809ac348cd7",
+     "n": 134,
+     "q": "What happened on 30 November in history — especially in AI?",
+     "a": "The key AI event is the launch of ChatGPT on 30 November 2022, which brought generative AI into mainstream use. Other 30 November events include the 1939 Soviet attack on Finland and, in Pakistan, various political announcements — verify the year if the panel asks for a specific one.",
+     "q_ur": "What happened on 30 November in history — especially in AI?",
+     "a_ur": "30 نومبر کی اہم ترین اے آئی خبر چیٹ جی پی ٹی کا 2022 میں لانچ ہے۔"
+    },
+    {
+     "id": "8b1b709f05b4bd912066660d35a875499f4ad6862db6c6129d78a27b21def6f7",
+     "n": 135,
+     "q": "What is the Cold War?",
+     "a": "A long rivalry (roughly 1947–1991) between the US-led capitalist bloc and the Soviet-led communist bloc — fought through ideology, alliances, espionage, arms races and proxy wars, never a direct full-scale war between the two superpowers.",
+     "q_ur": "What is the Cold War?",
+     "a_ur": "سرد جنگ امریکہ اور سوویت یونین کے درمیان نظریاتی، عسکری اور سیاسی مقابلہ تھا (1947–1991)، براہِ راست جنگ کے بغیر۔"
+    },
+    {
+     "id": "7f6640e4f3e846d1a0178db3ae3e3482ca53fc8eac412546ea6d91dbc669fcdb",
+     "n": 136,
+     "q": "Do Trump's recent tariffs fall under the Cold War?",
+     "a": "No. Tariffs are trade/economic measures, so this is better called a trade war or economic warfare within geoeconomic rivalry — not the classic US–Soviet Cold War, which was ideological and military.",
+     "q_ur": "Do Trump's recent tariffs fall under the Cold War?",
+     "a_ur": "یہ سرد جنگ نہیں، تجارتی/معاشی جنگ ہے؛ سرد جنگ نظریاتی اور عسکری مقابلہ تھا۔"
+    },
+    {
+     "id": "ce2ef4685d5a5ce5e42e1adde39cf62f1b2d87e06ef3633997dcdc8242184231",
+     "n": 137,
+     "q": "What is economic warfare?",
+     "a": "Using economic tools — sanctions, tariffs, export controls, investment bans and currency pressure — to weaken another country without fighting a military battle.",
+     "q_ur": "What is economic warfare?",
+     "a_ur": "معاشی جنگ میں پابندیاں، محصولات، برآمدی کنٹرول اور کرنسی کے دباؤ سے دوسرے ملک کو کمزور کیا جاتا ہے۔"
+    },
+    {
+     "id": "b129a83ff9261efb25d1e2c1aaca16a08cf3b167d1b600ba3cc6f98b9a7e0e77",
+     "n": 138,
+     "q": "What is cyber warfare?",
+     "a": "State or state-backed attacks on another country's computers and networks — hacking, malware, sabotage of power grids, banks, communication and election systems, and data theft.",
+     "q_ur": "What is cyber warfare?",
+     "a_ur": "سائبر جنگ میں دشمن کے نیٹ ورک، بینک، بجلی کے نظام اور ڈیٹا پر حملے کیے جاتے ہیں۔"
+    },
+    {
+     "id": "b873596736340efeb0a8173c1edf40874b44a0c2270d3bd64866ae829d2109d7",
+     "n": 139,
+     "q": "Recent Chinese space mission details?",
+     "a": "Shenzhou-24 launched on 25 November 2026 from Jiuquan on a Long March-2F rocket and docked with Tiangong in 3.5 hours. Crew: Tang Hongbo, Wu Yi and Pakistan's Muhammad Zeeshan Ali — the first Pakistani and first foreign astronaut on Tiangong. Over 90 experiments and four China–Pakistan projects are planned; Ali returns with Shenzhou-23.",
+     "q_ur": "Recent Chinese space mission details?",
+     "a_ur": "چین نے 25 نومبر 2026 کو شینژو-24 لانچ کیا؛ پاکستان کے محمد ذیشان علی پہلے غیر ملکی خلا باز ہیں جو تیانگونگ گئے۔"
+    },
+    {
+     "id": "a0c3e882d6d88f7906cb1bbb45f989050969856a50ec8faa5d8ad4ad5a1232f1",
+     "n": 140,
+     "q": "How does one country block another country's content?",
+     "a": "By ordering platforms or ISPs to block it: DNS filtering, IP/URL blocking, geo-blocking, deep packet inspection, app-store takedowns and government legal orders (e.g. India's Section 69A).",
+     "q_ur": "How does one country block another country's content?",
+     "a_ur": "ڈی این ایس فلٹرنگ، آئی پی/یو آر ایل بلاکنگ، جیو بلاکنگ، ڈیپ پیکٹ انسپکشن اور قانونی احکام سے مواد روکا جاتا ہے۔"
+    },
+    {
+     "id": "b0d3d5459dc4e3e0837ec58b71f4741d84d3b49720641b58f302fb0de7d4cc3a",
+     "n": 141,
+     "q": "Which Pakistani drama was recently blocked in India?",
+     "a": "India moved to block Netflix's Pakistani series 'Jo Bachay Hain Sang Samait Lo' in November 2026; Pakistani channels such as ARY and the drama 'Dar-e-Nijaat' are also geo-blocked there.",
+     "q_ur": "Which Pakistani drama was recently blocked in India?",
+     "a_ur": "ہندوستان نے نومبر 2026 میں نیٹ فلکس کی پاکستانی سیریز 'جو بچے ہیں سنگ سمیٹ لو' کو روکنے کی کوشش کی۔"
+    },
+    {
+     "id": "fd854e3d839d7d6509318c8a86fa0b7de26237d4c7133339e3b726bab3475097",
+     "n": 142,
+     "q": "Difference between big-data suggestions, AI suggestions and information access control?",
+     "a": "Big-data suggestions rank items from collected patterns (e.g. trending videos); AI suggestions are generated by a model for a specific user query; access control decides who may see what — permissions, filters and geo-blocks. The first two recommend, the third restricts.",
+     "q_ur": "Difference between big-data suggestions, AI suggestions and information access control?",
+     "a_ur": "بگ ڈیٹا تجویز پیٹرن سے درجہ بندی ہے، اے آئی تجویز ماڈل سے پیدا ہوتی ہے، اور رسائی کنٹرول طے کرتا ہے کہ کون کیا دیکھ سکتا ہے۔"
+    },
+    {
+     "id": "eeecc834f199b211265626d62a158c339c56ecb229f28f595d914a3e9cfaa099",
+     "n": 143,
+     "q": "What is social media parental control / monitoring?",
+     "a": "Tools and settings that let parents limit screen time, filter content, restrict contacts, review activity and locate devices — combined with talking to children about safe behaviour.",
+     "q_ur": "What is social media parental control / monitoring?",
+     "a_ur": "والدین اسکرین ٹائم، مواد کی فلٹرنگ، رابطوں کی حد اور سرگرمی کی نگرانی کے اوزار استعمال کرتے ہیں۔"
+    },
+    {
+     "id": "bbeb1c0fd3b7c0648eba759e8000b6fa793d0ba2b45b28b3f6bfc131d030920b",
+     "n": 144,
+     "q": "What is the Great Firewall of China?",
+     "a": "China's system of internet controls — IP blocking, DNS tampering, keyword filtering, deep packet inspection and platform rules — that restricts access to many foreign websites and apps.",
+     "q_ur": "What is the Great Firewall of China?",
+     "a_ur": "چین کا انٹرنیٹ کنٹرول سسٹم جو غیر ملکی ویب سائٹس اور ایپس تک رسائی محدود کرتا ہے۔"
+    },
+    {
+     "id": "01596dba378ab4aee819d1436975ef5aeb0584c5db35c1676c0a32129020d0f7",
+     "n": 145,
+     "q": "CDN content blocking vs firewall — what is the difference?",
+     "a": "A CDN stores and delivers content from servers near users; blocking there means a platform withholds a file for a region. A firewall filters network traffic by rules (IP, port, protocol) for security or censorship. CDN blocking works at the content layer; a firewall works at the network layer.",
+     "q_ur": "CDN content blocking vs firewall — what is the difference?",
+     "a_ur": "سی ڈی این مواد تقسیم کرتا ہے اور علاقے کے حساب سے روک سکتا ہے؛ فائر وال نیٹ ورک ٹریفک کو قواعد سے فلٹر کرتا ہے۔"
     }
    ]
   },
@@ -8750,6 +9126,54 @@
      "id": "13b0aa3fcff18faf171dc0063b469ecf31ec36c5eb2bc185be00cb29d168b2eb",
      "q": "Aapka favourite subject kaunsa hai aur kyun?",
      "a": "Say Computer Science, because it is practical and solves real problems; connect it to the job."
+    },
+    {
+     "id": "b4ee146b07788989d4662de803920747608bbfad9a2dec7b74e6fd2a8ec3e204",
+     "n": 75,
+     "q": "Introduce yourself and tell us about your parents.",
+     "a": "Name, father's and mother's names and occupations, district and tribe, education, one strength, and why you want this post. Under 90 seconds.",
+     "q_ur": "Introduce yourself and tell us about your parents.",
+     "a_ur": "اپنا نام، والدین کے نام اور پیشے، ضلع اور قبیلہ، تعلیم اور ایک خوبی مختصر طور پر بتائیں۔"
+    },
+    {
+     "id": "218df3a231aa0b869c0a16b17e5719b494c435b2257238b3ff31078f31ccf166",
+     "n": 76,
+     "q": "What is your caste, and where are you originally from (Zhob)?",
+     "a": "State your caste/tribe and sub-tribe, your village and tehsil, and one line about the area. Answer directly without hesitation.",
+     "q_ur": "What is your caste, and where are you originally from (Zhob)?",
+     "a_ur": "اپنی ذات/قبیلہ، ذیلی شاخ، گاؤں اور تحصیل براہِ راست بتائیں۔"
+    },
+    {
+     "id": "1ea7eed2fe4fa510f597bc89d47209192bf019ed258880abbed0c9cfa4729675",
+     "n": 77,
+     "q": "Where did you study Islamiyat?",
+     "a": "Name the school/college and class where you studied Islamiyat, and say that you also revise it through Quran, hadith and online lectures.",
+     "q_ur": "Where did you study Islamiyat?",
+     "a_ur": "بتائیں کہ آپ نے اسلامیات کس اسکول/کالج اور کن جماعتوں میں پڑھی، اور قرآن و حدیث سے بھی مطالعہ جاری رکھا۔"
+    },
+    {
+     "id": "4966d2b8330e821985699abc34fb47ef73b4a6d876b323b543fa02e480a15d39",
+     "n": 78,
+     "q": "Wadh me aap kahan rehte ho?",
+     "a": "Give your exact village/mohalla, tehsil, district and distance from the nearest town — one or two clear sentences.",
+     "q_ur": "Wadh me aap kahan rehte ho?",
+     "a_ur": "اپنے گاؤں/محلے، تحصیل، ضلع اور قریبی شہر سے فاصلہ واضح طور پر بتائیں۔"
+    },
+    {
+     "id": "55aea564641b3096c05363123df214f20d692b8e1287556a4034c97e42e0e4f1",
+     "n": 79,
+     "q": "What skills do you possess, and have you earned money using them?",
+     "a": "Name 3–4 job-ready skills (e.g. web design, Flutter/Android, MS Office, data entry, tutoring) and give one real example of paid work or a completed project. Be honest if you have not earned yet.",
+     "q_ur": "What skills do you possess, and have you earned money using them?",
+     "a_ur": "تین چار عملی مہارتیں بتائیں اور کسی حقیقی پراجیکٹ یا معاوضے والے کام کی مثال دیں؛ اگر نہیں تو صاف کہیں۔"
+    },
+    {
+     "id": "af42acc3614bf910295ebde9a50b51130fc91ecc4ddc358ef87d85718b3c4de9",
+     "n": 80,
+     "q": "You mentioned Information Security as your specialization — what is it?",
+     "a": "Information Security protects data and systems from unauthorised access, use, disclosure, modification or destruction — covering confidentiality, integrity and availability (CIA triad).",
+     "q_ur": "You mentioned Information Security as your specialization — what is it?",
+     "a_ur": "انفارمیشن سیکیورٹی ڈیٹا اور سسٹم کو غیر مجاز رسائی، بدلاؤ اور تباہی سے بچاتی ہے — رازداری، سالمیت اور دستیابی۔"
     }
    ]
   }
