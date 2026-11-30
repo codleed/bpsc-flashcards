@@ -1820,6 +1820,14 @@
      "a": "Hajj is the pilgrimage to Makkah in Dhu al-Hijjah, obligatory once for those able. Its pillars: Ihram, Tawaf, Sa'i, Wuquf at Arafat, Muzdalifah, stoning the Jamarat, sacrifice and shaving/cutting hair.",
      "q_ur": "Hajj ka matlab kya hai aur is ke faraiz kya hain?",
      "a_ur": "حج مکہ کا زیارت نامہ ہے؛ ارکان: احرام، طواف، سعی، عرفات میں وقوف، مزدلفہ، جمرات، قربانی اور حلق/قصر۔"
+    },
+    {
+     "id": "73971d7378215cbf6990de283007a1780ce12232b08aa8d84a075a0380599f57",
+     "n": 190,
+     "q": "Ghazwa-e-Badar kab hui? Kya us waqt roze farz the?",
+     "a": "Badr was on 17 Ramadan 2 AH (about 13 March 624 CE). Fasting had already been made obligatory in Sha'ban 2 AH, so yes — Ramadan fasting was obligatory at the time of Badr.",
+     "q_ur": "Ghazwa-e-Badar kab hui? Kya us waqt roze farz the?",
+     "a_ur": "غزوہ بدر 17 رمضان 2 ہجری میں ہوا؛ روزہ 2 ہجری کے شعبان میں فرض ہو چکا تھا، اس لیے بدر کے وقت روزہ فرض تھا۔"
     }
    ]
   },
@@ -3191,6 +3199,14 @@
      "a": "'Local' means relating to a particular place or area nearby — e.g., local school, local government, local language. In Urdu: مقامی یا علاقائی.",
      "q_ur": "Local ka matlab kya hai?",
      "a_ur": "'Local' کا مطلب ہے کسی مقام یا علاقے سے متعلق — مثلاً مقامی اسکول، مقامی حکومت، مقامی زبان۔"
+    },
+    {
+     "id": "650d16aa07892f752fdb422b51d891501e4b308b675cdf18ed39638dd9b5e836",
+     "n": 183,
+     "q": "1973 ke according kitne fundamental rights hain?",
+     "a": "Part II, Chapter 1 of the 1973 Constitution lists them in Articles 8–28 — commonly described as 21 articles, with 20 substantive rights (Articles 9–28) and Article 8 making them enforceable. Later additions include Articles 9A, 10A, 19A and 25A.",
+     "q_ur": "1973 ke according kitne fundamental rights hain?",
+     "a_ur": "1973 کے آئین میں بنیادی حقوق آرٹیکل 8 تا 28 میں ہیں — عام طور پر 21 آرٹیکل اور 20 حقوق کہے جاتے ہیں، بعد میں 9A، 10A، 19A، 25A بھی شامل ہوئے۔"
     }
    ]
   },
@@ -6633,6 +6649,22 @@
      "a": "Arfa Karim of Rawalpindi became the world's youngest Microsoft Certified Professional in 2004 at the age of 9 (some sources say 10); she was a child computing prodigy and an inspiration to Pakistani students.",
      "q_ur": "Arfa Karim kis liye mashoor hain aur kitni umar me?",
      "a_ur": "ارفع کریم 2004 میں 9 سال کی عمر میں مائیکروسافٹ سرٹیفائیڈ پروفیشنل بنیں؛ وہ پاکستانی طلبہ کے لیے مشعلِ راہ تھیں۔"
+    },
+    {
+     "id": "813f7e2361071ff6c9dbfd5e4cb24911e0c89e621863c7612bf3bdd51756fb35",
+     "n": 355,
+     "q": "Computer hardware ke main parts kya hain?",
+     "a": "System unit (case, motherboard, power supply), CPU, RAM/ROM, storage (HDD/SSD), input devices (keyboard, mouse) and output devices (monitor, printer).",
+     "q_ur": "Computer hardware ke main parts kya hain?",
+     "a_ur": "کمپیوٹر ہارڈویئر: کیس، مدر بورڈ، پاور سپلائی، CPU، RAM/ROM، اسٹوریج، ان پٹ اور آؤٹ پٹ ڈیوائسز۔"
+    },
+    {
+     "id": "7d5c4106b8962e425ce6e85ff1381e260803e30f116aebfa8190b36ecb34cff1",
+     "n": 356,
+     "q": "Father of computer kaun hai?",
+     "a": "Charles Babbage designed the first programmable mechanical computer (Analytical Engine) in the 1830s, so he is called the father of the computer. John von Neumann is called the father of the modern stored-program computer.",
+     "q_ur": "Father of computer kaun hai?",
+     "a_ur": "چارلس بی بیج کو کمپیوٹر کا باپ کہا جاتا ہے؛ جان وون نیومن جدید کمپیوٹر کے باپ کہلاتے ہیں۔"
     }
    ]
   },
@@ -8579,6 +8611,22 @@
      "a": "A CDN stores and delivers content from servers near users; blocking there means a platform withholds a file for a region. A firewall filters network traffic by rules (IP, port, protocol) for security or censorship. CDN blocking works at the content layer; a firewall works at the network layer.",
      "q_ur": "CDN content blocking vs firewall — what is the difference?",
      "a_ur": "سی ڈی این مواد تقسیم کرتا ہے اور علاقے کے حساب سے روک سکتا ہے؛ فائر وال نیٹ ورک ٹریفک کو قواعد سے فلٹر کرتا ہے۔"
+    },
+    {
+     "id": "fd2be45a325b9b0cd970e78017f4bcda2b79e99b7dccba806bb3d558bace4b68",
+     "n": 146,
+     "q": "UNO ki zarurat / ehemiyat kya hai?",
+     "a": "The United Nations (1945) exists to keep international peace and security, protect human rights, support development, provide humanitarian aid and give countries a forum to solve disputes peacefully.",
+     "q_ur": "UNO ki zarurat / ehemiyat kya hai?",
+     "a_ur": "اقوامِ متحدہ (1945) امن، انسانی حقوق، ترقی، امداد اور تنازعات کے پر امن حل کے لیے قائم ہوئی۔"
+    },
+    {
+     "id": "657a08e6a31103644ee5886510ca56771839a6cd2c05b9b886be1eebb059f2c2",
+     "n": 147,
+     "q": "Khala par kaun gaya aur kis country ke through?",
+     "a": "First person in space: Yuri Gagarin of the USSR (12 April 1961). First on the moon: Neil Armstrong of the USA (20 July 1969). First Pakistani in orbit: Muhammad Zeeshan Ali, who flew on China's Shenzhou-24 in November 2026.",
+     "q_ur": "Khala par kaun gaya aur kis country ke through?",
+     "a_ur": "خلاء میں پہلے یوری گاگارن (سوویت یونین)، چاند پر نیل آرمسٹرانگ (امریکہ)، اور پہلے پاکستانی محمد ذیشان علی چین کے شینژو-24 کے ذریعے گئے۔"
     }
    ]
   },
