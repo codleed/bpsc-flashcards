@@ -10,6 +10,6 @@ package com.bpsc.flashcards.data
  *   versionName  is what the user sees, e.g. "1.1".
  */
 internal object AppVersion {
-    const val CODE: Int = 18
-    const val NAME: String = "2.6.1"
+    const val CODE: Int = 19
+    const val NAME: String = "2.7"
 }
