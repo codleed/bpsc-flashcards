@@ -28,7 +28,16 @@ class AuthStoreTest {
 
     @Test
     fun `credential manager cancellations are quiet, other failures explained`() {
-        assertTrue(credentialErrorMessage(androidx.credentials.exceptions.NoCredentialException()).startsWith("Sign-in cancelled"))
+        // No credential is NOT a cancellation: it names the signing-key /
+        // no-account causes so the raw exception text never reaches the screen.
+        assertTrue(
+            credentialErrorMessage(androidx.credentials.exceptions.NoCredentialException())
+                .contains("signing key"),
+        )
+        assertEquals(
+            "Sign-in cancelled",
+            credentialErrorMessage(androidx.credentials.exceptions.GetCredentialCancellationException()),
+        )
         assertEquals(
             "Google sign-in is not configured (missing google-services.json)",
             credentialErrorMessage(IllegalStateException("Google sign-in is not configured (missing google-services.json)")),

@@ -77,9 +77,14 @@ class AuthStore(context: Context) {
     /** Google sign-in via Credential Manager. Links onto the guest session when possible. */
     suspend fun signInWithGoogle(context: Context): SignInOutcome {
         val a = auth ?: return notConfigured()
+        // The Google leg has its own failure vocabulary (no credential, sheet
+        // dismissed, unconfigured build). Routing it through userMessage() leaves
+        // the raw exception text on screen, so map it with the Google-specific
+        // mapper instead; Firebase-side credential failures keep userMessage().
         val token = runCatching { GoogleSignInHelper.fetchIdToken(context) }.getOrElse {
-            _error.value = userMessage(it)
-            return SignInOutcome.Failed(userMessage(it))
+            val message = credentialErrorMessage(it)
+            _error.value = message
+            return SignInOutcome.Failed(message)
         }
         return signInWithCredential(a, GoogleAuthProvider.getCredential(token, null))
     }

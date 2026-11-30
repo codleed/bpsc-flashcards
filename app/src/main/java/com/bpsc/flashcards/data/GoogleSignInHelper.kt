@@ -3,6 +3,7 @@ package com.bpsc.flashcards.data
 import android.content.Context
 import androidx.credentials.CredentialManager
 import androidx.credentials.GetCredentialRequest
+import androidx.credentials.exceptions.GetCredentialCancellationException
 import androidx.credentials.exceptions.GetCredentialException
 import androidx.credentials.exceptions.NoCredentialException
 import com.google.android.libraries.identity.googleid.GetGoogleIdOption
@@ -41,9 +42,23 @@ object GoogleSignInHelper {
     }
 }
 
-/** Maps credential-manager failures to a plain sentence. Pure — unit-tested. */
+/**
+ * Maps credential-manager failures to a plain sentence. Pure — unit-tested.
+ *
+ * "No credential" and "user cancelled" are different events, and must not share
+ * a sentence: cancellation means the sheet was dismissed, while no-credential
+ * means Google returned nothing for this app — no Google account on the device,
+ * or a signing certificate that isn't registered for the OAuth client (the
+ * classic release-build failure: the debug key's SHA-1 is on file, the release
+ * key's is not). Reporting that as "cancelled" points the developer at a bug in
+ * the wrong place entirely, so the two get distinct messages.
+ */
 fun credentialErrorMessage(error: Throwable): String = when (error) {
-    is NoCredentialException -> "Sign-in cancelled"
+    is NoCredentialException ->
+        "Google sign-in found no account for this app. Add a Google account on " +
+            "this device and retry; if one is already there, the app's signing " +
+            "key may not be registered with its Google project."
+    is GetCredentialCancellationException -> "Sign-in cancelled"
     is GetCredentialException -> error.type ?: "Google sign-in unavailable"
     is IllegalStateException -> error.message ?: "Google sign-in is not configured"
     else -> error.message ?: "Google sign-in failed"
