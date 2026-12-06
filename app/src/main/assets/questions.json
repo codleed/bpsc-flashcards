@@ -1,5 +1,5 @@
 {
- "generated": "re-sorted by subject; duplicates merged; most-repeated threshold = 4+ panels",
+ "generated": "re-sorted by subject; duplicates merged; most-repeated threshold = 4+ panels; panel questions from 1-5 Dec 2026 merged",
  "decks": [
   {
    "id": 1,
@@ -1895,227 +1895,139 @@
     },
     {
      "n": 199,
-     "q": "Kon si Sahaba 3 December ko wafat pa gaye?",
-     "a": "Most probably the panel meant 3 November, because the well-known 3-date in Sahaba history is the death of Hazrat Umar (RA), the second caliph - early November 644 CE. He was stabbed in Masjid an-Nabawi by Abu Lu'lu'a on 26 Dhu al-Hijjah 23 AH and died on 1 Muharram 24 AH. If the panel really meant 3 December, be honest that Islam uses two calendars and ask them for the date in Hijri; no major Sahaba's birth or death is tied to 3 December in the standard lists, so the safe answer is: I am not sure which Sahaba that is, can you please repeat the date?",
-     "q_ur": "کون سی صحابی 3 دسمبر کو وفات پا گئیں؟",
-     "a_ur": "سب سے امکان یہ ہے کہ پینل نے 3 نومبر پوچھا ہو، کیونکہ صحابہؓ کی تاریخ میں 3 تاریخ کے حوالے سے معروف وفات حضرت عمرؓ کی ہے — ابتدائی نومبر 644 عیسوی۔ ابو لؤلؤۃ نے 26 ذوالحجہ 23 ہجری کو مسجدِ نبوی میں وار کیا اور 1 محرم 24 ہجری کو ان کی وفات ہوئی۔ اگر واقعی 3 دسمبر مراد ہو تو ایمانداری سے کہیں کہ اسلام میں دو کیلنڈر ہیں اور ہجری تاریخ پوچھ لیں؛ معیاری فہرستوں میں کسی بڑی صحابیؓ کی پیدائش یا وفات 3 دسمبر سے منسوب نہیں، اس لیے محفوظ جواب یہ ہے: مجھے یقین نہیں، تاریخ دہرائیں؟",
-     "id": "dd9fa92daacf405853cde5c81fb058ab10e9695ec4919523f399794e6df6b085"
+     "q": "By what name was the Prophet (ﷺ) known before prophethood?",
+     "a": "He was known as Al-Sadiq (the Truthful) and Al-Ameen (the Trustworthy) for his honesty and integrity.",
+     "q_ur": "نبی ﷺ نبوت سے پہلے کس نام سے مشہور تھے؟",
+     "a_ur": "آپ ﷺ کو الصادق اور الامین کہا جاتا تھا — سچے اور امانت دار ہونے کی وجہ سے۔",
+     "id": "212c7d82fb9238392eda2a52b0dced38d4d5902f725b7c4dddcea7009ac8a76a"
     },
     {
      "n": 200,
-     "q": "Kon si Sahaba 3 December ko wafat pa gaye?",
-     "a": "Most probably the panel meant 3 November, because the well-known 3-date in Sahaba history is the death of Hazrat Umar (RA), the second caliph - early November 644 CE. He was stabbed in Masjid an-Nabawi by Abu Lu'lu'a on 26 Dhu al-Hijjah 23 AH and died on 1 Muharram 24 AH. If the panel really meant 3 December, be honest that Islam uses two calendars and ask them for the date in Hijri; no major Sahaba's birth or death is tied to 3 December in the standard lists, so the safe answer is: I am not sure which Sahaba that is, can you please repeat the date?",
-     "q_ur": "کون سی صحابی 3 دسمبر کو وفات پا گئیں؟",
-     "a_ur": "سب سے امکان یہ ہے کہ پینل نے 3 نومبر پوچھا ہو، کیونکہ صحابہؓ کی تاریخ میں 3 تاریخ کے حوالے سے معروف وفات حضرت عمرؓ کی ہے — ابتدائی نومبر 644 عیسوی۔ ابو لؤلؤۃ نے 26 ذوالحجہ 23 ہجری کو مسجدِ نبوی میں وار کیا اور 1 محرم 24 ہجری کو ان کی وفات ہوئی۔ اگر واقعی 3 دسمبر مراد ہو تو ایمانداری سے کہیں کہ اسلام میں دو کیلنڈر ہیں اور ہجری تاریخ پوچھ لیں؛ معیاری فہرستوں میں کسی بڑی صحابیؓ کی پیدائش یا وفات 3 دسمبر سے منسوب نہیں، اس لیے محفوظ جواب یہ ہے: مجھے یقین نہیں، تاریخ دہرائیں؟",
-     "id": "dd9fa92daacf405853cde5c81fb058ab10e9695ec4919523f399794e6df6b085"
+     "q": "If the Prophet (ﷺ) was known as Sadiq and Ameen, why did the Quraysh oppose him?",
+     "a": "Not because of any dishonesty — because Islam challenged their idol-worship, ancestral religion, the power and trade of the Quraysh chiefs and their pride in leadership; accepting Islam meant accepting equality and giving up their privileges. The message threatened their social and economic order.",
+     "q_ur": "اگر آپ ﷺ صادق و امین تھے تو قریش نے مخالفت کیوں کی؟",
+     "a_ur": "سچائی پر نہیں کہ آپ کی؛ اسلام نے ان کے بتوں، نسل در نسل پرانی روایات، سرداری اور تجارت کو چیلنج کیا؛ اسلام قبول کرنے کا مطلب برابری و حق ماننا تھا۔",
+     "id": "f30bc3679a18311d0409718d9654526531411342a82347df04a006d5a38d37dd"
     },
     {
      "n": 201,
-     "q": "Kon si Sahaba 3 December ko wafat pa gaye?",
-     "a": "Most probably the panel meant 3 November, because the well-known 3-date in Sahaba history is the death of Hazrat Umar (RA), the second caliph - early November 644 CE. He was stabbed in Masjid an-Nabawi by Abu Lu'lu'a on 26 Dhu al-Hijjah 23 AH and died on 1 Muharram 24 AH. If the panel really meant 3 December, be honest that Islam uses two calendars and ask them for the date in Hijri; no major Sahaba's birth or death is tied to 3 December in the standard lists, so the safe answer is: I am not sure which Sahaba that is, can you please repeat the date?",
-     "q_ur": "کون سی صحابی 3 دسمبر کو وفات پا گئیں؟",
-     "a_ur": "سب سے امکان یہ ہے کہ پینل نے 3 نومبر پوچھا ہو، کیونکہ صحابہؓ کی تاریخ میں 3 تاریخ کے حوالے سے معروف وفات حضرت عمرؓ کی ہے — ابتدائی نومبر 644 عیسوی۔ ابو لؤلؤۃ نے 26 ذوالحجہ 23 ہجری کو مسجدِ نبوی میں وار کیا اور 1 محرم 24 ہجری کو ان کی وفات ہوئی۔ اگر واقعی 3 دسمبر مراد ہو تو ایمانداری سے کہیں کہ اسلام میں دو کیلنڈر ہیں اور ہجری تاریخ پوچھ لیں؛ معیاری فہرستوں میں کسی بڑی صحابیؓ کی پیدائش یا وفات 3 دسمبر سے منسوب نہیں، اس لیے محفوظ جواب یہ ہے: مجھے یقین نہیں، تاریخ دہرائیں؟",
-     "id": "dd9fa92daacf405853cde5c81fb058ab10e9695ec4919523f399794e6df6b085"
+     "q": "Why were the Quraysh afraid of Islam?",
+     "a": "They feared loss of power, status and trade; Islam declared all people equal before Allah, which threatened tribal hierarchy, the idol trade and their political control of Makkah.",
+     "q_ur": "قریش اسلام سے کیوں ڈرتے تھے؟",
+     "a_ur": "اقتدار، حیثیت اور تجارت کے کھونے کا خوف؛ اسلام نے تمام انسانوں کو اللہ کے سامنے برابر قرار دیا جو قبائلی درجہ بندی اور بتوں کی تجارت کے لیے خطرہ تھا۔",
+     "id": "72dbb0c74649683421d47e86b6d73d2c62e6cb8613f225dff46fbc67b9527fe1"
     },
     {
      "n": 202,
-     "q": "Kon si Sahaba 3 December ko wafat pa gaye?",
-     "a": "Most probably the panel meant 3 November, because the well-known 3-date in Sahaba history is the death of Hazrat Umar (RA), the second caliph - early November 644 CE. He was stabbed in Masjid an-Nabawi by Abu Lu'lu'a on 26 Dhu al-Hijjah 23 AH and died on 1 Muharram 24 AH. If the panel really meant 3 December, be honest that Islam uses two calendars and ask them for the date in Hijri; no major Sahaba's birth or death is tied to 3 December in the standard lists, so the safe answer is: I am not sure which Sahaba that is, can you please repeat the date?",
-     "q_ur": "کون سی صحابی 3 دسمبر کو وفات پا گئیں؟",
-     "a_ur": "سب سے امکان یہ ہے کہ پینل نے 3 نومبر پوچھا ہو، کیونکہ صحابہؓ کی تاریخ میں 3 تاریخ کے حوالے سے معروف وفات حضرت عمرؓ کی ہے — ابتدائی نومبر 644 عیسوی۔ ابو لؤلؤۃ نے 26 ذوالحجہ 23 ہجری کو مسجدِ نبوی میں وار کیا اور 1 محرم 24 ہجری کو ان کی وفات ہوئی۔ اگر واقعی 3 دسمبر مراد ہو تو ایمانداری سے کہیں کہ اسلام میں دو کیلنڈر ہیں اور ہجری تاریخ پوچھ لیں؛ معیاری فہرستوں میں کسی بڑی صحابیؓ کی پیدائش یا وفات 3 دسمبر سے منسوب نہیں، اس لیے محفوظ جواب یہ ہے: مجھے یقین نہیں، تاریخ دہرائیں؟",
-     "id": "dd9fa92daacf405853cde5c81fb058ab10e9695ec4919523f399794e6df6b085"
+     "q": "Why did the Makkans accept Islam at the conquest of Makkah?",
+     "a": "After 8 years of persecution, the Prophet (ﷺ) entered Makkah peacefully in Ramadan 8 AH (630 CE) with ~10,000 men and declared a general amnesty; his mercy, power and the manifest truth of Islam led Quraysh to embrace it en masse.",
+     "q_ur": "فتح مکہ کے وقت مکہ والوں نے اسلام کیوں قبول کیا؟",
+     "a_ur": "رمضان 8 ہجری (630ء) میں 10 ہزار صحابہ کے ساتھ پر امن فتح؛ رحمِ عام کا اعلان ہوا؛ حضور ﷺ کے اخلاق اور اسلام کی واضح فتح نے قریش کو بڑے پیمانے پر اسلام قبول کرنے پر مجبور کیا۔",
+     "id": "7e33e72404ddc6e27e23733c7efd42f1af31286cae5c157a48eda130547064f3"
     },
     {
      "n": 203,
-     "q": "Kon si Sahaba 3 December ko wafat pa gaye?",
-     "a": "Most probably the panel meant 3 November, because the well-known 3-date in Sahaba history is the death of Hazrat Umar (RA), the second caliph - early November 644 CE. He was stabbed in Masjid an-Nabawi by Abu Lu'lu'a on 26 Dhu al-Hijjah 23 AH and died on 1 Muharram 24 AH. If the panel really meant 3 December, be honest that Islam uses two calendars and ask them for the date in Hijri; no major Sahaba's birth or death is tied to 3 December in the standard lists, so the safe answer is: I am not sure which Sahaba that is, can you please repeat the date?",
-     "q_ur": "کون سی صحابی 3 دسمبر کو وفات پا گئیں؟",
-     "a_ur": "سب سے امکان یہ ہے کہ پینل نے 3 نومبر پوچھا ہو، کیونکہ صحابہؓ کی تاریخ میں 3 تاریخ کے حوالے سے معروف وفات حضرت عمرؓ کی ہے — ابتدائی نومبر 644 عیسوی۔ ابو لؤلؤۃ نے 26 ذوالحجہ 23 ہجری کو مسجدِ نبوی میں وار کیا اور 1 محرم 24 ہجری کو ان کی وفات ہوئی۔ اگر واقعی 3 دسمبر مراد ہو تو ایمانداری سے کہیں کہ اسلام میں دو کیلنڈر ہیں اور ہجری تاریخ پوچھ لیں؛ معیاری فہرستوں میں کسی بڑی صحابیؓ کی پیدائش یا وفات 3 دسمبر سے منسوب نہیں، اس لیے محفوظ جواب یہ ہے: مجھے یقین نہیں، تاریخ دہرائیں؟",
-     "id": "dd9fa92daacf405853cde5c81fb058ab10e9695ec4919523f399794e6df6b085"
+     "q": "What was Muwakhat (Mu'akhat), when and why was it established?",
+     "a": "Muwakhat was the bond of brotherhood created in Madinah in 1 AH (622 CE) between the Muhajirun (migrants from Makkah) and the Ansar (helpers of Madinah) to unite the new Muslim community and share wealth, homes and work.",
+     "q_ur": "مواخات کیا تھی؟ کب اور کیوں قائم ہوئی؟",
+     "a_ur": "مہاجرین اور انصار کے درمیان بھائی چارے کا رشتہ؛ 1 ہجری (622ء) میں مدینہ میں قائم کیا گیا تاکہ نیا مسلم معاشرہ متحد ہو اور دولت، گھر اور کام بانٹے جائیں۔",
+     "id": "23d66c8de4f29196e0048295f31fd26fe355c6ac9598cd2d4c6aa9631e53e7b7"
     },
     {
      "n": 204,
-     "q": "Kon si Sahaba 3 December ko wafat pa gaye?",
-     "a": "Most probably the panel meant 3 November, because the well-known 3-date in Sahaba history is the death of Hazrat Umar (RA), the second caliph - early November 644 CE. He was stabbed in Masjid an-Nabawi by Abu Lu'lu'a on 26 Dhu al-Hijjah 23 AH and died on 1 Muharram 24 AH. If the panel really meant 3 December, be honest that Islam uses two calendars and ask them for the date in Hijri; no major Sahaba's birth or death is tied to 3 December in the standard lists, so the safe answer is: I am not sure which Sahaba that is, can you please repeat the date?",
-     "q_ur": "کون سی صحابی 3 دسمبر کو وفات پا گئیں؟",
-     "a_ur": "سب سے امکان یہ ہے کہ پینل نے 3 نومبر پوچھا ہو، کیونکہ صحابہؓ کی تاریخ میں 3 تاریخ کے حوالے سے معروف وفات حضرت عمرؓ کی ہے — ابتدائی نومبر 644 عیسوی۔ ابو لؤلؤۃ نے 26 ذوالحجہ 23 ہجری کو مسجدِ نبوی میں وار کیا اور 1 محرم 24 ہجری کو ان کی وفات ہوئی۔ اگر واقعی 3 دسمبر مراد ہو تو ایمانداری سے کہیں کہ اسلام میں دو کیلنڈر ہیں اور ہجری تاریخ پوچھ لیں؛ معیاری فہرستوں میں کسی بڑی صحابیؓ کی پیدائش یا وفات 3 دسمبر سے منسوب نہیں، اس لیے محفوظ جواب یہ ہے: مجھے یقین نہیں، تاریخ دہرائیں؟",
-     "id": "dd9fa92daacf405853cde5c81fb058ab10e9695ec4919523f399794e6df6b085"
+     "q": "What was the Battle of Badr (Ghazwa-e-Badr)?",
+     "a": "17 Ramadan 2 AH (624 CE): ~313 Muslims vs ~1,000 Quraysh; the first major battle of Islam; the Muslims won despite being heavily outnumbered — called Yawm al-Furqan.",
+     "q_ur": "غزوہ بدر کیا تھا؟",
+     "a_ur": "17 رمضان 2 ہجری (624ء)؛ تقریباً 313 مسلمان بمقابلہ 1000 قریش؛ اسلام کی پہلی بڑی جنگ؛ مسلمان بھرپور عددی کمی کے باوجود غالب رہے (یوم الفرقان)۔",
+     "id": "aae3fa22bf4bbc49c7dc50fd9957f08d56fcc195238d8f27c377736aaee3e709"
     },
     {
      "n": 205,
-     "q": "Kon si Sahaba 3 December ko wafat pa gaye?",
-     "a": "Most probably the panel meant 3 November, because the well-known 3-date in Sahaba history is the death of Hazrat Umar (RA), the second caliph - early November 644 CE. He was stabbed in Masjid an-Nabawi by Abu Lu'lu'a on 26 Dhu al-Hijjah 23 AH and died on 1 Muharram 24 AH. If the panel really meant 3 December, be honest that Islam uses two calendars and ask them for the date in Hijri; no major Sahaba's birth or death is tied to 3 December in the standard lists, so the safe answer is: I am not sure which Sahaba that is, can you please repeat the date?",
-     "q_ur": "کون سی صحابی 3 دسمبر کو وفات پا گئیں؟",
-     "a_ur": "سب سے امکان یہ ہے کہ پینل نے 3 نومبر پوچھا ہو، کیونکہ صحابہؓ کی تاریخ میں 3 تاریخ کے حوالے سے معروف وفات حضرت عمرؓ کی ہے — ابتدائی نومبر 644 عیسوی۔ ابو لؤلؤۃ نے 26 ذوالحجہ 23 ہجری کو مسجدِ نبوی میں وار کیا اور 1 محرم 24 ہجری کو ان کی وفات ہوئی۔ اگر واقعی 3 دسمبر مراد ہو تو ایمانداری سے کہیں کہ اسلام میں دو کیلنڈر ہیں اور ہجری تاریخ پوچھ لیں؛ معیاری فہرستوں میں کسی بڑی صحابیؓ کی پیدائش یا وفات 3 دسمبر سے منسوب نہیں، اس لیے محفوظ جواب یہ ہے: مجھے یقین نہیں، تاریخ دہرائیں؟",
-     "id": "dd9fa92daacf405853cde5c81fb058ab10e9695ec4919523f399794e6df6b085"
+     "q": "What was the Battle of Uhud (Ghazwa-e-Uhud)?",
+     "a": "Shawwal 3 AH (625 CE): Muslims initially prevailed, but archers left their post against orders and the Quraysh counterattacked; 70 Muslims were martyred including Hamza (RA); the Prophet (ﷺ) was wounded and his teeth were injured.",
+     "q_ur": "غزوہ احد کیا تھا؟",
+     "a_ur": "شوال 3 ہجری (625ء)؛ شروع میں مسلمانوں کو فوقیت تھی مگر تیر اندازوں کی غلطی سے قریش کا پلٹ وار ہوا؛ 70 شہید بشمول حضرت حمزہؓ؛ آپ ﷺ زخمی ہوئے۔",
+     "id": "061ef88d67464a68723535bbd8a7325cedd3f12030caa6823a5e2dd7d12bf133"
     },
     {
      "n": 206,
-     "q": "Kon si Sahaba 3 December ko wafat pa gaye?",
-     "a": "Most probably the panel meant 3 November, because the well-known 3-date in Sahaba history is the death of Hazrat Umar (RA), the second caliph - early November 644 CE. He was stabbed in Masjid an-Nabawi by Abu Lu'lu'a on 26 Dhu al-Hijjah 23 AH and died on 1 Muharram 24 AH. If the panel really meant 3 December, be honest that Islam uses two calendars and ask them for the date in Hijri; no major Sahaba's birth or death is tied to 3 December in the standard lists, so the safe answer is: I am not sure which Sahaba that is, can you please repeat the date?",
-     "q_ur": "کون سی صحابی 3 دسمبر کووفات پا گئیں؟",
-     "a_ur": "سب سے امکان یہ ہے کہ پینل نے 3 نومبر پوچھا ہو، کیونکہ صحابہؓ کی تاریخ میں 3 تاریخ کے حوالے سے معروف وفات حضرت عمرؓ کی ہے — ابتدائی نومبر 644 عیسوی۔ ابو لؤلؤۃ نے 26 ذوالحجہ 23 ہجری کو مسجدِ نبوی میں وار کیا اور 1 محرم 24 ہجری کو ان کی وفات ہوئی۔ اگر واقعی 3 دسمبر مراد ہو تو ایمانداری سے کہیں کہ اسلام میں دو کیلنڈر ہیں اور ہجری تاریخ پوچھ لیں؛ معیاری فہرستوں میں کسی بڑی صحابیؓ کی پیدائش یا وفات 3 دسمبر سے منسوب نہیں، اس لیے محفوظ جواب یہ ہے: مجھے یقین نہیں، تاریخ دہرائیں؟",
-     "id": "dd9fa92daacf405853cde5c81fb058ab10e9695ec4919523f399794e6df6b085"
+     "q": "What was the relationship between the Prophet (ﷺ) and Hazrat Abu Bakr (RA)?",
+     "a": "Abu Bakr was the Prophet's closest companion, father of his wife Aisha (RA) and thus his father-in-law; they migrated together to Madinah (3 days in Cave of Thawr).",
+     "q_ur": "حضور ﷺ اور حضرت ابو بکر رضی اللہ عنہ کا رشتہ؟",
+     "a_ur": "سب سے قریبی ساتھی؛ حضرت عائشہؓ کے والد (ساسور)؛ ہجرت میں ساتھ غار ثور میں 3 دن رہے۔",
+     "id": "a0cee7e2531cd1a1558bbf9686c3087de1586737127ab437bc4240d49266b5c1"
     },
     {
      "n": 207,
-     "q": "Kon si Sahaba 3 December ko wafat pa gaye?",
-     "a": "Most probably the panel meant 3 November, because the well-known 3-date in Sahaba history is the death of Hazrat Umar (RA), the second caliph - early November 644 CE. He was stabbed in Masjid an-Nabawi by Abu Lu'lu'a on 26 Dhu al-Hijjah 23 AH and died on 1 Muharram 24 AH. If the panel really meant 3 December, be honest that Islam uses two calendars and ask them for the date in Hijri; no major Sahaba's birth or death is tied to 3 December in the standard lists, so the safe answer is: I am not sure which Sahaba that is, can you please repeat the date?",
-     "q_ur": "3 دسمبر کو کون سی صحابی کی وفات ہوئی؟",
-     "a_ur": "سب سے امکان یہ ہے کہ پینل نے 3 نومبر پوچھا ہو، کیونکہ صحابہؓ کی تاریخ میں 3 تاریخ کے حوالے سے معروف وفات حضرت عمرؓ کی ہے — ابتدائی نومبر 644 عیسوی۔ ابو لؤلؤۃ نے 26 ذوالحجہ 23 ہجری کو مسجدِ نبوی میں وار کیا اور 1 محرم 24 ہجری کو ان کی وفات ہوئی۔ اگر واقعی 3 دسمبر مراد ہو تو ایمانداری سے کہیں کہ اسلام میں دو کیلنڈر ہیں اور ہجری تاریخ پوچھ لیں؛ معیاری فہرستوں میں کسی بڑی صحابیؓ کی پیدائش یا وفات 3 دسمبر سے منسوب نہیں، اس لیے محفوظ جواب یہ ہے: مجھے یقین نہیں، تاریخ دہرائیں؟",
-     "id": "dd9fa92daacf405853cde5c81fb058ab10e9695ec4919523f399794e6df6b085"
+     "q": "What was the name of the Prophet's (ﷺ) mother, where is she buried and why?",
+     "a": "Amina bint Wahab. She died at Abwa (between Mecca and Madinah) on the way back from a visit to Yathrib when the Prophet (ﷺ) was about six; she was buried there.",
+     "q_ur": "آپ ﷺ کی والدہ کا نام؟ وہ کہاں دفن ہیں اور کیوں؟",
+     "a_ur": "نام: آمنہ بنت وہب؛ ابواء (مکہ اور مدینہ کے درمیان) میں دفن ہیں؛ یثرب کے سفر سے واپسی پر وہیں وفات پائی؛ حضور ﷺ کی عمر تقریباً 6 سال تھی۔",
+     "id": "f53b8e52bcfc59f34a5c5d6784a3a9a06947ee879723a8c165f96bbc59eeec71"
     },
     {
      "n": 208,
-     "q": "Kon si Sahaba 3 December ko wafat pa gaye?",
-     "a": "Most probably the panel meant 3 November, because the well-known 3-date in Sahaba history is the death of Hazrat Umar (RA), the second caliph - early November 644 CE. He was stabbed in Masjid an-Nabawi by Abu Lu'lu'a on 26 Dhu al-Hijjah 23 AH and died on 1 Muharram 24 AH. If the panel really meant 3 December, be honest that Islam uses two calendars and ask them for the date in Hijri; no major Sahaba's birth or death is tied to 3 December in the standard lists, so the safe answer is: I am not sure which Sahaba that is, can you please repeat the date?",
-     "q_ur": "3 دسمبر کو کون سی صحابی کی وفات ہوئی؟",
-     "a_ur": "سب سے امکان یہ ہے کہ پینل نے 3 نومبر پوچھا ہو، کیونکہ صحابہؓ کی تاریخ میں 3 تاریخ کے حوالے سے معروف وفات حضرت عمرؓ کی ہے — ابتدائی نومبر 644 عیسوی۔ ابو لؤلؤۃ نے 26 ذوالحجہ 23 ہجری کو مسجدِ نبوی میں وار کیا اور 1 محرم 24 ہجری کو ان کی وفات ہوئی۔ اگر واقعی 3 دسمبر مراد ہو تو ایمانداری سے کہیں کہ اسلام میں دو کیلنڈر ہیں اور ہجری تاریخ پوچھ لیں؛ معیاری فہرستوں میں کسی بڑی صحابیؓ کی پیدائش یا وفات 3 دسمبر سے منسوب نہیں، اس لیے محفوظ جواب یہ ہے: مجھے یقین نہیں، تاریخ دہرائیں؟",
-     "id": "dd9fa92daacf405853cde5c81fb058ab10e9695ec4919523f399794e6df6b085"
+     "q": "Was the Prophet's (ﷺ) father alive at his birth?",
+     "a": "No — his father Abdullah ibn Abdul Muttalib died in Yathrib about two months before his birth; the Prophet (ﷺ) was born an orphan.",
+     "q_ur": "کیا نبی ﷺ کے والد ولادت کے وقت زندہ تھے؟",
+     "a_ur": "نہیں؛ والدہ آمنہ؛ والد عبداللہ بن عبدالمطلب یثرب میں وفات پا چکے تھے؛ آپ یتیم پیدا ہوئے۔",
+     "id": "9ef6c13e7f40c074c8e35514879f7c8c114523862ac928982457fca7432f7be2"
     },
     {
      "n": 209,
-     "q": "Kon si Sahaba 3 December ko wafat pa gaye?",
-     "a": "Most probably the panel meant 3 November, because the well-known 3-date in Sahaba history is the death of Hazrat Umar (RA), the second caliph - early November 644 CE. He was stabbed in Masjid an-Nabawi by Abu Lu'lu'a on 26 Dhu al-Hijjah 23 AH and died on 1 Muharram 24 AH. If the panel really meant 3 December, be honest that Islam uses two calendars and ask them for the date in Hijri; no major Sahaba's birth or death is tied to 3 December in the standard lists, so the safe answer is: I am not sure which Sahaba that is, can you please repeat the date?",
-     "q_ur": "3 دسمبر کو کون سی صحابی کی وفات ہوئی؟",
-     "a_ur": "سب سے امکان یہ ہے کہ پینل نے 3 نومبر پوچھا ہو، کیونکہ صحابہؓ کی تاریخ میں 3 تاریخ کے حوالے سے معروف وفات حضرت عمرؓ کی ہے — ابتدائی نومبر 644 عیسوی۔ ابو لؤلؤۃ نے 26 ذوالحجہ 23 ہجری کو مسجدِ نبوی میں وار کیا اور 1 محرم 24 ہجری کو ان کی وفات ہوئی۔ اگر واقعی 3 دسمبر مراد ہو تو ایمانداری سے کہیں کہ اسلام میں دو کیلنڈر ہیں اور ہجری تاریخ پوچھ لیں؛ معیاری فہرستوں میں کسی بڑی صحابیؓ کی پیدائش یا وفات 3 دسمبر سے منسوب نہیں، اس لیے محفوظ جواب یہ ہے: مجھے یقین نہیں، تاریخ دہرائیں؟",
-     "id": "dd9fa92daacf405853cde5c81fb058ab10e9695ec4919523f399794e6df6b085"
+     "q": "In which battle were the Prophet's (ﷺ) teeth injured and how?",
+     "a": "At Uhud (3 AH, 625 CE) a stone thrown by Utba ibn Abi Waqqas struck his face, breaking a lower/front tooth (and cutting his lip).",
+     "q_ur": "آپ ﷺ کے دانت مبارک کس غزوہ میں مجروح ہوئے اور کیسے؟",
+     "a_ur": "غزوہ احد (3 ہجری) میں؛ عتبہ بن ابی وقاص کے پتھر سے سامنے کے دانت مبارک زخمی ہوئے اور ہونٹ پھٹا۔",
+     "id": "b8031fb14150871a07280d519c7826c15ad3eec4b1a0b569d7e18964b97d1687"
     },
     {
      "n": 210,
-     "q": "Kon si Sahaba 3 December ko wafat pa gaye?",
-     "a": "Most probably the panel meant 3 November, because the well-known 3-date in Sahaba history is the death of Hazrat Umar (RA), the second caliph - early November 644 CE. He was stabbed in Masjid an-Nabawi by Abu Lu'lu'a on 26 Dhu al-Hijjah 23 AH and died on 1 Muharram 24 AH. If the panel really meant 3 December, be honest that Islam uses two calendars and ask them for the date in Hijri; no major Sahaba's birth or death is tied to 3 December in the standard lists, so the safe answer is: I am not sure which Sahaba that is, can you please repeat the date?",
-     "q_ur": "3 دسمبر کو کون سی صحابی کی وفات ہوئی؟",
-     "a_ur": "سب سے امکان یہ ہے کہ پینل نے 3 نومبر پوچھا ہو، کیونکہ صحابہؓ کی تاریخ میں 3 تاریخ کے حوالے سے معروف وفات حضرت عمرؓ کی ہے — ابتدائی نومبر 644 عیسوی۔ ابو لؤلؤۃ نے 26 ذوالحجہ 23 ہجری کو مسجدِ نبوی میں وار کیا اور 1 محرم 24 ہجری کو ان کی وفات ہوئی۔ اگر واقعی 3 دسمبر مراد ہو تو ایمانداری سے کہیں کہ اسلام میں دو کیلنڈر ہیں اور ہجری تاریخ پوچھ لیں؛ معیاری فہرستوں میں کسی بڑی صحابیؓ کی پیدائش یا وفات 3 دسمبر سے منسوب نہیں، اس لیے محفوظ جواب یہ ہے: مجھے یقین نہیں، تاریخ دہرائیں؟",
-     "id": "dd9fa92daacf405853cde5c81fb058ab10e9695ec4919523f399794e6df6b085"
+     "q": "What is Tawhid?",
+     "a": "The oneness of Allah — worshipping Allah alone with no partner; the core message of all prophets and the first half of the Shahada.",
+     "q_ur": "توحید کیا ہے؟",
+     "a_ur": "اللہ تعالیٰ کی وحدانیت؛ اکیلے اللہ کی عبادت؛ تمام انبیاء کا بنیادی پیغام؛ کلمہ شہادت کا پہلا حصہ۔",
+     "id": "386b3619fbcbac3dd95d2137c490fc0063f2f9187a1158078c82e62518b8643e"
     },
     {
      "n": 211,
-     "q": "Kon si Sahaba 3 December ko wafat pa gaye?",
-     "a": "Most probably the panel meant 3 November, because the well-known 3-date in Sahaba history is the death of Hazrat Umar (RA), the second caliph - early November 644 CE. He was stabbed in Masjid an-Nabawi by Abu Lu'lu'a on 26 Dhu al-Hijjah 23 AH and died on 1 Muharram 24 AH. If the panel really meant 3 December, be honest that Islam uses two calendars and ask them for the date in Hijri; no major Sahaba's birth or death is tied to 3 December in the standard lists, so the safe answer is: I am not sure which Sahaba that is, can you please repeat the date?",
-     "q_ur": "3 دسمبر کو کون سی صحابی کی وفات ہوئی؟",
-     "a_ur": "سب سے امکان یہ ہے کہ پینل نے 3 نومبر پوچھا ہو، کیونکہ صحابہؓ کی تاریخ میں 3 تاریخ کے حوالے سے معروف وفات حضرت عمرؓ کی ہے — ابتدائی نومبر 644 عیسوی۔ ابو لؤلؤۃ نے 26 ذوالحجہ 23 ہجری کو مسجدِ نبوی میں وار کیا اور 1 محرم 24 ہجری کو ان کی وفات ہوئی۔ اگر واقعی 3 دسمبر مراد ہو تو ایمانداری سے کہیں کہ اسلام میں دو کیلنڈر ہیں اور ہجری تاریخ پوچھ لیں؛ معیاری فہرستوں میں کسی بڑی صحابیؓ کی پیدائش یا وفات 3 دسمبر سے منسوب نہیں، اس لیے محفوظ جواب یہ ہے: مجھے یقین نہیں، تاریخ دہرائیں؟",
-     "id": "dd9fa92daacf405853cde5c81fb058ab10e9695ec4919523f399794e6df6b085"
+     "q": "Which are the two important caves in Islam and why?",
+     "a": "Cave of Hira — place of the first revelation; Cave of Thawr — where the Prophet (ﷺ) and Abu Bakr hid for 3 days during the Hijrah.",
+     "q_ur": "اسلام کی دو اہم غار کون سی ہیں اور کیوں؟",
+     "a_ur": "غارِ حرا (پہلی وحی کی جگہ) اور غارِ ثور (ہجرت کے دوران 3 دن چھپے رہے)۔",
+     "id": "dad629c241d4a03c8d8796cba01aa27ec4990bc50a35edbf9457d109d58e229a"
     },
     {
      "n": 212,
-     "q": "Kon si Sahaba 3 December ko wafat pa gaye?",
-     "a": "Most probably the panel meant 3 November, because the well-known 3-date in Sahaba history is the death of Hazrat Umar (RA), the second caliph - early November 644 CE. He was stabbed in Masjid an-Nabawi by Abu Lu'lu'a on 26 Dhu al-Hijjah 23 AH and died on 1 Muharram 24 AH. If the panel really meant 3 December, be honest that Islam uses two calendars and ask them for the date in Hijri; no major Sahaba's birth or death is tied to 3 December in the standard lists, so the safe answer is: I am not sure which Sahaba that is, can you please repeat the date?",
-     "q_ur": "کون سی صحابی 3 دسمبر کو وفات پا گئیں؟",
-     "a_ur": "سب سے امکان یہ ہے کہ پینل نے 3 نومبر پوچھا ہو، کیونکہ صحابہؓ کی تاریخ میں 3 تاریخ کے حوالے سے معروف وفات حضرت عمرؓ کی ہے — ابتدائی نومبر 644 عیسوی۔ ابو لؤلؤۃ نے 26 ذوالحجہ 23 ہجری کو مسجدِ نبوی میں وار کیا اور 1 محرم 24 ہجری کو ان کی وفات ہوئی۔ اگر واقعی 3 دسمبر مراد ہو تو ایمانداری سے کہیں کہ اسلام میں دو کیلنڈر ہیں اور ہجری تاریخ پوچھ لیں؛ معیاری فہرستوں میں کسی بڑی صحابیؓ کی پیدائش یا وفات 3 دسمبر سے منسوب نہیں، اس لیے محفوظ جواب یہ ہے: مجھے یقین نہیں، تاریخ دہرائیں؟",
-     "id": "dd9fa92daacf405853cde5c81fb058ab10e9695ec4919523f399794e6df6b085"
+     "q": "What is 'Madina ke do ghar' — the two houses of Madinah?",
+     "a": "Most likely the two mosques: Masjid an-Nabawi (built at the camel's resting place, housed the Prophet's family and was the centre of the Muslim community) and Masjid Quba (the first mosque in Islam, built at Quba on the Hijrah route).",
+     "q_ur": "مدینہ کے دو گھر — ان کے نام اور وجہ؟",
+     "a_ur": "زیادہ تر اشارہ دو مسجدوں کی طرف ہے: مسجد نبوی (ہجرت کے بعد اونٹنی کے بیٹھنے کی جگہ پر تعمیر؛ مرکزِ جماعت) اور مسجد قباء (اسلام کی پہلی مسجد)۔",
+     "id": "5294a17dcb7cf3fa1eb228677857515f9bd86f6361a400d38986350cd9de2832"
     },
     {
      "n": 213,
-     "q": "Kon si Sahaba 3 December ko wafat pa gaye?",
-     "a": "Most probably the panel meant 3 November, because the well-known 3-date in Sahaba history is the death of Hazrat Umar (RA), the second caliph - early November 644 CE. He was stabbed in Masjid an-Nabawi by Abu Lu'lu'a on 26 Dhu al-Hijjah 23 AH and died on 1 Muharram 24 AH. If the panel really meant 3 December, be honest that Islam uses two calendars and ask them for the date in Hijri; no major Sahaba's birth or death is tied to 3 December in the standard lists, so the safe answer is: I am not sure which Sahaba that is, can you please repeat the date?",
-     "q_ur": "کون سی صحابی 3 دسمبر کو وفات پا گئیں؟",
-     "a_ur": "سب سے امکان یہ ہے کہ پینل نے 3 نومبر پوچھا ہو، کیونکہ صحابہؓ کی تاریخ میں 3 تاریخ کے حوالے سے معروف وفات حضرت عمرؓ کی ہے — ابتدائی نومبر 644 عیسوی۔ ابو لؤلؤۃ نے 26 ذوالحجہ 23 ہجری کو مسجدِ نبوی میں وار کیا اور 1 محرم 24 ہجری کو ان کی وفات ہوئی۔ اگر واقعی 3 دسمبر مراد ہو تو ایمانداری سے کہیں کہ اسلام میں دو کیلنڈر ہیں اور ہجری تاریخ پوچھ لیں؛ معیاری فہرستوں میں کسی بڑی صحابیؓ کی پیدائش یا وفات 3 دسمبر سے منسوب نہیں، اس لیے محفوظ جواب یہ ہے: مجھے یقین نہیں، تاریخ دہرائیں؟",
-     "id": "dd9fa92daacf405853cde5c81fb058ab10e9695ec4919523f399794e6df6b085"
+     "q": "What are the rights of the youth? (Young ka huqooq)",
+     "a": "Islam commands youth to seek knowledge, worship sincerely, deal honestly, respect elders, and serve society; youth is a trust (amanah) and will be questioned on Judgment Day.",
+     "q_ur": "نوجوانوں کے حقوق کیا ہیں؟",
+     "a_ur": "تعلیم، علم حاصل کرنا، حلال رزق، بزرگوں کا ادب، خدمتِ خلق؛ نوجوانی ایک امانت ہے جس کی قیامت میں باز پرس ہوگی۔",
+     "id": "924437f7c26ea54f22c6c61d86778b9730e3bf269cd18c95739190e12449c60c"
     },
     {
      "n": 214,
-     "q": "Kon si Sahaba 3 December ko wafat pa gaye?",
-     "a": "Most probably the panel meant 3 November, because the well-known 3-date in Sahaba history is the death of Hazrat Umar (RA), the second caliph - early November 644 CE. He was stabbed in Masjid an-Nabawi by Abu Lu'lu'a on 26 Dhu al-Hijjah 23 AH and died on 1 Muharram 24 AH. If the panel really meant 3 December, be honest that Islam uses two calendars and ask them for the date in Hijri; no major Sahaba's birth or death is tied to 3 December in the standard lists, so the safe answer is: I am not sure which Sahaba that is, can you please repeat the date?",
-     "q_ur": "کون سی صحابی 3 دسمبر کو وفات پا گئیں؟",
-     "a_ur": "سب سے امکان یہ ہے کہ پینل نے 3 نومبر پوچھا ہو، کیونکہ صحابہؓ کی تاریخ میں 3 تاریخ کے حوالے سے معروف وفات حضرت عمرؓ کی ہے — ابتدائی نومبر 644 عیسوی۔ ابو لؤلؤۃ نے 26 ذوالحجہ 23 ہجری کو مسجدِ نبوی میں وار کیا اور 1 محرم 24 ہجری کو ان کی وفات ہوئی۔ اگر واقعی 3 دسمبر مراد ہو تو ایمانداری سے کہیں کہ اسلام میں دو کیلنڈر ہیں اور ہجری تاریخ پوچھ لیں؛ معیاری فہرستوں میں کسی بڑی صحابیؓ کی پیدائش یا وفات 3 دسمبر سے منسوب نہیں، اس لیے محفوظ جواب یہ ہے: مجھے یقین نہیں، تاریخ دہرائیں؟",
-     "id": "dd9fa92daacf405853cde5c81fb058ab10e9695ec4919523f399794e6df6b085"
+     "q": "What is the meaning of Namaz (Salah)?",
+     "a": "Salah literally means supplication/connection; it is the prescribed ritual prayer — the second pillar of Islam — connecting the servant with Allah five times a day.",
+     "q_ur": "نماز کا مطلب / ترجمہ؟",
+     "a_ur": "نماز کا لغوی مطلب دعا/تعلق ہے؛ یہ فرض عبادت ہے — اسلام کا دوسرا رکن — جو بندے کو دن میں پانچ بار اللہ سے جوڑتی ہے۔",
+     "id": "83e32c89b50ab9b121d58c85d6271e38f6aabe0fe434e3b28339e7a28adbfd5f"
     },
     {
      "n": 215,
-     "q": "Kon si Sahaba 3 December ko wafat pa gaye?",
-     "a": "Most probably the panel meant 3 November, because the well-known 3-date in Sahaba history is the death of Hazrat Umar (RA), the second caliph - early November 644 CE. He was stabbed in Masjid an-Nabawi by Abu Lu'lu'a on 26 Dhu al-Hijjah 23 AH and died on 1 Muharram 24 AH. If the panel really meant 3 December, be honest that Islam uses two calendars and ask them for the date in Hijri; no major Sahaba's birth or death is tied to 3 December in the standard lists, so the safe answer is: I am not sure which Sahaba that is, can you please repeat the date?",
-     "q_ur": "کون سی صحابی 3 دسمبر کو وفات پا گئیں؟",
-     "a_ur": "سب سے امکان یہ ہے کہ پینل نے 3 نومبر پوچھا ہو، کیونکہ صحابہؓ کی تاریخ میں 3 تاریخ کے حوالے سے معروف وفات حضرت عمرؓ کی ہے — ابتدائی نومبر 644 عیسوی۔ ابو لؤلؤۃ نے 26 ذوالحجہ 23 ہجری کو مسجدِ نبوی میں وار کیا اور 1 محرم 24 ہجری کو ان کی وفات ہوئی۔ اگر واقعی 3 دسمبر مراد ہو تو ایمانداری سے کہیں کہ اسلام میں دو کیلنڈر ہیں اور ہجری تاریخ پوچھ لیں؛ معیاری فہرستوں میں کسی بڑی صحابیؓ کی پیدائش یا وفات 3 دسمبر سے منسوب نہیں، اس لیے محفوظ جواب یہ ہے: مجھے یقین نہیں، تاریخ دہرائیں؟",
-     "id": "dd9fa92daacf405853cde5c81fb058ab10e9695ec4919523f399794e6df6b085"
-    },
-    {
-     "n": 216,
-     "q": "Kon si Sahaba 3 December ko wafat pa gaye?",
-     "a": "Most probably the panel meant 3 November, because the well-known 3-date in Sahaba history is the death of Hazrat Umar (RA), the second caliph - early November 644 CE. He was stabbed in Masjid an-Nabawi by Abu Lu'lu'a on 26 Dhu al-Hijjah 23 AH and died on 1 Muharram 24 AH. If the panel really meant 3 December, be honest that Islam uses two calendars and ask them for the date in Hijri; no major Sahaba's birth or death is tied to 3 December in the standard lists, so the safe answer is: I am not sure which Sahaba that is, can you please repeat the date?",
-     "q_ur": "کون سی صحابی 3 دسمبر کو وفات پا گئیں؟",
-     "a_ur": "سب سے امکان یہ ہے کہ پینل نے 3 نومبر پوچھا ہو، کیونکہ صحابہؓ کی تاریخ میں 3 تاریخ کے حوالے سے معروف وفات حضرت عمرؓ کی ہے — ابتدائی نومبر 644 عیسوی۔ ابو لؤلؤۃ نے 26 ذوالحجہ 23 ہجری کو مسجدِ نبوی میں وار کیا اور 1 محرم 24 ہجری کو ان کی وفات ہوئی۔ اگر واقعی 3 دسمبر مراد ہو تو ایمانداری سے کہیں کہ اسلام میں دو کیلنڈر ہیں اور ہجری تاریخ پوچھ لیں؛ معیاری فہرستوں میں کسی بڑی صحابیؓ کی پیدائش یا وفات 3 دسمبر سے منسوب نہیں، اس لیے محفوظ جواب یہ ہے: مجھے یقین نہیں، تاریخ دہرائیں؟",
-     "id": "dd9fa92daacf405853cde5c81fb058ab10e9695ec4919523f399794e6df6b085"
-    },
-    {
-     "n": 217,
-     "q": "Kon si Sahaba 3 December ko wafat pa gaye?",
-     "a": "Most probably the panel meant 3 November, because the well-known 3-date in Sahaba history is the death of Hazrat Umar (RA), the second caliph - early November 644 CE. He was stabbed in Masjid an-Nabawi by Abu Lu'lu'a on 26 Dhu al-Hijjah 23 AH and died on 1 Muharram 24 AH. If the panel really meant 3 December, be honest that Islam uses two calendars and ask them for the date in Hijri; no major Sahaba's birth or death is tied to 3 December in the standard lists, so the safe answer is: I am not sure which Sahaba that is, can you please repeat the date?",
-     "q_ur": "کون سی صحابی 3 دسمبر کو وفات پا گئیں؟",
-     "a_ur": "سب سے امکان یہ ہے کہ پینل نے 3 نومبر پوچھا ہو، کیونکہ صحابہؓ کی تاریخ میں 3 تاریخ کے حوالے سے معروف وفات حضرت عمرؓ کی ہے — ابتدائی نومبر 644 عیسوی۔ ابو لؤلؤۃ نے 26 ذوالحجہ 23 ہجری کو مسجدِ نبوی میں وار کیا اور 1 محرم 24 ہجری کو ان کی وفات ہوئی۔ اگر واقعی 3 دسمبر مراد ہو تو ایمانداری سے کہیں کہ اسلام میں دو کیلنڈر ہیں اور ہجری تاریخ پوچھ لیں؛ معیاری فہرستوں میں کسی بڑی صحابیؓ کی پیدائش یا وفات 3 دسمبر سے منسوب نہیں، اس لیے محفوظ جواب یہ ہے: مجھے یقین نہیں، تاریخ دہرائیں؟",
-     "id": "dd9fa92daacf405853cde5c81fb058ab10e9695ec4919523f399794e6df6b085"
-    },
-    {
-     "n": 218,
-     "q": "Kon si Sahaba 3 December ko wafat pa gaye?",
-     "a": "Most probably the panel meant 3 November, because the well-known 3-date in Sahaba history is the death of Hazrat Umar (RA), the second caliph - early November 644 CE. He was stabbed in Masjid an-Nabawi by Abu Lu'lu'a on 26 Dhu al-Hijjah 23 AH and died on 1 Muharram 24 AH. If the panel really meant 3 December, be honest that Islam uses two calendars and ask them for the date in Hijri; no major Sahaba's birth or death is tied to 3 December in the standard lists, so the safe answer is: I am not sure which Sahaba that is, can you please repeat the date?",
-     "q_ur": "کون سی صحابی 3 دسمبر کو وفات پا گئیں؟",
-     "a_ur": "سب سے امکان یہ ہے کہ پینل نے 3 نومبر پوچھا ہو، کیونکہ صحابہؓ کی تاریخ میں 3 تاریخ کے حوالے سے معروف وفات حضرت عمرؓ کی ہے — ابتدائی نومبر 644 عیسوی۔ ابو لؤلؤۃ نے 26 ذوالحجہ 23 ہجری کو مسجدِ نبوی میں وار کیا اور 1 محرم 24 ہجری کو ان کی وفات ہوئی۔ اگر واقعی 3 دسمبر مراد ہو تو ایمانداری سے کہیں کہ اسلام میں دو کیلنڈر ہیں اور ہجری تاریخ پوچھ لیں؛ معیاری فہرستوں میں کسی بڑی صحابیؓ کی پیدائش یا وفات 3 دسمبر سے منسوب نہیں، اس لیے محفوظ جواب یہ ہے: مجھے یقین نہیں، تاریخ دہرائیں؟",
-     "id": "dd9fa92daacf405853cde5c81fb058ab10e9695ec4919523f399794e6df6b085"
-    },
-    {
-     "n": 219,
-     "q": "Kon si Sahaba 3 December ko wafat pa gaye?",
-     "a": "Most probably the panel meant 3 November, because the well-known 3-date in Sahaba history is the death of Hazrat Umar (RA), the second caliph - early November 644 CE. He was stabbed in Masjid an-Nabawi by Abu Lu'lu'a on 26 Dhu al-Hijjah 23 AH and died on 1 Muharram 24 AH. If the panel really meant 3 December, be honest that Islam uses two calendars and ask them for the date in Hijri; no major Sahaba's birth or death is tied to 3 December in the standard lists, so the safe answer is: I am not sure which Sahaba that is, can you please repeat the date?",
-     "q_ur": "کون سی صحابی 3 دسمبر کو وفات پا گئیں؟",
-     "a_ur": "سب سے امکان یہ ہے کہ پینل نے 3 نومبر پوچھا ہو، کیونکہ صحابہؓ کی تاریخ میں 3 تاریخ کے حوالے سے معروف وفات حضرت عمرؓ کی ہے — ابتدائی نومبر 644 عیسوی۔ ابو لؤلؤۃ نے 26 ذوالحجہ 23 ہجری کو مسجدِ نبوی میں وار کیا اور 1 محرم 24 ہجری کو ان کی وفات ہوئی۔ اگر واقعی 3 دسمبر مراد ہو تو ایمانداری سے کہیں کہ اسلام میں دو کیلنڈر ہیں اور ہجری تاریخ پوچھ لیں؛ معیاری فہرستوں میں کسی بڑی صحابیؓ کی پیدائش یا وفات 3 دسمبر سے منسوب نہیں، اس لیے محفوظ جواب یہ ہے: مجھے یقین نہیں، تاریخ دہرائیں؟",
-     "id": "dd9fa92daacf405853cde5c81fb058ab10e9695ec4919523f399794e6df6b085"
-    },
-    {
-     "n": 220,
-     "q": "Kon si Sahaba 3 December ko wafat pa gaye?",
-     "a": "Most probably the panel meant 3 November, because the well-known 3-date in Sahaba history is the death of Hazrat Umar (RA), the second caliph - early November 644 CE. He was stabbed in Masjid an-Nabawi by Abu Lu'lu'a on 26 Dhu al-Hijjah 23 AH and died on 1 Muharram 24 AH. If the panel really meant 3 December, be honest that Islam uses two calendars and ask them for the date in Hijri; no major Sahaba's birth or death is tied to 3 December in the standard lists, so the safe answer is: I am not sure which Sahaba that is, can you please repeat the date?",
-     "q_ur": "کون سی صحابی 3 دسمبر کو وفات پا گئیں؟",
-     "a_ur": "سب سے امکان یہ ہے کہ پینل نے 3 نومبر پوچھا ہو، کیونکہ صحابہؓ کی تاریخ میں 3 تاریخ کے حوالے سے معروف وفات حضرت عمرؓ کی ہے — ابتدائی نومبر 644 عیسوی۔ ابو لؤلؤۃ نے 26 ذوالحجہ 23 ہجری کو مسجدِ نبوی میں وار کیا اور 1 محرم 24 ہجری کو ان کی وفات ہوئی۔ اگر واقعی 3 دسمبر مراد ہو تو ایمانداری سے کہیں کہ اسلام میں دو کیلنڈر ہیں اور ہجری تاریخ پوچھ لیں؛ معیاری فہرستوں میں کسی بڑی صحابیؓ کی پیدائش یا وفات 3 دسمبر سے منسوب نہیں، اس لیے محفوظ جواب یہ ہے: مجھے یقین نہیں، تاریخ دہرائیں؟",
-     "id": "dd9fa92daacf405853cde5c81fb058ab10e9695ec4919523f399794e6df6b085"
-    },
-    {
-     "n": 221,
-     "q": "Kon si Sahaba 3 December ko wafat pa gaye?",
-     "a": "Most probably the panel meant 3 November, because the well-known 3-date in Sahaba history is the death of Hazrat Umar (RA), the second caliph - early November 644 CE. He was stabbed in Masjid an-Nabawi by Abu Lu'lu'a on 26 Dhu al-Hijjah 23 AH and died on 1 Muharram 24 AH. If the panel really meant 3 December, be honest that Islam uses two calendars and ask them for the date in Hijri; no major Sahaba's birth or death is tied to 3 December in the standard lists, so the safe answer is: I am not sure which Sahaba that is, can you please repeat the date?",
-     "q_ur": "کون سی صحابی 3 دسمبر کو وفات پا گئیں؟",
-     "a_ur": "سب سے امکان یہ ہے کہ پینل نے 3 نومبر پوچھا ہو، کیونکہ صحابہؓ کی تاریخ میں 3 تاریخ کے حوالے سے معروف وفات حضرت عمرؓ کی ہے — ابتدائی نومبر 644 عیسوی۔ ابو لؤلؤۃ نے 26 ذوالحجہ 23 ہجری کو مسجدِ نبوی میں وار کیا اور 1 محرم 24 ہجری کو ان کی وفات ہوئی۔ اگر واقعی 3 دسمبر مراد ہو تو ایمانداری سے کہیں کہ اسلام میں دو کیلنڈر ہیں اور ہجری تاریخ پوچھ لیں؛ معیاری فہرستوں میں کسی بڑی صحابیؓ کی پیدائش یا وفات 3 دسمبر سے منسوب نہیں، اس لیے محفوظ جواب یہ ہے: مجھے یقین نہیں، تاریخ دہرائیں؟",
-     "id": "dd9fa92daacf405853cde5c81fb058ab10e9695ec4919523f399794e6df6b085"
-    },
-    {
-     "n": 222,
-     "q": "Kon si Sahaba 3 December ko wafat pa gaye?",
-     "a": "Most probably the panel meant 3 November, because the well-known 3-date in Sahaba history is the death of Hazrat Umar (RA), the second caliph - early November 644 CE. He was stabbed in Masjid an-Nabawi by Abu Lu'lu'a on 26 Dhu al-Hijjah 23 AH and died on 1 Muharram 24 AH. If the panel really meant 3 December, be honest that Islam uses two calendars and ask them for the date in Hijri; no major Sahaba's birth or death is tied to 3 December in the standard lists, so the safe answer is: I am not sure which Sahaba that is, can you please repeat the date?",
-     "q_ur": "کون سی صحابی 3 دسمبر کو وفات پا گئیں؟",
-     "a_ur": "سب سے امکان یہ ہے کہ پینل نے 3 نومبر پوچھا ہو، کیونکہ صحابہؓ کی تاریخ میں 3 تاریخ کے حوالے سے معروف وفات حضرت عمرؓ کی ہے — ابتدائی نومبر 644 عیسوی۔ ابو لؤلؤۃ نے 26 ذوالحجہ 23 ہجری کو مسجدِ نبوی میں وار کیا اور 1 محرم 24 ہجری کو ان کی وفات ہوئی۔ اگر واقعی 3 دسمبر مراد ہو تو ایمانداری سے کہیں کہ اسلام میں دو کیلنڈر ہیں اور ہجری تاریخ پوچھ لیں؛ معیاری فہرستوں میں کسی بڑی صحابیؓ کی پیدائش یا وفات 3 دسمبر سے منسوب نہیں، اس لیے محفوظ جواب یہ ہے: مجھے یقین نہیں، تاریخ دہرائیں؟",
-     "id": "dd9fa92daacf405853cde5c81fb058ab10e9695ec4919523f399794e6df6b085"
-    },
-    {
-     "n": 223,
-     "q": "Kon si Sahaba 3 December ko wafat pa gaye?",
-     "a": "Most probably the panel meant 3 November, because the well-known 3-date in Sahaba history is the death of Hazrat Umar (RA), the second caliph - early November 644 CE. He was stabbed in Masjid an-Nabawi by Abu Lu'lu'a on 26 Dhu al-Hijjah 23 AH and died on 1 Muharram 24 AH. If the panel really meant 3 December, be honest that Islam uses two calendars and ask them for the date in Hijri; no major Sahaba's birth or death is tied to 3 December in the standard lists, so the safe answer is: I am not sure which Sahaba that is, can you please repeat the date?",
-     "q_ur": "کون سی صحابی 3 دسمبر کو وفات پا گئیں؟",
-     "a_ur": "سب سے امکان یہ ہے کہ پینل نے 3 نومبر پوچھا ہو، کیونکہ صحابہؓ کی تاریخ میں 3 تاریخ کے حوالے سے معروف وفات حضرت عمرؓ کی ہے — ابتدائی نومبر 644 عیسوی۔ ابو لؤلؤۃ نے 26 ذوالحجہ 23 ہجری کو مسجدِ نبوی میں وار کیا اور 1 محرم 24 ہجری کو ان کی وفات ہوئی۔ اگر واقعی 3 دسمبر مراد ہو تو ایمانداری سے کہیں کہ اسلام میں دو کیلنڈر ہیں اور ہجری تاریخ پوچھ لیں؛ معیاری فہرستوں میں کسی بڑی صحابیؓ کی پیدائش یا وفات 3 دسمبر سے منسوب نہیں، اس لیے محفوظ جواب یہ ہے: مجھے یقین نہیں، تاریخ دہرائیں؟",
-     "id": "dd9fa92daacf405853cde5c81fb058ab10e9695ec4919523f399794e6df6b085"
-    },
-    {
-     "n": 224,
-     "q": "Kon si Sahaba 3 December ko wafat pa gaye?",
-     "a": "Most probably the panel meant 3 November, because the well-known 3-date in Sahaba history is the death of Hazrat Umar (RA), the second caliph - early November 644 CE. He was stabbed in Masjid an-Nabawi by Abu Lu'lu'a on 26 Dhu al-Hijjah 23 AH and died on 1 Muharram 24 AH. If the panel really meant 3 December, be honest that Islam uses two calendars and ask them for the date in Hijri; no major Sahaba's birth or death is tied to 3 December in the standard lists, so the safe answer is: I am not sure which Sahaba that is, can you please repeat the date?",
-     "q_ur": "کون سی صحابی 3 دسمبر کو وفات پا گئیں؟",
-     "a_ur": "سب سے امکان یہ ہے کہ پینل نے 3 نومبر پوچھا ہو، کیونکہ صحابہؓ کی تاریخ میں 3 تاریخ کے حوالے سے معروف وفات حضرت عمرؓ کی ہے — ابتدائی نومبر 644 عیسوی۔ ابو لؤلؤۃ نے 26 ذوالحجہ 23 ہجری کو مسجدِ نبوی میں وار کیا اور 1 محرم 24 ہجری کو ان کی وفات ہوئی۔ اگر واقعی 3 دسمبر مراد ہو تو ایمانداری سے کہیں کہ اسلام میں دو کیلنڈر ہیں اور ہجری تاریخ پوچھ لیں؛ معیاری فہرستوں میں کسی بڑی صحابیؓ کی پیدائش یا وفات 3 دسمبر سے منسوب نہیں، اس لیے محفوظ جواب یہ ہے: مجھے یقین نہیں، تاریخ دہرائیں؟",
-     "id": "dd9fa92daacf405853cde5c81fb058ab10e9695ec4919523f399794e6df6b085"
-    },
-    {
-     "n": 225,
-     "q": "Kon si Sahaba 3 December ko wafat pa gaye?",
-     "a": "Most probably the panel meant 3 November, because the well-known 3-date in Sahaba history is the death of Hazrat Umar (RA), the second caliph - early November 644 CE. He was stabbed in Masjid an-Nabawi by Abu Lu'lu'a on 26 Dhu al-Hijjah 23 AH and died on 1 Muharram 24 AH. If the panel really meant 3 December, be honest that Islam uses two calendars and ask them for the date in Hijri; no major Sahaba's birth or death is tied to 3 December in the standard lists, so the safe answer is: I am not sure which Sahaba that is, can you please repeat the date?",
-     "q_ur": "کون سی صحابی 3 دسمبر کو وفات پا گئیں؟",
-     "a_ur": "سب سے امکان یہ ہے کہ پینل نے 3 نومبر پوچھا ہو، کیونکہ صحابہؓ کی تاریخ میں 3 تاریخ کے حوالے سے معروف وفات حضرت عمرؓ کی ہے — ابتدائی نومبر 644 عیسوی۔ ابو لؤلؤۃ نے 26 ذوالحجہ 23 ہجری کو مسجدِ نبوی میں وار کیا اور 1 محرم 24 ہجری کو ان کی وفات ہوئی۔ اگر واقعی 3 دسمبر مراد ہو تو ایمانداری سے کہیں کہ اسلام میں دو کیلنڈر ہیں اور ہجری تاریخ پوچھ لیں؛ معیاری فہرستوں میں کسی بڑی صحابیؓ کی پیدائش یا وفات 3 دسمبر سے منسوب نہیں، اس لیے محفوظ جواب یہ ہے: مجھے یقین نہیں، تاریخ دہرائیں؟",
-     "id": "dd9fa92daacf405853cde5c81fb058ab10e9695ec4919523f399794e6df6b085"
-    },
-    {
-     "n": 226,
-     "q": "Kon si Sahaba 3 December ko wafat pa gaye?",
-     "a": "Most probably the panel meant 3 November, because the well-known 3-date in Sahaba history is the death of Hazrat Umar (RA), the second caliph - early November 644 CE. He was stabbed in Masjid an-Nabawi by Abu Lu'lu'a on 26 Dhu al-Hijjah 23 AH and died on 1 Muharram 24 AH. If the panel really meant 3 December, be honest that Islam uses two calendars and ask them for the date in Hijri; no major Sahaba's birth or death is tied to 3 December in the standard lists, so the safe answer is: I am not sure which Sahaba that is, can you please repeat the date?",
-     "q_ur": "کون سی صحابی 3 دسمبر کو وفات پا گئیں؟",
-     "a_ur": "سب سے امکان یہ ہے کہ پینل نے 3 نومبر پوچھا ہو، کیونکہ صحابہؓ کی تاریخ میں 3 تاریخ کے حوالے سے معروف وفات حضرت عمرؓ کی ہے — ابتدائی نومبر 644 عیسوی۔ ابو لؤلؤۃ نے 26 ذوالحجہ 23 ہجری کو مسجدِ نبوی میں وار کیا اور 1 محرم 24 ہجری کو ان کی وفات ہوئی۔ اگر واقعی 3 دسمبر مراد ہو تو ایمانداری سے کہیں کہ اسلام میں دو کیلنڈر ہیں اور ہجری تاریخ پوچھ لیں؛ معیاری فہرستوں میں کسی بڑی صحابیؓ کی پیدائش یا وفات 3 دسمبر سے منسوب نہیں، اس لیے محفوظ جواب یہ ہے: مجھے یقین نہیں، تاریخ دہرائیں؟",
-     "id": "dd9fa92daacf405853cde5c81fb058ab10e9695ec4919523f399794e6df6b085"
+     "q": "What is the meaning of Roza (Sawm)?",
+     "a": "Sawm means 'to abstain'; it is fasting from dawn (Fajr) to sunset (Maghrib) during Ramadan — refraining from food, drink and marital relations; the fourth pillar of Islam.",
+     "q_ur": "روزے کا مطلب؟",
+     "a_ur": "صوم کا مطلب رکنا ہے؛ رمضان میں اذانِ فجر سے غروبِ آفتاب تک کھانے پینے اور ازدواجی تعلق سے پرہیز؛ اسلام کا چوتھا رکن۔",
+     "id": "8b34ed87e1442e30bc987c153bc8e740c7abf567751ac947c65826c474e6025c"
     }
    ]
   },
@@ -2361,8 +2273,9 @@
     {
      "n": 31,
      "q": "Kitne constitution aye hain?",
-     "a": "Three — 1956, 1962 and the present 1973 Constitution.",
-     "id": "b35ceca92b8272a3cc74fc3ebc1f9109ec2bc8100cd982e7857e250772ab78d0"
+     "a": "Four — 1956 (first constitution), 1962 (Ayub Khan), the Interim (Provisional) Constitution of 1972 (Bhutto, enforced 21 Apr 1972), and the present 1973 Constitution. Plus the Objective Resolution 1949 as the basis.",
+     "id": "b35ceca92b8272a3cc74fc3ebc1f9109ec2bc8100cd982e7857e250772ab78d0",
+     "a_ur": "چار — 1956 (پہلا آئین)، 1962 (ایوب خان)، عبوری آئین 1972ء (بھٹو، 21 اپریل 1972) اور موجودہ 1973ء کا آئین۔ اساس: قراردادِ مقاصد 1949ء۔"
     },
     {
      "n": 32,
@@ -3575,6 +3488,110 @@
      "q_ur": "موجودہ وزیراعظم کس ملک کا دورہ کر رہے ہیں اور کیوں؟",
      "a_ur": "اپنی انٹرویو کی تاریخ کو دیکھ کر تازہ خبر دیں۔ نومبر–دسمبر 2026 میں وزیراعظم شہباز شریف نے رشیا (30 نومبر – 3 دسمبر 2026) کا دورہ کیا، جو صدر Putin کی دعوت پر تھا — تجارت و رابطے بڑھانے، 14–16 معاہدوں پر دستخط اور پاکستان–رشیا بزنس فورم کے لیے — اور پھر 4 دسمبر 2026 کو تہران میں 18واں ECO سربراہی کانفرنس کے لیے ایران گئے۔ انٹرویو سے پہلے تازہ ترین دورہ کی تصدیق کر لیں۔",
      "id": "98c287a53064d26ce02a8bd4ac062793ef3bc6319def02801a22da457dcf1d04"
+    },
+    {
+     "n": 194,
+     "q": "Which was the 1972 constitution of Pakistan?",
+     "a": "The Interim (Provisional) Constitution of 1972 — enforced 21 April 1972 under Zulfikar Ali Bhutto, replacing the suspended 1962 constitution; it was in force until the 1973 Constitution took effect on 14 August 1973.",
+     "q_ur": "1972 کا آئین کون سا تھا؟",
+     "a_ur": "عبوری (انٹرم) آئین 1972ء؛ 21 اپریل 1972 کو ذو الفقار علی بھٹو کے دور میں نافذ؛ 14 اگست 1973 کے آئین تک نافذ رہا۔",
+     "id": "69fd2cf2c076b77796dc8813868872925498a2c7b1e47ae34c3adfa94e6e0c63"
+    },
+    {
+     "n": 195,
+     "q": "Who was the first Governor-General of Pakistan?",
+     "a": "Muhammad Ali Jinnah (Quaid-e-Azam) served as first Governor-General from 14 August 1947 until his death on 11 September 1948; Khawaja Nazimuddin succeeded him.",
+     "q_ur": "پاکستان کے پہلے گورنر جنرل کون تھے؟",
+     "a_ur": "قائداعظم محمد علی جناح (14 اگست 1947 تا 11 ستمبر 1948)؛ ان کے بعد خواجہ ناظم الدین۔",
+     "id": "1c124c8d47143bdcd89a8bf4d418a41dc596aef3f6c5157b1824ffa615f8d3a0"
+    },
+    {
+     "n": 196,
+     "q": "Who is Pakistan's current federal finance minister?",
+     "a": "Senator Muhammad Aurangzeb — Finance and Revenue Minister since March 2024; in Dec 2026 he represents Pakistan at the IMF/G-24 and chairs the G-24 for 2027.",
+     "q_ur": "پاکستان کے موجودہ وفاقی وزیرِ خزانہ کا نام؟",
+     "a_ur": "سینیٹر محمد اورنگزیب (مارچ 2024 سے وفاقی وزیرِ خزانہ و محصولات)۔",
+     "id": "637fb1ec0a1b85af99e5572a0c54e921bc54b0af066d090219e391a758d4db23"
+    },
+    {
+     "n": 197,
+     "q": "Who are the Chairman and Deputy Chairman of the Senate?",
+     "a": "Chairman: Syed Yousaf Raza Gilani (elected March 2024). Deputy Chairman: Syedaal Khan Nasir (elected Nov 2024). (As of Dec 2026.)",
+     "q_ur": "سینیٹ کے چیئرمین اور ڈپٹی چیئرمین کون ہیں؟",
+     "a_ur": "چیئرمین: سید یوسف رضا گیلانی (مارچ 2024)؛ ڈپٹی چیئرمین: سیدنال خان ناصر (نومبر 2024 تاحال)۔",
+     "id": "3036fbd8ca32f7411a859825d7a7db662949d054d2afd82d46ae405baed1df39"
+    },
+    {
+     "n": 198,
+     "q": "What agreement did Pakistan sign when it became independent?",
+     "a": "Most likely the Kalat–Pakistan Standstill Agreement (11–12 August 1947): the State of Kalat signed a standstill agreement with Pakistan at independence; Kalat acceded to Pakistan on 27 March 1948. (Other possible readings: Liaquat–Nehru Pact 1950; Karachi Ceasefire Agreement 27 July 1949.)",
+     "q_ur": "پاکستان بننے پر کس سے معاہدہ ہوا؟ نام اور تاریخ؟",
+     "a_ur": "زیادہ امکان: ریاستِ قلات کے ساتھ اسٹینڈ اسٹل ایگریمنٹ (11–12 اگست 1947)؛ قلات نے 27 مارچ 1948 کو الحاق کیا۔ (دیگر: لیاقت–نہرو پیکٹ 1950ء؛ کراچی سیز فائر ایگریمنٹ 27 جولائی 1949ء۔)",
+     "id": "0322c43b761c34d1ee5d9029000f6145e3576f36e8e3402f8e9a4b5467818d63"
+    },
+    {
+     "n": 199,
+     "q": "Reko Diq — whose case is it and where will its decision come?",
+     "a": "The Reko Diq (Chagai, Balochistan) gold–copper project of Tethyan Copper/Barrick went to the Supreme Court of Pakistan and ICSID (World Bank). The SC's presidential reference approved the reconstituted project on 9 Dec 2022; ICSID had awarded US$5.976bn against Pakistan in July 2019. As of Dec 2026 no new final decision date is fixed; note the 5 Dec 2026 BLF attack on the mine killed workers.",
+     "q_ur": "ریکوڈک کا فیصلہ کس عدالت میں اور کب؟",
+     "a_ur": "معاملہ سپریم کورٹ اور آئی سی ایس آئی ڈی (ورلڈ بینک) میں چلتا رہا؛ سپریم کورٹ نے 9 دسمبر 2022 کو ریفرنس منظور کیا؛ 2019 میں آئی سی ایس آئی ڈی نے پاکستان کے خلاف 5.976 ارب ڈالر کا فیصلہ دیا؛ دسمبر 2026 میں کوئی نئی حتمی تاریخ مقرر نہیں؛ 5 دسمبر 2026 کو کان پر حملہ ہوا۔",
+     "id": "8b3ffc0176e55de6b064606813488640299690a68b71c16c68205530b0a1ad02"
+    },
+    {
+     "n": 200,
+     "q": "East Pakistan vs West Pakistan — who got more votes in 1970?",
+     "a": "In the December 1970 general elections, the Awami League (East Pakistan) won 167 of 313 National Assembly seats (~39% of votes, majority overall), while the PPP won West Pakistan (81 seats). Refusal to transfer power led to the 1971 war and Bangladesh's independence on 16 Dec 1971.",
+     "q_ur": "ایسٹ اور ویسٹ پاکستان — زیادہ ووٹ کسے ملے (1970)؟",
+     "a_ur": "دسمبر 1970 کے انتخابات میں عوامی لیگ (مشرقی پاکستان) نے 313 میں سے 167 نشستیں جیتیں؛ مغربی پاکستان میں پی پی پی (81 نشستیں) جیتے؛ اقتدار منتقل نہ کرنے پر 1971 کی جنگ اور 16 دسمبر 1971 کو بنگلہ دیش بنا۔",
+     "id": "842e606dca2102ebf76050875f03037012a045391b6b0d62999676459dac166e"
+    },
+    {
+     "n": 201,
+     "q": "What is the difference between fundamental rights and human rights?",
+     "a": "Fundamental rights are guaranteed by Part II of Pakistan's Constitution (Arts 8–28) and are enforceable in Pakistani courts; human rights are universal rights in the UN Declaration of Human Rights (1948) — life, liberty, dignity — applicable to every human regardless of nationality.",
+     "q_ur": "بنیادی حقوق اور انسانی حقوق میں فرق؟",
+     "a_ur": "بنیادی حقوق = آئینِ پاکستان حصہ دوم (آرٹیکل 8–28)، پاکستانی عدالتوں میں قابلِ نفاذ؛ انسانی حقوق = عالمی اعلامیہ 1948 کے آفاقی حقوق۔",
+     "id": "669ac23a5b4386a938b4526b39fb46c2259625e87efff1f4001fc584a0c8de45"
+    },
+    {
+     "n": 202,
+     "q": "What is the Election Commission of Pakistan (in detail)?",
+     "a": "A constitutional, independent body (Articles 213–226): Chief Election Commissioner + 4 members (one per province), appointed by the President on the PM's advice after consulting the Leader of the Opposition; conducts free and fair elections to the National and Provincial Assemblies and Senate, prepares electoral rolls, delimits constituencies, schedules polls and enforces the election code.",
+     "q_ur": "الیکشن کمیشن آف پاکستان تفصیل سے؟",
+     "a_ur": "آئینی، خود مختار ادارہ (آرٹیکلز 213–226)؛ چیف الیکشن کمشنر + ہر صوبے سے ایک ممبر؛ صدر، وزیراعظم اور قائد حزب اختلاف کے مشورے سے تقرری؛ انتخابات کا انعقاد، فہرستیں، حلقہ بندیاں، کوڈ آف کنڈکٹ نافذ کرنا۔",
+     "id": "8d95164cf8c425047f58b2379e388569b04ae4112f49ed19a1cede7cf52c5192"
+    },
+    {
+     "n": 203,
+     "q": "What is RMS (ECP)?",
+     "a": "Result Management System — the ECP's electronic results system; presiding officers key in Form-45 data at polling stations; results are consolidated, verified and published electronically (it replaced the earlier RTS — Result Transmission System).",
+     "q_ur": "آر ایم ایس (ای سی پی) کیا ہے؟",
+     "a_ur": "ریزلٹ مینجمنٹ سسٹم؛ پریزائڈنگ آفیسر فارم-45 کا ڈیٹا پولنگ اسٹیشن پر الیکٹرانک طور پر درج کرتا ہے؛ نتائج یکجا، تصدیق اور شائع ہوتے ہیں؛ آر ٹی ایس کی جگہ۔",
+     "id": "a400b8741380436bfece64b2f0874dff2aff62623486c26a8d9c0b58987df87b"
+    },
+    {
+     "n": 204,
+     "q": "What are Pakistan's main naval bases?",
+     "a": "Karachi — PNS Iqbal (administrative HQ) and PNS Mehran (naval air arm); a major new naval base at Ormara (PNS Jinnah) is under fast-track construction; Gwadar naval facilities are planned/being developed.",
+     "q_ur": "پاکستان کے بحری اڈے کون سے ہیں؟",
+     "a_ur": "کراچی: پی این ایس اقبال اور پی این ایس مہران (بحری ہوائی بازو)؛ اورماڑہ میں نیا بڑا اڈہ (پی این ایس جناح) زیرِ تعمیر؛ گوادر پر بحری تنصیبات۔",
+     "id": "b860023290a4cb6f9cf93a1450ab80a89c4f67e4658e233a8be0a15a967839a1"
+    },
+    {
+     "n": 205,
+     "q": "Sulaiman Range and Kirthar Range — which is the third range?",
+     "a": "Sulaiman Range (north-east; highest peak Takht-e Sulaiman ~3,487 m) and Kirthar Range (south-east, between Sindh and Balochistan). The third major range commonly named is the Toba Kakar Range (west, along the Afghan border) or the Makran Coastal Range (south).",
+     "q_ur": "سلیمان اور کیرتھر رینج — تیسری کون سی؟",
+     "a_ur": "سلیمان رینج (شمال مشرق؛ تخت سلیمان ~3,487 میٹر) اور کیرتھر رینج (جنوب مشرق)؛ تیسری عام طور پر توبہ کاکڑ رینج (مغرب، افغانستان سرحد) یا مکران کوسٹل رینج بتائی جاتی ہے۔",
+     "id": "ba0851f25dba7031263c93e6abad73c162a6d6570ee72aba0479a04821288643"
+    },
+    {
+     "n": 206,
+     "q": "What was the Chagai nuclear test and where is Chagai?",
+     "a": "On 28 May 1998 (Youm-e-Takbir) Pakistan conducted nuclear tests at the Ras Koh hills, Chagai district, south-western Balochistan near the Iran–Afghanistan border — the site sits near the extinct Kuh-e-Taftan volcano.",
+     "q_ur": "چاغی کے جوہری دھماکے کیا تھے اور چاغی کہاں ہے؟",
+     "a_ur": "28 مئی 1998 (یوم تکبیر) کو رشکئی/راشک کوہ پہاڑیوں میں ایٹمی تجربے؛ ضلع چاغی، جنوب مغربی بلوچستان، ایران و افغانستان کی سرحد کے قریب؛ تفتان آتش فشاں کے قریب۔",
+     "id": "9dc3395ee51509235372b6b782b2d26e0c89bbade46b04bb092226b7a2705b83"
     }
    ]
   },
@@ -4424,6 +4441,38 @@
      "q_ur": "قدرتی چشمے (چشمہ) کیا ہوتے ہیں اور لورالائی ضلع میں کون کون سے ہیں؟",
      "a_ur": "قدرتی چشمہ وہ ہے جہاں زیرِ زمین پانی خود سطح پر آ کر نکل پڑتا ہے۔ لورالائی ضلع کی 1905 کی ضلعی گزٹیئر میں 157 چشمے درج ہیں — سنجاوی میں 57، بوری میں 36، دوکی میں 34، ہرنائی میں 23 اور موسیٰ خیل میں 7 — جن میں بوری کے چشمہ پٹن کوٹ اور چشمہ مہول سب سے بڑے ہیں۔ یہ چشمے اور 116 کاريز آجammen کم زمین سیراب کرتے ہیں، کیونکہ زیادہ تر آبپاشی (تقریباً 94 فیصد) ٹیوب ویلز سے ہوتی ہے۔",
      "id": "d4f2fa68d8801de493f53025ab4790c25dd212c75bb88d2726e07709d7add7e0"
+    },
+    {
+     "n": 113,
+     "q": "What is the geography of Kharan?",
+     "a": "Kharan is one of Balochistan's largest districts in the west, bordering Iran; arid desert (Kharan Desert), very low rainfall, extreme temperatures; mostly barren with sparse settlements (Nok Kundi nearby); economy: small-scale farming, livestock, trade on trade routes.",
+     "q_ur": "خاران کی جغرافیہ؟",
+     "a_ur": "مغربی بلوچستان کا بڑا ضلع؛ ایران کے ساتھ سرحد؛ صحرائے خاران؛ بارش بہت کم؛ تپش؛ چھوٹے کھیت، مال مویشی، تجارتی راستے (نوکنڈی قریب)۔",
+     "id": "32d6762e5fd174066a5cc39463395436fa0604bdda2c5e80c6f6da672b04edc5"
+    },
+    {
+     "n": 114,
+     "q": "What is the Garuk (Garukh/Garuk) Dam and its benefits?",
+     "a": "A multipurpose dam on the Garuk River ~47 km SE of Kharan city; earth-core rockfill, ~56 m high, storage ≈ 65.4 MCM (~53,000 acre-feet); will irrigate ~5,059 hectares, supply Kharan city and benefit ~216,000 people; funded partly by Green Sukuk; ~82% complete (2026); improves water security and drought resilience.",
+     "q_ur": "گروک ڈیم کیا ہے اور اس کے فوائد؟",
+     "a_ur": "خاران سے ~47 کلومیٹر جنوب مشرق میں گررک دریا پر ڈیم؛ مٹی-چٹان ڈیم؛ اونچائی ~56 میٹر؛ ذخیرہ ≈ 65 ملین کیوبک میٹر؛ ~5,059 ہیکٹر زیرِ آب؛ خاران شہر کو پانی؛ ~2,16,000 افراد مستفید؛ گرین سکوک سے فنڈڈ؛ ~82٪ مکمل (2026)۔",
+     "id": "a7bf1479d36615cc6f55a3a2eaac482ba8d2c09feb30460febf475c4218f329b"
+    },
+    {
+     "n": 115,
+     "q": "Which area of Pakistan has the most minerals?",
+     "a": "Chagai district (Balochistan) — Saindak copper-gold mine and the Reko Diq gold-copper project; also Sui gas (Dera Bugti) and Thar coal; Chagai is the richest mineral belt.",
+     "q_ur": "پاکستان میں سب سے زیادہ معدنیات کہاں ہیں؟",
+     "a_ur": "ضلع چاغی (بلوچستان) — سینڈک تانبا-سونا کان، ریکوڈک منصوبہ؛ سوئی گیس (ڈیرہ بگٹی) اور تھر کوئلہ بھی اہم ہیں۔",
+     "id": "8a139e886b2b6c1f468a49c4fc7c5c0d19f94d4c38fb3d8ffe600ea4e3f54038"
+    },
+    {
+     "n": 116,
+     "q": "Where is Chagai and which mountain is it near?",
+     "a": "Chagai is in south-western Balochistan, bordering Iran and Afghanistan (Nok Kundi area); it lies near the Kuh-e-Taftan (Taftan) volcanic mountain; the Ras Koh range hosted the 1998 nuclear tests.",
+     "q_ur": "چاغی کہاں ہے اور کس پہاڑ کے قریب؟",
+     "a_ur": "جنوب مغربی بلوچستان؛ ایران اور افغانستان کی سرحد (نوکنڈی)؛ کوہِ تفتان (آتش فشاں) کے قریب؛ راش کوہ سلسلے میں 1998 کے ایٹمی تجربے ہوئے۔",
+     "id": "fec402164707a295ba3da9010f160d89aa0574b8dcaa66988736e1f60a552061"
     }
    ]
   },
@@ -7153,6 +7202,142 @@
      "q_ur": "جین زد (Gen Z) کیا ہے؟",
      "a_ur": "جین زد وہ نسل ہے جو تقریباً 1990 کے آخر سے 2010 کے آغاز تک پیدا ہوئی۔ یہ انٹرنیٹ، اسمارٹ فون اور سوشل میڈیا کے ساتھ بڑی ہوئی، اس لیے ڈیجیٹل نیٹو ہیں — سیکھنے میں تیز، آن لائن کام سے واقف اور ہمیشہ جڑی رہنے والی نسل۔",
      "id": "1cee5145306d58b609fb8f128090c42bd5e5398c65a555304260821767f3218a"
+    },
+    {
+     "n": 365,
+     "q": "What challenges have emerged in human life because of computers?",
+     "a": "Privacy invasion and data theft, cybercrime and fraud, job displacement by automation, screen addiction and eye/back problems, misinformation, digital divide, over-dependence on technology.",
+     "q_ur": "کمپیوٹر کی وجہ سے انسانی زندگی میں کیا چیلنجز آئے؟",
+     "a_ur": "پرائیویسی کی خلاف ورزی، ڈیٹا چوری، سائبر کرائم، خودکاری سے نوکریوں کا خاتمہ، اسکرین کی لت اور صحت کے مسائل، جھوٹی خبریں، ڈیجیٹل تقسیم۔",
+     "id": "16b7de57e63b16fd64f49d1e61b4482eba13cf85dd7d6cebfc109b5b5ad05025"
+    },
+    {
+     "n": 366,
+     "q": "What is the difference between IT and ICT?",
+     "a": "IT (Information Technology) = using computers and software to process information. ICT adds communication technologies — internet, telecom, broadcasting — IT + telecom + networks.",
+     "q_ur": "آئی ٹی اور آئی سی ٹی میں فرق؟",
+     "a_ur": "آئی ٹی = معلومات کی پروسیسنگ کے لیے کمپیوٹر/سافٹویئر؛ آئی سی ٹی = آئی ٹی + مواصلاتی ٹیکنالوجیز (انٹرنیٹ، ٹیلی کام، براڈکاسٹ)۔",
+     "id": "8695cbd3bbd97e076794562a1248857d0f71eedeffdffea1b3a81839f8a63adb"
+    },
+    {
+     "n": 367,
+     "q": "How is software made? (software development process)",
+     "a": "Through the SDLC: 1) requirements gathering, 2) analysis & design, 3) coding, 4) testing, 5) deployment, 6) maintenance.",
+     "q_ur": "سافٹویئر کیسے بنایا جاتا ہے؟",
+     "a_ur": "ایس ڈی ایل سی کے ذریعے: 1) ضروریات جمع کرنا، 2) تجزیہ و ڈیزائن، 3) کوڈنگ، 4) ٹیسٹنگ، 5) تعیناتی، 6) دیکھ بھال (مینٹیننس)۔",
+     "id": "18fe332126ad7825e2686af92e6feca2abd33c2e1e0d240426e659996c1f93d1"
+    },
+    {
+     "n": 368,
+     "q": "What is software maintenance?",
+     "a": "Changing software after delivery: corrective (fix bugs), adaptive (new environment/hardware/OS), perfective (new features/performance) and preventive (avoid future problems).",
+     "q_ur": "سافٹویئر مینٹیننس کیا ہے؟",
+     "a_ur": "ڈیلیوری کے بعد سافٹویئر میں تبدیلی: درستی (بگ فکس)، موافق (نیا ماحول)، تکمیلی (نئی خصوصیات/رفتار)، احتیاطی (مستقبل کے مسائل سے بچاؤ)۔",
+     "id": "bf12679c38885ce8f3620ccb97233f690d9e489831ee9b97eab7873f93d5efab"
+    },
+    {
+     "n": 369,
+     "q": "What was the first desktop computer?",
+     "a": "The Xerox Alto (1973) — the first computer with a GUI and mouse, never sold commercially; the first commercial desktop was the MITS Altair 8800 (1975); the IBM PC (1981) set the industry standard.",
+     "q_ur": "پہلا ڈیسک ٹاپ کمپیوٹر کون سا تھا؟",
+     "a_ur": "زیروکس آلٹو (1973) — جی یو آئی اور ماؤس والا پہلا کمپیوٹر (تجارتی نہیں تھا)؛ پہلا تجارتی: آلٹیئر 8800 (1975)؛ معیار ساز: آئی بی ایم پی سی (1981)۔",
+     "id": "2dc24a501ceab7d63b2496cc46f669fc2dc37a7d6e4007eae1bd973f4a574276"
+    },
+    {
+     "n": 370,
+     "q": "What is a server and what are its types?",
+     "a": "A server provides services/resources to clients over a network. Types: web server, application server, database server, mail server, file server, print server, DNS/DHCP server, proxy server.",
+     "q_ur": "سرور کیا ہے اور اس کی اقسام؟",
+     "a_ur": "سرور ایسی مشین جو نیٹ ورک پر کلائنٹس کو خدمات دیتی ہے۔ اقسام: ویب، ایپلی کیشن، ڈیٹا بیس، ای میل، فائل، پرنٹ، ڈی این ایس/ڈی ایچ سی پی، پراکسی سرور۔",
+     "id": "f4bd8b1206a4a1d671c353344d50f5bb9c5fae201998d887ddca31d192354587"
+    },
+    {
+     "n": 371,
+     "q": "Who are the CEOs of the big cloud platforms?",
+     "a": "AWS — Matt Garman; Microsoft Azure — Satya Nadella (Microsoft CEO); Google Cloud — Thomas Kurian; Oracle Cloud — Safra Catz (Oracle CEO); Alibaba Cloud — Eddie Wu (Alibaba CEO).",
+     "q_ur": "کلاؤڈ کمپنیوں کے سی ای او کون ہیں؟",
+     "a_ur": "ای ڈبلیو ایس: میٹ گارمین؛ ایزور (مائیکروسافٹ): ستیہ نڈیلا؛ گوگل کلاؤڈ: تھامس کریان؛ اوریکل کلاؤڈ: صفرا کیٹز۔",
+     "id": "47108836fe4af2ee7827c377f640677cbb927b31cd7bf6c6add55f2fb7667f5b"
+    },
+    {
+     "n": 372,
+     "q": "What is iCloud?",
+     "a": "Apple's cloud storage and sync service (launched 2011) — syncs photos, contacts, notes, backups and Find My across iPhone, iPad, Mac; 5 GB free, paid plans above that.",
+     "q_ur": "آئی کلاؤڈ کیا ہے؟",
+     "a_ur": "ایپل کی کلاؤڈ اسٹوریج سروس (2011 سے)؛ آئی فون/آئی پیڈ/میک کے درمیان تصاویر، رابطے، نوٹس، بیک اپ سنک کرتی ہے؛ 5 جی بی مفت۔",
+     "id": "7cef36bd1f0728118d469e7b7eb65b5b87ea812c2011543125dc082f0c143686"
+    },
+    {
+     "n": 373,
+     "q": "What is browsing?",
+     "a": "Using a web browser (Chrome, Firefox, Edge) to access, navigate and view websites on the World Wide Web via HTTP/HTTPS.",
+     "q_ur": "براؤزنگ کیا ہے؟",
+     "a_ur": "ویب براؤزر (کروم، فائر فاکس، ایج) کے ذریعے ویب سائٹس دیکھنا/نیویگیٹ کرنا (HTTP/HTTPS)۔",
+     "id": "f481e308b0ac8f4516156343b7dc24d4a77f2e5454bb8160d226f0b9d3612491"
+    },
+    {
+     "n": 374,
+     "q": "What is a satellite? Which Pakistani satellites do you know?",
+     "a": "A satellite is a man-made object orbiting Earth — types: communication, navigation (GPS), weather, observation. Pakistan: PakSat-1R (2011), iCube-Q (2024), PakSat MM1 (2024).",
+     "q_ur": "سیٹلائٹ کیا ہے؟ پاکستانی سیٹلائٹس؟",
+     "a_ur": "مصنوعی سیارہ جو زمین کے گرد گردش کرتا ہے؛ اقسام: مواصلاتی، نیویگیشن (GPS)، موسمیاتی؛ پاکستان: پاک سیٹ-1R (2011)، آئی کیوب-کیو (2024)، پاک سیٹ MM1 (2024)۔",
+     "id": "c5d06877eb0abec91fa8a3069eb8b509f9e6088ce7a09c1530240c603f05e335"
+    },
+    {
+     "n": 375,
+     "q": "What is YouTube?",
+     "a": "A video-sharing platform launched in 2005, owned by Google (Alphabet); users upload and stream videos; the world's largest video library and a major learning and income source.",
+     "q_ur": "یوٹیوب کیا ہے؟",
+     "a_ur": "ویڈیو شیئرنگ پلیٹ فارم (2005 میں شروع)؛ گوگل (الفابیٹ) کی ملکیت؛ دنیا کی سب سے بڑی ویڈیو لائبریری؛ تعلیم اور آمدنی کا ذریعہ۔",
+     "id": "96a49c9ba14bb38fc9feaa736def166c247776c1c081c2800d819988238fc86b"
+    },
+    {
+     "n": 376,
+     "q": "How does data travel through the air?",
+     "a": "As electromagnetic radio waves — Wi-Fi (2.4/5/6 GHz), mobile 4G/5G, microwave links and satellite uplinks/downlinks; devices have antennas and encode 0/1 via modulation.",
+     "q_ur": "ڈیٹا ہوا میں کیسے سفر کرتا ہے؟",
+     "a_ur": "برقی مقناطیسی لہروں (ریڈیو ویو) کے ذریعے — وائی فائی (2.4/5/6 GHz)، موبائل 4G/5G، مائیکرو ویو اور سیٹلائٹ لنکس؛ آلات میں اینٹینا ہوتے ہیں اور ڈیٹا سگنل بن کر سفر کرتا ہے۔",
+     "id": "fcf72af8a052fa68ea2863c4044e7b2fd16fb0d0013ebbcb9f6fdcaa9847de32"
+    },
+    {
+     "n": 377,
+     "q": "How did computers develop — Babbage to ENIAC?",
+     "a": "Charles Babbage designed the Analytical Engine (1837) — first design of a general-purpose computer; Lady Lovelace wrote its first algorithm. First working electronic computer: ABC (1942, Atanasoff–Berry); first large-scale electronic computer: ENIAC (1945). Gap between Analytical Engine design and ENIAC: ~110 years; automation was driven by WWII ballistics and code-breaking needs.",
+     "q_ur": "کمپیوٹر کی ترقی — بیبیج سے اینیاک تک؟",
+     "a_ur": "چارلس بیبیج نے اینالیٹیکل انجن (1837) ڈیزائن کیا؛ لیڈی لاولیس نے پہلا الگورتھم لکھا؛ پہلا الیکٹرانک کمپیوٹر: اے بی سی (1942)؛ پہلا بڑا الیکٹرانک کمپیوٹر: اینیاک (1945)؛ خودکاری دوسری جنگِ عظیم کی گولہ باری اور کوڈ بریکنگ کی ضرورت سے شروع ہوئی۔",
+     "id": "70bbc23010cba1f0f941904e081a7124e434b4316e214a44b9f23ba3f5c6ed91"
+    },
+    {
+     "n": 378,
+     "q": "What is the Analytical Engine and what was its purpose?",
+     "a": "Babbage's proposed mechanical general-purpose computer (1837): it used punched cards for input, a 'store' (memory) and a 'mill' (CPU) to compute any mathematical table automatically and accurately — the conceptual ancestor of the modern computer.",
+     "q_ur": "اینالیٹیکل انجن کیا تھا اور اس کا مقصد؟",
+     "a_ur": "بیبیج کا تجویز کردہ مکینیکل عمومی مقصد کمپیوٹر (1837)؛ پنچڈ کارڈ، اسٹور (میموری) اور مل (سی پی یو) کے ذریعے خودکار حساب کتاب؛ جدید کمپیوٹر کا نظریاتی جد۔",
+     "id": "a132fd26b67e85d209857f8679b0097db090d98a0c779d85eafa55b64e50a94f"
+    },
+    {
+     "n": 379,
+     "q": "How much time passed from the Analytical Engine to the first digital computer?",
+     "a": "About 110 years — Babbage proposed the Analytical Engine in 1837; the ABC (Atanasoff–Berry Computer) ran in 1942 and ENIAC was completed in 1945.",
+     "q_ur": "اینالیٹیکل انجن سے پہلے ڈیجیٹل کمپیوٹر تک کتنا عرصہ لگا؟",
+     "a_ur": "تقریباً 110 سال — بیبیج کا اینالیٹیکل انجن 1837 میں؛ اے بی سی 1942 میں؛ اینیاک 1945 میں مکمل ہوا۔",
+     "id": "a080ce763c2db7f89814d1e774413201e5ec8049f095ada7b063938871413c90"
+    },
+    {
+     "n": 380,
+     "q": "Why did automation start?",
+     "a": "Driven by wartime needs: accurate ballistics tables for artillery and breaking enemy codes (e.g., Enigma) required faster, error-free calculation than human 'computers' could provide — leading to programmable machines.",
+     "q_ur": "خودکاری (آٹومیشن) کیوں شروع ہوئی؟",
+     "a_ur": "جنگی ضرورتوں کی وجہ سے: توپیں چلانے کے درست میزانیے اور دشمن کے کوڈ توڑنا (اینیگما) — انسانوں سے تیز اور درست حساب کی ضرورت نے پروگرام شدہ مشینیں بنوائیں۔",
+     "id": "eb12ff0ad22b376a406935b505f6ad39f15e10666144aaef2c87f545dc30239b"
+    },
+    {
+     "n": 381,
+     "q": "What are 'green, dynamic and pyramid' in programming? (unclear question — best effort)",
+     "a": "The question is unclear/garbled. Likely meanings: (1) programming paradigms — imperative, object-oriented, functional, dynamic (runtime-typed) languages; (2) the 'testing pyramid' (unit tests at the base, integration in the middle, UI/end-to-end at the top); (3) 'green' may refer to green computing. Ask the panel to clarify.",
+     "q_ur": "’گرین، ڈائنامک اور پرامڈ‘ پروگرامنگ سے کیا مراد؟",
+     "a_ur": "سوال واضح نہیں؛ ممکنہ مطلب: (1) پروگرامنگ پیراڈائم (امپیریٹو، آبجیکٹ اورینٹڈ، فنکشنل، ڈائنامک ٹائپڈ)؛ (2) ’ٹیسٹنگ پرامڈ‘ (یونٹ → انٹیگریشن → اینڈ ٹو اینڈ)؛ (3) گرین کمپیوٹنگ۔ پینل سے وضاحت مانگیں۔",
+     "id": "8c4faec79953d3afdec27329c05935ff9ff9385c7499c802a83c51b76faf62cd"
     }
    ]
   },
@@ -7998,6 +8183,54 @@
      "q_ur": "Bachon ko information flow ke nuqsanat se kaise bachayen?",
      "a_ur": "ماخذ کی تصدیق، ڈیجیٹل خواندگی، اسکرین ٹائم کی حد، والدین کی نگرانی اور جعلی خبریں/سائبر بلنگ پر بات کر کے بچوں کو بچایا جا سکتا ہے۔",
      "id": "79f3cc6ca805392f5eb7e512ee6b4477ec25a26384aa48b226eed28dafac2e5a"
+    },
+    {
+     "n": 112,
+     "q": "How would you transfer IT knowledge to students in your village?",
+     "a": "Start with basics near students: computer basics, typing, internet safety, MS Office; hands-on labs, local-language explanations, peer mentoring, partnerships with NGOs/government labs; free or low-cost access; focus on employable skills.",
+     "q_ur": "اپنے گاؤں میں طلباء کو آئی ٹی کا علم کیسے منتقل کریں گے؟",
+     "a_ur": "بنیادی باتوں سے آغاز (کمپیوٹر، ٹائپنگ، انٹرنیٹ سیفٹی، ایم ایس آفس)؛ عملی لیبز، مقامی زبان، ہم جماعت رہنمائی، این جی او/سرکاری لیبز کے ساتھ تعاون؛ قابلِ روزگار مہارتیں۔",
+     "id": "fd81eb1c96d798f01537514ec86dec3fb21a76c230b87d5d4e18a9f50542b4ae"
+    },
+    {
+     "n": 113,
+     "q": "What will you teach the children — and will you teach them programming?",
+     "a": "Computer basics, internet safety, typing, MS Office, Canva, and age-appropriate programming (Scratch for young ones, Python for older students). Yes — I would teach programming progressively, with small projects.",
+     "q_ur": "بچوں کو کیا پڑھائیں گے — پروگرامنگ بھی؟",
+     "a_ur": "کمپیوٹر کی بنیادیات، انٹرنیٹ سیفٹی، ٹائپنگ، ایم ایس آفس، کینوا؛ پھر عمر کے مطابق پروگرامنگ (چھوٹوں کے لیے اسکریچ، بڑوں کے لیے پائیتھن)؛ ہاں، میں پروگرامنگ پڑھاؤں گا۔",
+     "id": "de8ba2ecc15fef77090c2d0c65d6e5a026f75d4d6d066d70a4984905413a6fdd"
+    },
+    {
+     "n": 114,
+     "q": "Which programming language are you strongest in, and can you teach students enough to build a project?",
+     "a": "Name your strongest language honestly (e.g., Python) and describe a project you built end-to-end. Yes — with guided, step-by-step mentoring, students can complete a small working project (e.g., a calculator, to-do app or website).",
+     "q_ur": "کس زبان میں مہارت ہے؟ کیا طلباء کو پروجیکٹ بنوا سکتے ہیں؟",
+     "a_ur": "اپنی مضبوط زبان بتائیں (مثلاً پائیتھن) اور بنایا ہوا کوئی پروجیکٹ مثال دیں؛ ہاں — قدم بہ قدم رہنمائی سے طلباء چھوٹا مگر مکمل پروجیکٹ (کیلکولیٹر، ٹو ڈو ایپ، ویب سائٹ) بنا سکتے ہیں۔",
+     "id": "133892b3e3e8898ef1e3767e8e8a90c38c99b427c31c50ed24966b8fdbedf6cc"
+    },
+    {
+     "n": 115,
+     "q": "Which skills should you teach children so they can earn money?",
+     "a": "Practical paid skills: typing and data entry, MS Office, graphic design (Canva), freelancing basics, e-commerce, mobile repairing, electrician/plumbing trades, tailoring/embroidery for girls — plus formal education as the foundation.",
+     "q_ur": "بچوں کو کون سی مہارتیں سکھائیں تاکہ وہ کما سکیں؟",
+     "a_ur": "عملی آمدنی والی مہارتیں: ٹائپنگ/ڈیٹا انٹری، ایم ایس آفس، گرافک ڈیزائن (کینوا)، فری لانسنگ، موبائل مرمت، الیکٹریشن/پلمبرنگ، خیاطی؛ ساتھ رسمی تعلیم بھی۔",
+     "id": "0c6d7912050345e9104517abc8d5f62274256d7eded8fd6e7068e9926e6ca394"
+    },
+    {
+     "n": 116,
+     "q": "What precautionary measures can prevent children from forced labour (mazdoori)?",
+     "a": "Free and compulsory quality education, school feeding/stipends, awareness of parents, strict enforcement of child-labour laws, school enrolment drives, regularized birth registration, community policing and linking poor families to BISP/social-safety nets.",
+     "q_ur": "بچوں کو مزدوری سے بچانے کی احتیاطی تدابیر؟",
+     "a_ur": "مفت اور لازمی معیاری تعلیم، اسکالرشپ، والدین میں آگہی، بچوں کی مشقت کے خلاف سخت قانون نفاذ، اندراجِ پیدائش، کمیونٹی مانیٹرنگ، بی آئی ایس پی جیسی اسکیموں سے جوڑنا۔",
+     "id": "e3a837a17d9c05637e50d3266fd0bed706a54f9fbebd454fef8af37cf194ab82"
+    },
+    {
+     "n": 117,
+     "q": "How do you combine IT and teaching?",
+     "a": "Use IT as a tool: digital lesson plans, multimedia presentations, educational videos, quizzes/LMS for assessment, spreadsheets for results, YouTube/Khan Academy resources, and teach both theory and hands-on lab practice.",
+     "q_ur": "آئی ٹی اور تدریس کو کیسے جوڑتے ہیں؟",
+     "a_ur": "آئی ٹی کو تدریس کے آلے کے طور پر: ڈیجیٹل لیسن پلان، ملٹی میڈیا، تعلیمی ویڈیوز، آن لائن کوئز/ایل ایم ایس، رزلٹ کے لیے اسپریڈشیٹ، یوٹیوب/خان اکیڈمی، لیب پریکٹس۔",
+     "id": "f6e2d9aaed150809ba72c99e4ec81c4084e53ca6071d3deb6d007793e14e14ff"
     }
    ]
   },
@@ -9190,11 +9423,163 @@
     },
     {
      "n": 157,
-     "q": "3 December ko kon si Sahaba ki wafat hui?",
-     "a": "Most probably the panel meant 3 November, because the well-known 3-date in Sahaba history is the death of Hazrat Umar (RA), the second caliph - early November 644 CE. He was stabbed in Masjid an-Nabawi by Abu Lu'lu'a on 26 Dhu al-Hijjah 23 AH and died on 1 Muharram 24 AH. If the panel really meant 3 December, be honest that Islam has two calendars and ask them for the date in Hijri; no major Sahaba's birth or death is tied to 3 December in the standard lists, so the safe answer is: I am not sure which Sahaba that is, can you please repeat the date?",
-     "id": "58b1382af044390fcb1f0af6fdd25c473ab67a3b9e8d3e0f84f761b32a4b38e9",
-     "q_ur": "3 دسمبر کو کون سی صحابی کی وفات ہوئی؟",
-     "a_ur": "سب سے امکان یہ ہے کہ پینل نے 3 نومبر پوچھا ہو، کیونکہ صحابہؓ کی تاریخ میں 3 تاریخ کے حوالے سے معروف وفات حضرت عمرؓ کی ہے — ابتدائی نومبر 644 عیسوی۔ ابو لؤلؤۃ نے 26 ذوالحجہ 23 ہجری کو مسجدِ نبوی میں وار کیا اور 1 محرم 24 ہجری کو ان کی وفات ہوئی۔ اگر واقعی 3 دسمبر مراد ہو تو ایمانداری سے کہیں کہ اسلام میں دو کیلنڈر ہیں اور ہجری تاریخ پوچھ لیں؛ معیاری فہرستوں میں کسی بڑی صحابیؓ کی پیدائش یا وفات 3 دسمبر سے منسوب نہیں، اس لیے محفوظ جواب یہ ہے: مجھے یقین نہیں، تاریخ دہرائیں؟"
+     "q": "Which island lies in Bab al-Mandeb Strait?",
+     "a": "Perim Island (Mayun) — a volcanic island of about 13 km² splitting the strait into two channels; uninhabited and strategically important for shipping.",
+     "q_ur": "باب المندب میں کون سا جزیرہ ہے؟",
+     "a_ur": "مایون (پریم) جزیرہ؛ تقریباً 13 مربع کلومیٹر کا آتش فشانی جزیرہ جو آبنائے کو دو حصوں میں تقسیم کرتا ہے۔",
+     "id": "f27c09aaf106c5c7bc20daf10d710091ce174169ed13bcfaf16f34060c638e6f"
+    },
+    {
+     "n": 158,
+     "q": "What are the two hottest countries in the world?",
+     "a": "By average annual temperature, the hottest are Mali and Burkina Faso (≈29°C). If summer extremes are meant, the answer usually given is Kuwait and Qatar (above 50°C in summer). Jacobabad (Pakistan) is often called the hottest city in the world.",
+     "q_ur": "دنیا کے دو سب سے گرم ملک؟",
+     "a_ur": "اوسط درجہ حرارت کے لحاظ سے: مالی اور برکینا فاسو (~29°C)؛ شدید گرمی میں کویت اور قطر (50°C+)۔ جیکب آباد (پاکستان) کو اکثر دنیا کا گرم ترین شہر کہا جاتا ہے۔",
+     "id": "bc8a14d4f22307ff02330fd38f8b9fe14da43c69c866d0ff77cf4cca22aa1c12"
+    },
+    {
+     "n": 159,
+     "q": "Which is the hottest city in the world?",
+     "a": "Often cited answers: Jacobabad (Pakistan), which has recorded above 52°C; Mecca by annual mean temperature; Furnace Creek (Death Valley, USA) holds the official world record 56.7°C (1913).",
+     "q_ur": "دنیا کا گرم ترین شہر؟",
+     "a_ur": "اکثر جیکب آباد (پاکستان) کہا جاتا ہے (52°C+ ریکارڈ)؛ سالانہ اوسط کے لحاظ سے مکہ مکرمہ؛ باضابطہ عالمی ریکارڈ 56.7°C (1913، فرنس کریک)۔",
+     "id": "17a4fd5b40fedb406c320759957e2258ab67ff48bfeecb0d9e9bfb8dd9162d7b"
+    },
+    {
+     "n": 160,
+     "q": "Which is the most populous country in the world?",
+     "a": "India — about 1.46 billion people; it overtook China in 2023.",
+     "q_ur": "سب سے زیادہ آبادی والا ملک؟",
+     "a_ur": "بھارت — تقریباً 1.46 ارب؛ 2023 سے چین سے آگے۔",
+     "id": "329cad76c18de91e128e47ff0af482de2f1d818af6b0e7064df88b84d7ea4775"
+    },
+    {
+     "n": 161,
+     "q": "Which is the largest country by area?",
+     "a": "Russia — about 17.1 million km².",
+     "q_ur": "رقبے کے لحاظ سے سب سے بڑا ملک؟",
+     "a_ur": "روس — تقریباً 1 کروڑ 71 لاکھ مربع کلومیٹر۔",
+     "id": "384821cc7cd7e581fce401a2c37d804cea6596b94e67e37a39d84357f29405ac"
+    },
+    {
+     "n": 162,
+     "q": "What happened on 2 and 3 December?",
+     "a": "2 Dec: International Day for the Abolition of Slavery; also 2 Dec 2026 — PM Shehbaz met Russian PM Mishustin in Moscow. 3 Dec: International Day of Persons with Disabilities; on 3 Dec 1971 India launched full-scale air attacks on West Pakistan, beginning the 1971 war (Dhaka fell on 16 Dec 1971).",
+     "q_ur": "2 اور 3 دسمبر کو کیا خاص ہے؟",
+     "a_ur": "2 دسمبر: عالمی یوم انسدادِ غلامی؛ 3 دسمبر: معذوروں کا عالمی دن؛ 3 دسمبر 1971 کو بھارت نے مغربی پاکستان پر مکمل فضائی حملے شروع کیے (جنگ 1971)۔",
+     "id": "860fb27d1364eb847bf7acd7614d0010591c4faaec50326232c57d90e852a533"
+    },
+    {
+     "n": 163,
+     "q": "Which country did the PM recently visit and what is he doing in Iran?",
+     "a": "PM Shehbaz Sharif visited Russia (1–3 Dec 2026; meetings with President Putin and PM Mishustin; ~$5bn trade target by 2030), then flew to Tehran on 4 Dec 2026 for the 18th ECO Summit (theme: 'Prosperous ECO Region through Stronger Solidarity and Integration'). Pakistan assumes the ECO chairmanship for 2026–27. He met President Pezeshkian and offered to host Iran–US talks in Islamabad amid the ongoing Iran–US conflict.",
+     "q_ur": "وزیراعظم نے حال ہی میں کون سا ملک دورہ کیا اور ایران میں کیا کر رہے ہیں؟",
+     "a_ur": "1–3 دسمبر 2026 روس کا دورہ (پیوٹن اور میشوستین سے ملاقاتیں؛ 2030 تک 5 ارب ڈالر تجارت کا ہدف)؛ پھر 4 دسمبر کو تہران میں 18ویں ای سی او سربراہی اجلاس؛ پاکستان 2026–27 کی ای سی او چیئرمین شپ سنبھالتا ہے؛ صدر پزشکیان سے ملاقات؛ ایران–امریکہ مذاکرات اسلام آباد میں کرانے کی پیشکش۔",
+     "id": "f332ed4ea3845ba99c09e4ec1618ca8b1d939cdea5aeb79cc88906ee6117fe5d"
+    },
+    {
+     "n": 164,
+     "q": "Which CM recently visited Karachi — whom did he meet and where?",
+     "a": "Balochistan CM Mir Sarfraz Bugti visited Karachi (2–3 Dec 2026) and met PPP Chairman Bilawal Bhutto Zardari at Bilawal House; earlier he met the Anjuman-e-Tajran delegation in Quetta over the flour/wheat supply issue.",
+     "q_ur": "سی ایم نے حال ہی میں کراچی میں کس سے اور کہاں ملاقات کی؟",
+     "a_ur": "بلوچستان کے وزیراعلیٰ میر سرفراز بگٹی نے 2–3 دسمبر 2026 کو کراچی آکر بلاول ہاؤس میں پیپلزپارٹی چیئرمین بلاول بھٹو زرداری سے ملاقات کی۔",
+     "id": "5276b3e9874d48460b5146041c3ef0a8d44ba6183e129d83e74acab3fe287362"
+    },
+    {
+     "n": 165,
+     "q": "Share basic details of the United Nations.",
+     "a": "UN founded 24 Oct 1945 after WWII; HQ New York (also Geneva, Nairobi, Vienna); 193 member states; principal organs: General Assembly, Security Council, ECOSOC, ICJ, Secretariat (Trusteeship Council inactive); Secretary-General António Guterres (since 2017); mandate: peace, security, human rights, development.",
+     "q_ur": "اقوامِ متحدہ کی تفصیلات؟",
+     "a_ur": "24 اکتوبر 1945 کو قائم؛ صدر دفتر نیویارک؛ 193 رکن ممالک؛ اہم ادارے: جنرل اسمبلی، سلامتی کونسل، ایکوساک، عالمی عدالت انصاف؛ سیکرٹری جنرل انتونیو گوتیرش۔",
+     "id": "b80b75e900ccc6f97a4272d5ef638a1e242d063b0902c1c9a4174e6ac956b824"
+    },
+    {
+     "n": 166,
+     "q": "What is the state of Iran–US relations?",
+     "a": "Hostile since the 1979 hostage crisis; as of Dec 2026 a months-long conflict is ongoing with strikes on both sides; US sanctions over Iran's nuclear programme; PM Shehbaz offered Islamabad as venue for Iran–US de-escalation talks at the ECO summit.",
+     "q_ur": "ایران–امریکہ تعلقات کیسی ہیں؟",
+     "a_ur": "1979 کے یرغمالی بحران سے دشمنی؛ دسمبر 2026 تک مہینوں سے جاری جنگ/محاذ آرائی؛ جوہری پروگرام پر پابندیاں؛ پی ایم شہباز نے اسلام آباد میں مذاکرات کی میزبانی کی پیشکش کی۔",
+     "id": "a3653426a9cd4c5197326dbbf9a62ba60b9c82ae924e4c2671c0acd58bed22a3"
+    },
+    {
+     "n": 167,
+     "q": "Who is the President of Ukraine?",
+     "a": "Volodymyr Zelenskyy — in office since May 2019; his term was extended under martial law during the Russian invasion (Feb 2022–present).",
+     "q_ur": "یوکرین کے صدر؟",
+     "a_ur": "ولادیمیر زیلنسکی — مئی 2019 سے؛ روسی حملے (فروری 2022) کے دوران مارشل لا کے تحت مدت میں توسیع۔",
+     "id": "12f8e084e2b6a52bbb0a529103850d7bf6be8d6ba45f0b03e0135469079de370"
+    },
+    {
+     "n": 168,
+     "q": "Who is the Prime Minister / President of Iran?",
+     "a": "Iran has no Prime Minister: the president is Masoud Pezeshkian (since July 2024); the Supreme Leader is Ayatollah Ali Khamenei (since 1989), who holds ultimate authority.",
+     "q_ur": "ایران کا وزیراعظم / صدر کون ہے؟",
+     "a_ur": "ایران میں وزیراعظم نہیں ہوتا؛ صدر: مسعود پزشکیان (جولائی 2024 سے)؛ سپریم لیڈر: آیت اللہ علی خامنہ ای (1989 سے)۔",
+     "id": "986b8b4e258234ad26891def4d04330eca4957e1d85d29fb3406dacfd399fe50"
+    },
+    {
+     "n": 169,
+     "q": "Who is the Prime Minister of Iraq?",
+     "a": "Mohammed Shia al-Sudani — his coalition won the Nov 2026 election and he is seeking a second term; formation of the new government was underway in Dec 2026. (President: Abdul Latif Rashid.)",
+     "q_ur": "عراق کا وزیراعظم کون ہے؟",
+     "a_ur": "محمد شیاع السودانی — نومبر 2026 کے انتخابات میں اس کے اتحاد نے کامیابی حاصل کی؛ دوسری مدت کے لیے کوششیں جاری تھیں؛ صدارت: عبداللطیف رشید۔",
+     "id": "a646219df724c615be59dd6e3373f39e7eea9348b53e090ef7f17cda69b05983"
+    },
+    {
+     "n": 170,
+     "q": "What is new in AI these days?",
+     "a": "Agentic AI (autonomous AI agents that plan and act), reasoning models (GPT-5 class), multimodal models, AI regulation worldwide; Pakistan launched its National AI Policy in 2025.",
+     "q_ur": "نیا اے آئی کیا ہے؟",
+     "a_ur": "ایجنٹک اے آئی (خود مختار ایجنٹ)، ریزننگ ماڈلز (جی پی ٹی-5 کلاس)، ملٹی موڈل ماڈلز؛ پاکستان کی قومی اے آئی پالیسی (2025)۔",
+     "id": "6218056d72109e4d58dd40c47b24fc018da2081174a583810bfa4094453e53ec"
+    },
+    {
+     "n": 171,
+     "q": "Why is Pakistan behind India in technology?",
+     "a": "Much smaller IT exports (~$3–4bn vs India's ~$250bn), low R&D spend (<0.3% of GDP), weak university–industry links, skilled-worker emigration, limited venture capital, high energy and internet costs, outdated curricula.",
+     "q_ur": "پاکستان ٹیکنالوجی میں بھارت سے پیچھے کیوں؟",
+     "a_ur": "آئی ٹی ایکسپورٹ بہت کم (~3–4 ارب بمقابلہ ~250 ارب ڈالر)، کم R&D خرچ، کمزور یونیورسٹی-انڈسٹری ربط، ہنرمند افرادی قوت کی ہجرت، کم وینچر کیپٹل، مہنگی توانائی/انٹرنیٹ۔",
+     "id": "6b17c40020b23522bd69257eaa1b0543bb85d2cf1cda490ff52f4842844aa6d6"
+    },
+    {
+     "n": 172,
+     "q": "What is Sui gas?",
+     "a": "Pakistan's largest natural-gas field, discovered in 1952 at Sui, Dera Bugti (Balochistan), operated by PPL; it supplies Sindh and Punjab through SSGC/SNGPL. Balochistan has long argued it receives far less benefit than it produces.",
+     "q_ur": "سوئی گیس کیا ہے؟",
+     "a_ur": "پاکستان کا سب سے بڑا قدرتی گیس کا ذخیرہ؛ 1952 میں سوئی (ڈیرہ بگٹی، بلوچستان) میں دریافت؛ پی پی ایل چلاتی ہے؛ ایس ایس جی سی/ایس این جی پی ایل کے ذریعے سندھ و پنجاب کو سپلائی۔",
+     "id": "07aeb543a0b2b629d98be05e3acd6956da25efe9f99d51bd4c5afa81072a08fd"
+    },
+    {
+     "n": 173,
+     "q": "What is the Caspian Sea?",
+     "a": "The world's largest enclosed inland body of water (~371,000 km²), bordered by Russia, Kazakhstan, Turkmenistan, Iran and Azerbaijan; rich in oil and sturgeon (caviar); legally a 'lake', divided by the 2018 Convention; disputed status between 'sea' and 'lake'.",
+     "q_ur": "کیسپین سمندر کیا ہے؟",
+     "a_ur": "دنیا کا سب سے بڑا بند آبی ذخیرہ (~371,000 مربع کلومیٹر)؛ روس، قازقستان، ترکمانستان، ایران اور آذربائیجان سے گھرا؛ تیل اور اسٹرجن (کیویار) سے مالا مال؛ 2018 کنونشن کے تحت تقسیم۔",
+     "id": "71756cb74fafd4f9ea062fc11f794694e3edfa097cc7149efdf79b3980fd3ee8"
+    },
+    {
+     "n": 174,
+     "q": "What is science?",
+     "a": "The systematic study of the natural world through observation and experiment; main branches: physics, chemistry, biology, earth and space sciences; method: question → hypothesis → experiment → theory.",
+     "q_ur": "سائنس کیا ہے؟",
+     "a_ur": "مشاہدے اور تجربے سے قدرتی کائنات کا منظم مطالعہ؛ اہم شاخیں: طبیعیات، کیمیا، حیاتیات، زمین و خلائی علوم؛ طریقہ: سوال، مفروضہ، تجربہ، نظریہ۔",
+     "id": "7b819c6c5504aaeac994890d0f3e80684abf826392c04dafb8eb6372b454a2f8"
+    },
+    {
+     "n": 175,
+     "q": "What problems do coal miners face?",
+     "a": "Methane explosions, mine collapses, poor ventilation, 'black lung' disease, no safety gear, child labour, no registration/insurance, low wages, no compensation — solutions: registration, safety audits, training, healthcare and enforcement of labour laws.",
+     "q_ur": "کوئلے کی کانوں کے مزدوروں کے مسائل؟",
+     "a_ur": "میتھین دھماکے، حادثاتی حادثے، ہوا کی کمی، ’سیاہ پھیپھڑے‘، حفاظتی سامان نہیں، کم عمر مزدوری، بغیر رجسٹریشن/بیمہ؛ حل: رجسٹریشن، معائنہ، تربیت، صحت کی سہولت۔",
+     "id": "42e1ceae673c34c8fc5676bf733f5382a87e44fdba0b4335c3c8e7aee6e2e9ed"
+    },
+    {
+     "n": 176,
+     "q": "What are the advantages of AI?",
+     "a": "Automation of repetitive work, faster decisions from big data, medical diagnosis support, personalized education, agriculture advice, fraud detection, accessibility tools for disabled people, lower costs and 24/7 availability.",
+     "q_ur": "اے آئی کے فوائد؟",
+     "a_ur": "دہرائی جانے والے کاموں کی آٹومیشن، بڑے ڈیٹا سے تیز فیصلے، طبی تشخیص، ذاتی نوعیت کی تعلیم، زراعت کا مشورہ، فراڈ کا پتا، معذور افراد کے لیے معاون اوزار۔",
+     "id": "6f37d80a911ec7c401c55e5626d09c480aefd07e7895fc0e358756b1a4206ccc"
     }
    ]
   },
@@ -9793,11 +10178,75 @@
     },
     {
      "n": 81,
-     "q": "Kon si Sahaba 3 December ko wafat pa gaye?",
-     "a": "Most probably the panel meant 3 November, because the well-known 3-date in Sahaba history is the death of Hazrat Umar (RA), the second caliph - early November 644 CE. He was stabbed in Masjid an-Nabawi by Abu Lu'lu'a on 26 Dhu al-Hijjah 23 AH and died on 1 Muharram 24 AH. If the panel really meant 3 December, be honest that Islam uses two calendars and ask them for the date in Hijri; no major Sahaba's birth or death is tied to 3 December in the standard lists, so the safe answer is: I am not sure which Sahaba that is, can you please repeat the date?",
-     "id": "1ee657532a49240f7122f3eebd1924d8769624a60ee0bfcd7e0ccb17f74f96ac",
-     "q_ur": "کون سی صحابی 3 دسمبر کو وفات پا گئیں؟",
-     "a_ur": "سب سے امکان یہ ہے کہ پینل نے 3 نومبر پوچھا ہو، کیونکہ صحابہؓ کی تاریخ میں 3 تاریخ کے حوالے سے معروف وفات حضرت عمرؓ کی ہے — ابتدائی نومبر 644 عیسوی۔ ابو لؤلؤۃ نے 26 ذوالحجہ 23 ہجری کو مسجدِ نبوی میں وار کیا اور 1 محرم 24 ہجری کو ان کی وفات ہوئی۔ اگر واقعی 3 دسمبر مراد ہو تو ایمانداری سے کہیں کہ اسلام میں دو کیلنڈر ہیں اور ہجری تاریخ پوچھ لیں؛ معیاری فہرستوں میں کسی بڑی صحابیؓ کی پیدائش یا وفات 3 دسمبر سے منسوب نہیں، اس لیے محفوظ جواب یہ ہے: مجھے یقین نہیں، تاریخ دہرائیں؟"
+     "q": "Father's name and profession? (Walid ka naam aur pesha?)",
+     "a": "Give it briefly and respectfully: father's name, his occupation (e.g., teacher/farmer/labourer/businessman), and acknowledge his hard work in raising you.",
+     "q_ur": "والد کا نام اور پیشہ؟",
+     "a_ur": "مختصر اور عزت سے بتائیں: والد کا نام، پیشہ (استاد/کسان/مزدور/تاجر) اور ان کی محنت کا اعتراف کریں۔",
+     "id": "7c413750d0c6271dd082f06f27b6c546046c99fa033936ec6fecc963227cf3b4"
+    },
+    {
+     "n": 82,
+     "q": "Where do you live? (Kharan / your district)",
+     "a": "State your village/town, union council, tehsil, district and distance from the nearest big city; mention something notable about your area.",
+     "q_ur": "آپ کہاں رہتے ہیں؟ (خاران / اپنا ضلع)",
+     "a_ur": "اپنا گاؤں/قصبہ، یونین کونسل، تحصیل، ضلع اور قریبی بڑے شہر سے فاصلہ بتائیں؛ علاقے کی کوئی خاص بات بھی بتائیں۔",
+     "id": "438b545a36598dc452619d397a1c53f5af57ce8f636be122cc908d80ae2b8c04"
+    },
+    {
+     "n": 83,
+     "q": "What is your caste?",
+     "a": "Answer calmly and briefly if asked — name it without hesitation, then pivot: your caste does not define merit; selection should be on qualifications and performance.",
+     "q_ur": "آپ کی ذات کیا ہے؟",
+     "a_ur": "سکون سے مختصر جواب دیں؛ پھر کہیں کہ ذات میرٹ نہیں ہوتی — انتخاب قابلیت اور کارکردگی پر ہونا چاہیے۔",
+     "id": "bc8fb40272d39ee2cf3ba116173fcd1d09d6142a224715161c59038a63a2934b"
+    },
+    {
+     "n": 84,
+     "q": "What was your final year project?",
+     "a": "Give: project title, technology stack, problem it solves, your specific role, challenges, and the result; connect it to teaching/IT work if possible.",
+     "q_ur": "آپ کا فائنل ایئر پروجیکٹ کیا تھا؟",
+     "a_ur": "پروجیکٹ کا نام، ٹیکنالوجی، حل کردہ مسئلہ، آپ کا کردار، چیلنجز، نتیجہ؛ اگر ممکن ہو تو اسے تدریس/آئی ٹی سے جوڑیں۔",
+     "id": "cb79582cc5af678ce86757fc1369cd01a3e66c2228c857d057023fb9474f2618"
+    },
+    {
+     "n": 85,
+     "q": "What are you currently doing? / What is your job?",
+     "a": "Describe your current work (e.g., associated with PDMA / teaching / private job): your role, responsibilities (data, coordination, reporting, field work) and why it prepares you for this post.",
+     "q_ur": "آپ اس وقت کیا کر رہے ہیں / آپ کا کام کیا ہے؟",
+     "a_ur": "اپنا موجودہ کام بتائیں (مثلاً پی ڈی ایم اے/تدریس/پرائیویٹ نوکری): اپنا کردار، ذمہ داریاں (ڈیٹا، رابطہ کاری، رپورٹنگ، فیلڈ ورک) اور یہ کہ یہ پوسٹ کے لیے تیاری ہے۔",
+     "id": "21ccb874738b1cfb56c01fad2cdbbb957b935362b7008d6f74689973ba8bb814"
+    },
+    {
+     "n": 86,
+     "q": "Which subjects are you currently studying?",
+     "a": "Name the subjects honestly (e.g., teaching methodology, ICT, English, pedagogy) and one thing you are learning right now.",
+     "q_ur": "اس وقت کون سے مضامین پڑھ رہے ہیں؟",
+     "a_ur": "اپنے مضامین کے نام دیں (مثلاً تدریسی طریقہ کار، آئی سی ٹی، انگریزی) اور ایک چیز جو اس وقت سیکھ رہے ہیں۔",
+     "id": "f323282e800f3a68171c40eb5c0d133adcb74ec8c2d7bcd888e4b4816555051c"
+    },
+    {
+     "n": 87,
+     "q": "How many students are in each class / your class strength?",
+     "a": "Give your real class strength (e.g., 30–45), mention mixed ability levels, and how you manage large classes (grouping, peer teaching, rotation).",
+     "q_ur": "ہر کلاس میں کتنے طلبہ ہیں؟",
+     "a_ur": "اپنی کلاس کی اصل تعداد بتائیں (مثلاً 30–45)؛ مخلوط صلاحیتیں اور بڑی کلاس سنبھالنے کا طریقہ (گروپنگ، ہم جماعت تعلیم) بھی بتائیں۔",
+     "id": "281770db5b9ec3b6693e107896ddd78413493246a7cf51a716e72dffc6aa673f"
+    },
+    {
+     "n": 88,
+     "q": "Tell us about your district (your home district).",
+     "a": "Give geography, location, neighbours, main town, roads/rail, population, literacy, main occupations, and one or two key issues (water, schools, jobs) plus one strength (culture, minerals, agriculture).",
+     "q_ur": "اپنے ضلع کے بارے میں بتائیں۔",
+     "a_ur": "جغرافیہ، محل وقوع، ہمسایہ اضلاع، بڑا شہر، آبادی، خواندگی، معاشی سرگرمیاں، ایک دو مسائل (پانی، سکول، روزگار) اور ایک خوبی (ثقافت/معدنیات/زراعت)۔",
+     "id": "201bfc47e27cbf7bbcefd9f7220a8d38683356951196ce991920e904f7cba3f6"
+    },
+    {
+     "n": 89,
+     "q": "What is PDMA and what does it do? (your job-related question)",
+     "a": "Provincial Disaster Management Authority — coordinates disaster preparedness, response and recovery: early warning, rescue coordination, relief distribution, damage assessment, rehabilitation; works with NDMA and district administrations.",
+     "q_ur": "پی ڈی ایم اے کیا ہے اور کیا کرتی ہے؟",
+     "a_ur": "صوبائی ڈیزاسٹر مینجمنٹ اتھارٹی — آفات کی تیاری، ریسکیو، ریلیف کی تقسیم، نقصان کا جائزہ، بحالی؛ این ڈی ایم اے اور ضلعی انتظامیہ کے ساتھ مل کر کام کرتی ہے۔",
+     "id": "f9409a9066cba212b439835ef5147b5da0703b4bddb263ca889e45f5ae0357d7"
     }
    ]
   }
