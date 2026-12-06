@@ -1,6 +1,7 @@
 package com.bpsc.flashcards.ui
 
 import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -26,8 +27,8 @@ import androidx.compose.ui.unit.dp
 import com.bpsc.flashcards.R
 import com.bpsc.flashcards.data.ReleaseInfo
 import com.bpsc.flashcards.data.UpdateStatus
-import com.bpsc.flashcards.ui.theme.LocalPaperColors
-import com.bpsc.flashcards.ui.theme.PaperType
+import com.bpsc.flashcards.ui.theme.CashmereType
+import com.bpsc.flashcards.ui.theme.LocalCashmereColors
 
 /**
  * Non-blocking update banner for the deck list.
@@ -44,36 +45,45 @@ fun UpdateBanner(
     onDismiss: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
-    val colors = LocalPaperColors.current
+    val colors = LocalCashmereColors.current
     val progress = (status as? UpdateStatus.Downloading)?.progress
 
     Column(
         modifier = modifier
             .fillMaxWidth()
-            .clip(RoundedCornerShape(24.dp))
-            .background(colors.sand)
+            .clip(RoundedCornerShape(20.dp))
+            .background(colors.card)
+            .border(1.dp, colors.border, RoundedCornerShape(20.dp))
             .padding(horizontal = 18.dp, vertical = 16.dp),
     ) {
         Row(verticalAlignment = Alignment.CenterVertically) {
-            Icon(
-                painter = painterResource(R.drawable.ic_update),
-                contentDescription = null,
-                tint = colors.greenText,
-                modifier = Modifier.size(18.dp),
-            )
-            Spacer(Modifier.width(10.dp))
+            Box(
+                Modifier
+                    .size(36.dp)
+                    .clip(RoundedCornerShape(12.dp))
+                    .background(colors.popYellow),
+                contentAlignment = Alignment.Center,
+            ) {
+                Icon(
+                    painter = painterResource(R.drawable.ic_update),
+                    contentDescription = null,
+                    tint = colors.onPopYellow,
+                    modifier = Modifier.size(18.dp),
+                )
+            }
+            Spacer(Modifier.width(12.dp))
             Column(Modifier.weight(1f)) {
                 Text(
                     "Update available · v${release.versionName}",
-                    style = PaperType.tag,
-                    color = colors.greenText,
+                    style = CashmereType.cardTitle,
+                    color = colors.ink,
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis,
                 )
-                Spacer(Modifier.height(4.dp))
+                Spacer(Modifier.height(2.dp))
                 Text(
                     release.notes ?: "A newer version of this app is ready.",
-                    style = PaperType.small,
+                    style = CashmereType.small,
                     color = colors.muted,
                     maxLines = 2,
                     overflow = TextOverflow.Ellipsis,
@@ -90,16 +100,16 @@ fun UpdateBanner(
                 is UpdateStatus.Downloading ->
                     (if (progress != null && progress > 0.01f)
                         "${(progress * 100).toInt()}%"
-                    else "CONNECTING…") to null
-                is UpdateStatus.Downloaded -> "INSTALL" to onInstall
-                is UpdateStatus.Failed -> "RETRY" to onDownload
-                else -> "UPDATE" to onDownload
+                    else "Connecting…") to null
+                is UpdateStatus.Downloaded -> "Install" to onInstall
+                is UpdateStatus.Failed -> "Retry" to onDownload
+                else -> "Update" to onDownload
             }
             Box(
                 Modifier
                     .height(44.dp)
                     .clip(RoundedCornerShape(22.dp))
-                    .background(colors.yellow)
+                    .background(colors.primary)
                     .then(if (action != null) Modifier.clickable(onClick = action) else Modifier)
                     .padding(horizontal = 18.dp),
                 contentAlignment = Alignment.Center,
@@ -111,29 +121,29 @@ fun UpdateBanner(
                         if (progress != null && progress > 0f) {
                             CircularProgressIndicator(
                                 progress = { progress },
-                                color = colors.onYellow,
-                                trackColor = colors.onYellow.copy(alpha = 0.25f),
+                                color = colors.onPrimary,
+                                trackColor = colors.onPrimary.copy(alpha = 0.25f),
                                 strokeWidth = 2.5.dp,
                                 modifier = Modifier.size(24.dp),
                             )
                         } else {
                             CircularProgressIndicator(
-                                color = colors.onYellow,
+                                color = colors.onPrimary,
                                 strokeWidth = 2.5.dp,
                                 modifier = Modifier.size(24.dp),
                             )
                         }
                         Spacer(Modifier.width(8.dp))
-                        Text(label, style = PaperType.count, color = colors.onYellow)
+                        Text(label, style = CashmereType.count, color = colors.onPrimary)
                     }
                 } else {
-                    Text(label, style = PaperType.tag, color = colors.onYellow)
+                    Text(label, style = CashmereType.chip, color = colors.onPrimary)
                 }
             }
             Spacer(Modifier.width(4.dp))
             Text(
-                "LATER",
-                style = PaperType.tag,
+                "Later",
+                style = CashmereType.chip,
                 color = colors.muted,
                 modifier = Modifier
                     .clip(RoundedCornerShape(22.dp))
@@ -144,7 +154,7 @@ fun UpdateBanner(
             if (status is UpdateStatus.Failed) {
                 Text(
                     "Download failed",
-                    style = PaperType.small,
+                    style = CashmereType.small,
                     color = colors.muted,
                 )
             }

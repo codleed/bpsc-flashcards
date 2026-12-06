@@ -33,6 +33,7 @@ import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawing
@@ -80,6 +81,8 @@ import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.platform.LocalSoftwareKeyboardController
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.heading
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
@@ -108,22 +111,30 @@ import com.bpsc.flashcards.data.MOST_REPEATED_DECK_ID
 import com.bpsc.flashcards.data.ReleaseInfo
 import com.bpsc.flashcards.data.ThemeMode
 import com.bpsc.flashcards.data.UpdateStatus
+import com.bpsc.flashcards.ui.theme.ActionChip
+import com.bpsc.flashcards.ui.theme.CashmereColors
+import com.bpsc.flashcards.ui.theme.CashmereSection
+import com.bpsc.flashcards.ui.theme.CashmereSegmented
+import com.bpsc.flashcards.ui.theme.CashmereType
+import com.bpsc.flashcards.ui.theme.LocalCashmereColors
+import com.bpsc.flashcards.ui.theme.PrimaryButton
+import com.bpsc.flashcards.ui.theme.urduAware
 import com.bpsc.flashcards.ui.theme.LocalPaperColors
 import com.bpsc.flashcards.ui.theme.PaperColors
 import com.bpsc.flashcards.ui.theme.PaperType
 import com.bpsc.flashcards.ui.theme.NooriNastaliq
 import com.bpsc.flashcards.ui.theme.rememberPaperColors
+import com.bpsc.flashcards.ui.theme.rememberCashmereColors
 import java.text.NumberFormat
 import java.util.Locale
 
 /**
- * Home — the paper artboard from Home-html, built as Compose.
- *
- * Faithful to that mockup's values: 24dp gutters, 28dp green hero, 24dp sand
- * cards, Fraunces display type, marigold actions, and the 232x64 ink nav pill
- * floating over the content. Anything below the artboard's fold (the rest of the
- * 29 decks, search results, settings) continues the same material rather than
- * inventing a second one.
+ * Home — rebuilt on the Cashmere design system (Better Design catalog): warm
+ * cream ground, crisp white cards with hairline borders, flat near-black pill
+ * actions and the playful blue/green/orange/yellow/purple accent pops. The
+ * hierarchy is one task first — continue mixed practice — then the deck list.
+ * Search, settings and the glass bottom navigation bar keep their own
+ * treatments untouched.
  */
 
 private enum class HomeSection { DECKS, SEARCH, INTERVIEW, THEME }
@@ -140,7 +151,7 @@ private fun count(n: Int): String = NumberFormat.getIntegerInstance(Locale.US).f
  * handles the scheme.
  */
 @Composable
-private fun WhatsAppButton(colors: PaperColors, modifier: Modifier = Modifier) {
+private fun WhatsAppButton(colors: CashmereColors, modifier: Modifier = Modifier) {
     val context = LocalContext.current
     val message = "Hey developer, I wanted to make this feature in the app ..."
     // East-Africa / Pakistan number, international format without "+" or zero.
@@ -166,27 +177,19 @@ private fun WhatsAppButton(colors: PaperColors, modifier: Modifier = Modifier) {
     }
     Box(
         modifier
-            .size(56.dp)
+            .size(48.dp)
             .clip(CircleShape)
+            .background(colors.card)
+            .border(1.dp, colors.border, CircleShape)
             .clickable(onClick = { open() }),
         contentAlignment = Alignment.Center,
     ) {
         Icon(
-            painter = painterResource(R.drawable.ic_whatsapp),
+            painter = painterResource(R.drawable.ic_iconoir_whatsapp),
             contentDescription = "Message the developer on WhatsApp",
-            tint = Color.Unspecified,
-            modifier = Modifier.size(44.dp),
+            tint = colors.success,
+            modifier = Modifier.size(22.dp),
         )
-    }
-}
-
-/** "IT Teacher Interview" -> "IT Teacher\nInterview", matching the artboard's two lines. */
-private fun headline(title: String): String {
-    val words = title.split(" ").filter { it.isNotBlank() }
-    return if (words.size >= 3) {
-        words.take(2).joinToString(" ") + "\n" + words.drop(2).joinToString(" ")
-    } else {
-        title
     }
 }
 
@@ -233,7 +236,12 @@ fun DecksScreen(
         if (section != HomeSection.SEARCH) keyboard?.hide()
     }
 
-    CompositionLocalProvider(LocalPaperColors provides colors) {
+    CompositionLocalProvider(
+        LocalPaperColors provides colors,
+        // Home reads the Cashmere tokens; the nav bar and settings keep the
+        // paper theme they were built on.
+        LocalCashmereColors provides rememberCashmereColors(dark = theme == ThemeMode.DARK),
+    ) {
         Box(
             Modifier
                 .fillMaxSize()
@@ -350,18 +358,16 @@ private fun HomeBody(
     onOpenDeck: (Int) -> Unit,
     onOpenCard: (deckId: Int, cardId: String) -> Unit,
 ) {
-    val colors = LocalPaperColors.current
+    val colors = LocalCashmereColors.current
 
     val mixed = decks.firstOrNull { it.id == MIXED_DECK_ID }
+    // The ranked "most asked" deck leads the list. The constant names one id,
+    // but the live bank tags that deck instead of numbering it 24, so fall
+    // back to the tag before giving up.
     val repeated = decks.firstOrNull { it.id == MOST_REPEATED_DECK_ID }
-    // The artboard's two-up cards are literally the bank's first two decks.
-    val featuredA = decks.firstOrNull { it.id == 1 }
-    val featuredB = decks.firstOrNull { it.id == 2 }
+        ?: decks.firstOrNull { it.tag(AppLang.EN).contains("MOST ASKED", ignoreCase = true) }
     val rest = decks.filter {
-        it.id != MIXED_DECK_ID &&
-            it.id != MOST_REPEATED_DECK_ID &&
-            it.id != featuredA?.id &&
-            it.id != featuredB?.id
+        it.id != MIXED_DECK_ID && it.id != repeated?.id
     }
 
     val total = mixed?.cards?.size ?: decks.filter { it.id != MIXED_DECK_ID }.sumOf { it.cards.size }
@@ -371,13 +377,16 @@ private fun HomeBody(
 
     LazyColumn(
         modifier = Modifier.fillMaxSize(),
-        contentPadding = PaddingValues(start = 24.dp, end = 24.dp, top = 28.dp, bottom = 124.dp),
+        contentPadding = PaddingValues(start = 20.dp, end = 20.dp, top = 28.dp, bottom = 124.dp),
     ) {
         item {
             Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.Top) {
-                Column(Modifier.weight(1f)) {
-                    Text(headline(strings.appTitle), style = PaperType.title, color = colors.ink)
-                }
+                Text(
+                    strings.appTitle,
+                    style = CashmereType.screenTitle,
+                    color = colors.ink,
+                    modifier = Modifier.weight(1f),
+                )
                 Spacer(Modifier.width(12.dp))
                 WhatsAppButton(colors)
             }
@@ -396,9 +405,10 @@ private fun HomeBody(
             }
         }
 
+        // One task first: pick the shuffle back up.
         item {
-            Spacer(Modifier.height(20.dp))
-            MixedHeroCard(
+            Spacer(Modifier.height(24.dp))
+            ContinueCard(
                 mixed = mixed,
                 mastered = mastered,
                 again = again,
@@ -413,59 +423,39 @@ private fun HomeBody(
         }
 
         item {
-            Spacer(Modifier.height(22.dp))
-            Text("Decks", style = PaperType.eyebrow, color = colors.muted)
+            Spacer(Modifier.height(28.dp))
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Icon(
+                    painter = painterResource(R.drawable.ic_iconoir_book),
+                    contentDescription = null,
+                    tint = colors.muted,
+                    modifier = Modifier.size(16.dp),
+                )
+                Spacer(Modifier.width(8.dp))
+                Text(
+                    "Decks",
+                    style = CashmereType.section,
+                    color = colors.ink,
+                    modifier = Modifier.semantics { heading() },
+                )
+            }
         }
 
         if (repeated != null) {
             item {
                 Spacer(Modifier.height(12.dp))
-                FeaturedDeck(
+                FeaturedDeckCard(
                     deck = repeated,
                     known = repeated.known(states),
-                    again = repeated.again(states),
                     lang = lang,
                     onOpen = { onOpenDeck(repeated.id) },
                 )
             }
         }
 
-        if (featuredA != null || featuredB != null) {
-            item {
-                Spacer(Modifier.height(12.dp))
-                Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                    featuredA?.let { deck ->
-                        DeckTile(
-                            deck = deck,
-                            known = deck.known(states),
-                            lang = lang,
-                            yellow = true,
-                            modifier = Modifier.weight(1f),
-                            onOpen = { onOpenDeck(deck.id) },
-                        )
-                    }
-                    featuredB?.let { deck ->
-                        DeckTile(
-                            deck = deck,
-                            known = deck.known(states),
-                            lang = lang,
-                            yellow = false,
-                            modifier = Modifier.weight(1f),
-                            onOpen = { onOpenDeck(deck.id) },
-                        )
-                    }
-                }
-            }
-        }
-
-        item {
-            Spacer(Modifier.height(22.dp))
-            Text("More decks", style = PaperType.eyebrow, color = colors.muted)
-        }
-
         items(rest, key = { it.id }) { deck ->
             Spacer(Modifier.height(10.dp))
-            DeckRow(
+            DeckRowCard(
                 deck = deck,
                 known = deck.known(states),
                 lang = lang,
@@ -477,13 +467,17 @@ private fun HomeBody(
             Spacer(Modifier.height(20.dp))
             SyncLine(status = cardsStatus, total = total, onRetry = onRefresh)
             Spacer(Modifier.height(12.dp))
-            Text(strings.footerNote, style = PaperType.small, color = colors.muted)
+            Text(strings.footerNote, style = CashmereType.small, color = colors.muted)
         }
     }
 }
 
+/**
+ * The P0 surface: mixed practice, how far it has come, and the one tap that
+ * resumes it. White card, hairline border, near-black pill action.
+ */
 @Composable
-private fun MixedHeroCard(
+private fun ContinueCard(
     mixed: Deck?,
     mastered: Int,
     again: Int,
@@ -492,87 +486,183 @@ private fun MixedHeroCard(
     onContinue: () -> Unit,
     onReview: () -> Unit,
 ) {
-    val colors = LocalPaperColors.current
+    val colors = LocalCashmereColors.current
     val title = mixed?.title(lang) ?: "Mixed Practice"
 
     Column(
         Modifier
             .fillMaxWidth()
-            .clip(RoundedCornerShape(28.dp))
-            .background(colors.green)
-            .padding(22.dp),
+            .clip(RoundedCornerShape(24.dp))
+            .background(colors.card)
+            .border(1.dp, colors.border, RoundedCornerShape(24.dp))
+            .padding(20.dp),
     ) {
-        Row(verticalAlignment = Alignment.Bottom) {
-            Text(
-                title,
-                style = PaperType.heroTitle,
-                color = colors.cream,
-                maxLines = 1,
-                overflow = TextOverflow.Ellipsis,
-                modifier = Modifier.weight(1f).alignByBaseline(),
-            )
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Box(
+                Modifier
+                    .size(36.dp)
+                    .clip(RoundedCornerShape(12.dp))
+                    .background(colors.popGreen),
+                contentAlignment = Alignment.Center,
+            ) {
+                Icon(
+                    painter = painterResource(R.drawable.ic_iconoir_check_circle),
+                    contentDescription = null,
+                    tint = colors.onPopGreen,
+                    modifier = Modifier.size(20.dp),
+                )
+            }
             Spacer(Modifier.width(12.dp))
-            Text(
-                "All ${count(total)} cards, shuffled",
-                style = PaperType.small,
-                color = colors.onGreenMuted,
-                maxLines = 1,
-                modifier = Modifier.alignByBaseline(),
-            )
-        }
-
-        Row(Modifier.padding(top = 18.dp), verticalAlignment = Alignment.Bottom) {
-            Text(count(mastered), style = PaperType.heroNumber, color = colors.cream)
-            Spacer(Modifier.width(12.dp))
-            Column(Modifier.padding(bottom = 4.dp)) {
-                Text("of ${count(total)}", style = PaperType.small, color = colors.onGreenMuted)
-                Text("mastered", style = PaperType.small, color = colors.onGreenMuted)
+            Column(Modifier.weight(1f)) {
+                Text(
+                    title,
+                    style = CashmereType.cardTitle,
+                    color = colors.ink,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
+                )
+                Spacer(Modifier.height(2.dp))
+                Text(
+                    "All ${count(total)} cards, shuffled",
+                    style = CashmereType.small,
+                    color = colors.muted,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
+                )
             }
         }
 
-        Spacer(Modifier.height(16.dp))
+        Spacer(Modifier.height(18.dp))
+        Row(verticalAlignment = Alignment.Bottom) {
+            Text(count(mastered), style = CashmereType.display, color = colors.ink)
+            Spacer(Modifier.width(10.dp))
+            Column(Modifier.padding(bottom = 6.dp)) {
+                Text("of ${count(total)}", style = CashmereType.small, color = colors.muted)
+                Text("mastered", style = CashmereType.small, color = colors.muted)
+            }
+        }
+
+        Spacer(Modifier.height(12.dp))
         PaperBar(
             progress = if (total > 0) mastered.toFloat() / total else 0f,
-            track = colors.onGreenLine,
-            fill = colors.yellow,
-            height = 4.dp,
+            track = colors.surface,
+            fill = colors.success,
+            height = 6.dp,
         )
 
-        Spacer(Modifier.height(20.dp))
+        Spacer(Modifier.height(18.dp))
         Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
             Row(
                 Modifier
                     .weight(1f)
-                    .height(50.dp)
-                    .clip(RoundedCornerShape(25.dp))
-                    .background(colors.yellow)
-                    .clickable(onClick = onContinue)
+                    .height(48.dp)
+                    .clip(RoundedCornerShape(24.dp))
+                    .background(colors.primary)
+                    .clickable(onClickLabel = "Resume mixed practice", onClick = onContinue)
                     .padding(horizontal = 16.dp),
                 horizontalArrangement = Arrangement.Center,
                 verticalAlignment = Alignment.CenterVertically,
             ) {
-                Text("Continue", style = PaperType.button, color = colors.onYellow)
+                Text("Continue practice", style = CashmereType.button, color = colors.onPrimary)
                 Spacer(Modifier.width(8.dp))
                 Icon(
-                    painter = painterResource(R.drawable.ic_arrow_right),
+                    painter = painterResource(R.drawable.ic_iconoir_arrow_right),
                     contentDescription = null,
-                    tint = colors.onYellow,
-                    modifier = Modifier.size(18.dp),
+                    tint = colors.onPrimary,
+                    modifier = Modifier.size(16.dp),
                 )
             }
             Box(
                 Modifier
-                    .width(118.dp)
-                    .height(50.dp)
-                    .clip(RoundedCornerShape(25.dp))
-                    .border(1.5.dp, colors.onGreenBorder, RoundedCornerShape(25.dp))
-                    .clickable(onClick = onReview),
+                    .width(122.dp)
+                    .height(48.dp)
+                    .clip(RoundedCornerShape(24.dp))
+                    .border(1.dp, colors.border, RoundedCornerShape(24.dp))
+                    .clickable(onClickLabel = "Review cards marked again", onClick = onReview),
                 contentAlignment = Alignment.Center,
             ) {
-                Text(
-                    if (again > 0) "Review $again" else "Review",
-                    style = PaperType.buttonMedium,
-                    color = colors.cream,
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    if (again > 0) {
+                        Icon(
+                            painter = painterResource(R.drawable.ic_iconoir_refresh),
+                            contentDescription = null,
+                            tint = colors.ink,
+                            modifier = Modifier.size(15.dp),
+                        )
+                        Spacer(Modifier.width(7.dp))
+                    }
+                    Text(
+                        if (again > 0) "Review $again" else "Review",
+                        style = CashmereType.button,
+                        color = colors.ink,
+                    )
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun FeaturedDeckCard(deck: Deck, known: Int, lang: AppLang, onOpen: () -> Unit) {
+    val colors = LocalCashmereColors.current
+    val (pop, onPop) = colors.pop(3)
+
+    Column(
+        Modifier
+            .fillMaxWidth()
+            .clip(RoundedCornerShape(20.dp))
+            .background(colors.card)
+            .border(1.dp, colors.border, RoundedCornerShape(20.dp))
+            .clickable(onClickLabel = "Open deck", onClick = onOpen)
+            .padding(horizontal = 18.dp, vertical = 16.dp),
+    ) {
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Row(
+                Modifier
+                    .clip(RoundedCornerShape(12.dp))
+                    .background(pop)
+                    .padding(horizontal = 10.dp, vertical = 5.dp),
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                Icon(
+                    painter = painterResource(R.drawable.ic_iconoir_star),
+                    contentDescription = null,
+                    tint = onPop,
+                    modifier = Modifier.size(13.dp),
+                )
+                Spacer(Modifier.width(5.dp))
+                Text("Most asked", style = CashmereType.chip, color = onPop)
+            }
+            Spacer(Modifier.weight(1f))
+            Icon(
+                painter = painterResource(R.drawable.ic_chevron_right),
+                contentDescription = null,
+                tint = colors.muted,
+                modifier = Modifier.size(18.dp),
+            )
+        }
+        Spacer(Modifier.height(10.dp))
+        Text(
+            deck.title(lang),
+            style = CashmereType.cardTitle,
+            color = colors.ink,
+            maxLines = 2,
+            overflow = TextOverflow.Ellipsis,
+        )
+        Spacer(Modifier.height(10.dp))
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Text(
+                "${count(known)} / ${count(deck.cards.size)}",
+                style = CashmereType.count,
+                color = colors.muted,
+            )
+            Spacer(Modifier.width(12.dp))
+            Box(Modifier.weight(1f)) {
+                PaperBar(
+                    progress = if (deck.cards.isNotEmpty()) known.toFloat() / deck.cards.size else 0f,
+                    track = colors.surface,
+                    fill = onPop,
+                    height = 4.dp,
                 )
             }
         }
@@ -580,144 +670,55 @@ private fun MixedHeroCard(
 }
 
 @Composable
-private fun FeaturedDeck(deck: Deck, known: Int, again: Int, lang: AppLang, onOpen: () -> Unit) {
-    val colors = LocalPaperColors.current
+private fun DeckRowCard(deck: Deck, known: Int, lang: AppLang, onOpen: () -> Unit) {
+    val colors = LocalCashmereColors.current
+    val (pop, onPop) = colors.pop(deck.id)
+
     Row(
         Modifier
             .fillMaxWidth()
-            .height(88.dp)
-            .clip(RoundedCornerShape(24.dp))
-            .background(colors.sand)
-            .clickable(onClick = onOpen)
-            .padding(horizontal = 22.dp),
+            .clip(RoundedCornerShape(18.dp))
+            .background(colors.card)
+            .border(1.dp, colors.border, RoundedCornerShape(18.dp))
+            .clickable(onClickLabel = "Open deck", onClick = onOpen)
+            .padding(horizontal = 14.dp, vertical = 12.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
+        Box(
+            Modifier
+                .size(36.dp)
+                .clip(RoundedCornerShape(12.dp))
+                .background(pop),
+            contentAlignment = Alignment.Center,
+        ) {
+            // The English tag's first letter: chrome stays Latin in every
+            // language, and the Instrument face has no Arabic glyphs.
+            Text(deck.tag(AppLang.EN).take(1), style = CashmereType.chip, color = onPop)
+        }
+        Spacer(Modifier.width(12.dp))
         Column(Modifier.weight(1f)) {
-            Text("Most asked", style = PaperType.tag, color = colors.greenText)
-            Spacer(Modifier.height(2.dp))
             Text(
                 deck.title(lang),
-                style = PaperType.featuredTitle,
+                style = CashmereType.rowTitle,
                 color = colors.ink,
                 maxLines = 1,
                 overflow = TextOverflow.Ellipsis,
             )
-            Spacer(Modifier.height(1.dp))
+            Spacer(Modifier.height(2.dp))
             Text(
-                deck.desc(lang),
-                style = PaperType.small,
+                "${count(known)} of ${count(deck.cards.size)} known",
+                style = CashmereType.small,
                 color = colors.muted,
                 maxLines = 1,
                 overflow = TextOverflow.Ellipsis,
             )
         }
-        Spacer(Modifier.width(16.dp))
-        Column(horizontalAlignment = Alignment.End) {
-            Row {
-                Text(
-                    count(known),
-                    style = PaperType.bigCount,
-                    color = colors.ink,
-                    modifier = Modifier.alignByBaseline(),
-                )
-                Text(
-                    "/${count(deck.cards.size)}",
-                    style = PaperType.small,
-                    color = colors.muted,
-                    modifier = Modifier.alignByBaseline(),
-                )
-            }
-            Spacer(Modifier.height(4.dp))
-            Text(
-                if (again > 0) "$again again" else "Not started",
-                style = PaperType.micro,
-                color = colors.greenText,
-            )
-        }
-    }
-}
-
-@Composable
-private fun DeckTile(
-    deck: Deck,
-    known: Int,
-    lang: AppLang,
-    yellow: Boolean,
-    modifier: Modifier = Modifier,
-    onOpen: () -> Unit,
-) {
-    val colors = LocalPaperColors.current
-    val background = if (yellow) colors.yellow else colors.inkCard
-    val primary = if (yellow) colors.onYellow else colors.cream
-    val secondary = if (yellow) colors.onYellowMuted else colors.onInkMuted
-    val track = if (yellow) colors.onYellowLine else colors.onInkLine
-    val fill = if (yellow) colors.onYellow else colors.yellow
-
-    Column(
-        modifier
-            .height(136.dp)
-            .clip(RoundedCornerShape(24.dp))
-            .background(background)
-            .clickable(onClick = onOpen)
-            .padding(horizontal = 20.dp, vertical = 18.dp),
-        verticalArrangement = Arrangement.SpaceBetween,
-    ) {
-        Column {
-            Text(deck.tag(lang), style = PaperType.tag, color = secondary)
-            Spacer(Modifier.height(4.dp))
-            Text(
-                deck.title(lang),
-                style = PaperType.cardTitle,
-                color = primary,
-                maxLines = 2,
-                overflow = TextOverflow.Ellipsis,
-            )
-        }
-        Column {
-            Text(
-                "${count(known)} / ${count(deck.cards.size)}",
-                style = PaperType.count,
-                color = primary,
-            )
-            Spacer(Modifier.height(8.dp))
-            PaperBar(
-                progress = if (deck.cards.isNotEmpty()) known.toFloat() / deck.cards.size else 0f,
-                track = track,
-                fill = fill,
-                height = 3.dp,
-            )
-        }
-    }
-}
-
-@Composable
-private fun DeckRow(deck: Deck, known: Int, lang: AppLang, onOpen: () -> Unit) {
-    val colors = LocalPaperColors.current
-    Row(
-        Modifier
-            .fillMaxWidth()
-            .clip(RoundedCornerShape(22.dp))
-            .background(colors.sand)
-            .clickable(onClick = onOpen)
-            .padding(horizontal = 20.dp, vertical = 14.dp),
-        verticalAlignment = Alignment.CenterVertically,
-    ) {
-        Column(Modifier.weight(1f)) {
-            Text(deck.tag(lang), style = PaperType.tag, color = colors.greenText)
-            Spacer(Modifier.height(2.dp))
-            Text(
-                deck.title(lang),
-                style = PaperType.featuredTitle.copy(fontSize = 17.sp, lineHeight = 22.sp),
-                color = colors.ink,
-                maxLines = 1,
-                overflow = TextOverflow.Ellipsis,
-            )
-        }
-        Spacer(Modifier.width(12.dp))
-        Text(
-            "${count(known)} / ${count(deck.cards.size)}",
-            style = PaperType.count,
-            color = colors.muted,
+        Spacer(Modifier.width(10.dp))
+        Icon(
+            painter = painterResource(R.drawable.ic_chevron_right),
+            contentDescription = null,
+            tint = colors.muted,
+            modifier = Modifier.size(16.dp),
         )
     }
 }
@@ -742,14 +743,17 @@ private fun PaperBar(progress: Float, track: Color, fill: Color, height: Dp) {
 
 @Composable
 private fun SyncLine(status: CardsStatus, total: Int, onRetry: () -> Unit) {
-    val colors = LocalPaperColors.current
-    val (text, live) = when (status) {
-        is CardsStatus.Loading -> "Checking for card updates…" to true
+    val colors = LocalCashmereColors.current
+    val (text, detail, live) = when (status) {
+        is CardsStatus.Loading -> Triple("Checking for card updates", null, true)
         is CardsStatus.Updated ->
-            (if (status.changed) "Cards updated · ${count(total)} questions"
-            else "Cards up to date · ${count(total)} questions") to true
-        is CardsStatus.Stale -> "Offline copy · tap to retry" to false
-        CardsStatus.Idle -> "Cards up to date · ${count(total)} questions" to true
+            Triple(
+                if (status.changed) "Cards updated" else "Cards up to date",
+                "${count(total)} questions",
+                true,
+            )
+        is CardsStatus.Stale -> Triple("Offline copy", "tap to retry", false)
+        CardsStatus.Idle -> Triple("Cards up to date", "${count(total)} questions", true)
     }
     Row(
         Modifier
@@ -762,10 +766,14 @@ private fun SyncLine(status: CardsStatus, total: Int, onRetry: () -> Unit) {
             Modifier
                 .size(6.dp)
                 .clip(CircleShape)
-                .background(if (live) colors.greenText else colors.yellow),
+                .background(if (live) colors.success else colors.onPopYellow),
         )
         Spacer(Modifier.width(6.dp))
-        Text(text, style = PaperType.small, color = colors.muted)
+        Text(text, style = CashmereType.small, color = colors.ink)
+        if (detail != null) {
+            Spacer(Modifier.width(6.dp))
+            Text(detail, style = CashmereType.small, color = colors.muted)
+        }
     }
 }
 
@@ -780,7 +788,7 @@ private fun SearchBody(
     onQueryChange: (String) -> Unit,
     onOpenCard: (deckId: Int, cardId: String) -> Unit,
 ) {
-    val colors = LocalPaperColors.current
+    val colors = LocalCashmereColors.current
     val hits = remember(decks, query, lang) { searchCards(decks, query, lang) }
     val focus = remember { FocusRequester() }
     val keyboard = LocalSoftwareKeyboardController.current
@@ -792,12 +800,10 @@ private fun SearchBody(
 
     LazyColumn(
         modifier = Modifier.fillMaxSize(),
-        contentPadding = PaddingValues(start = 24.dp, end = 24.dp, top = 28.dp, bottom = 124.dp),
+        contentPadding = PaddingValues(start = 20.dp, end = 20.dp, top = 28.dp, bottom = 124.dp),
     ) {
         item {
-            Text("Search", style = PaperType.eyebrow, color = colors.muted)
-            Spacer(Modifier.height(8.dp))
-            Text("Find a question", style = PaperType.title, color = colors.ink)
+            Text("Find a question", style = CashmereType.screenTitle, color = colors.ink)
         }
 
         item {
@@ -805,9 +811,10 @@ private fun SearchBody(
             Row(
                 Modifier
                     .fillMaxWidth()
-                    .height(56.dp)
-                    .clip(RoundedCornerShape(24.dp))
-                    .background(colors.sand)
+                    .heightIn(min = 56.dp)
+                    .clip(RoundedCornerShape(16.dp))
+                    .background(colors.card)
+                    .border(1.dp, colors.border, RoundedCornerShape(16.dp))
                     .padding(horizontal = 16.dp),
                 verticalAlignment = Alignment.CenterVertically,
             ) {
@@ -822,7 +829,7 @@ private fun SearchBody(
                     if (query.isEmpty()) {
                         Text(
                             "Search questions and answers…",
-                            style = PaperType.search,
+                            style = CashmereType.body,
                             color = colors.muted,
                             maxLines = 1,
                         )
@@ -831,8 +838,8 @@ private fun SearchBody(
                         value = query,
                         onValueChange = onQueryChange,
                         singleLine = true,
-                        textStyle = LocalTextStyle.current.merge(PaperType.search).copy(color = colors.ink),
-                        cursorBrush = SolidColor(colors.green),
+                        textStyle = CashmereType.body.copy(color = colors.ink),
+                        cursorBrush = SolidColor(colors.primary),
                         keyboardOptions = KeyboardOptions(imeAction = androidx.compose.ui.text.input.ImeAction.Search),
                         modifier = Modifier
                             .fillMaxWidth()
@@ -843,9 +850,8 @@ private fun SearchBody(
                     Spacer(Modifier.width(8.dp))
                     Box(
                         Modifier
-                            .size(28.dp)
+                            .size(48.dp)
                             .clip(CircleShape)
-                            .background(colors.paper)
                             .clickable { onQueryChange("") },
                         contentAlignment = Alignment.Center,
                     ) {
@@ -853,7 +859,7 @@ private fun SearchBody(
                             painter = painterResource(R.drawable.ic_close),
                             contentDescription = "Clear search",
                             tint = colors.muted,
-                            modifier = Modifier.size(14.dp),
+                            modifier = Modifier.size(16.dp),
                         )
                     }
                 }
@@ -865,18 +871,18 @@ private fun SearchBody(
                 Spacer(Modifier.height(20.dp))
                 Text(
                     "Search every question and answer, in both languages.",
-                    style = PaperType.body,
+                    style = CashmereType.body,
                     color = colors.muted,
                 )
             }
 
             hits.isEmpty() -> item {
                 Spacer(Modifier.height(24.dp))
-                Text("No cards match", style = PaperType.featuredTitle, color = colors.ink)
+                Text("No cards match", style = CashmereType.cardTitle, color = colors.ink)
                 Spacer(Modifier.height(6.dp))
                 Text(
-                    "Try a shorter word — search looks in every question and answer, in both languages.",
-                    style = PaperType.body,
+                    "Try a shorter word.",
+                    style = CashmereType.body,
                     color = colors.muted,
                 )
             }
@@ -886,7 +892,7 @@ private fun SearchBody(
                     Spacer(Modifier.height(20.dp))
                     Text(
                         if (hits.size == 1) "1 card matches" else "${count(hits.size)} cards match",
-                        style = PaperType.small,
+                        style = CashmereType.small,
                         color = colors.muted,
                     )
                 }
@@ -905,33 +911,38 @@ private fun SearchBody(
 
 @Composable
 private fun SearchRow(hit: SearchHit, lang: AppLang, onClick: () -> Unit) {
-    val colors = LocalPaperColors.current
-    val urdu = lang == AppLang.UR
+    val colors = LocalCashmereColors.current
+    val (pop, onPop) = colors.pop(hit.deck.id)
     Column(
         Modifier
             .fillMaxWidth()
-            .clip(RoundedCornerShape(20.dp))
-            .background(colors.sand)
-            .clickable(onClick = onClick)
+            .clip(RoundedCornerShape(18.dp))
+            .background(colors.card)
+            .border(1.dp, colors.border, RoundedCornerShape(18.dp))
+            .clickable(onClickLabel = "Open card", onClick = onClick)
             .padding(horizontal = 16.dp, vertical = 14.dp),
     ) {
-        Text(hit.deck.tag(lang), style = PaperType.tag, color = colors.greenText)
-        Spacer(Modifier.height(4.dp))
+        Text(
+            hit.deck.tag(lang),
+            style = urduAware(hit.deck.tag(lang), CashmereType.small),
+            color = onPop,
+            modifier = Modifier
+                .clip(RoundedCornerShape(10.dp))
+                .background(pop)
+                .padding(horizontal = 8.dp, vertical = 3.dp),
+        )
+        Spacer(Modifier.height(8.dp))
         Text(
             hit.card.q(lang),
-            style = if (urdu) {
-                PaperType.question.copy(fontFamily = NooriNastaliq, fontSize = 18.sp, lineHeight = 34.sp)
-            } else {
-                PaperType.question
-            },
+            style = urduAware(hit.card.q(lang), CashmereType.cardTitle),
             color = colors.ink,
             maxLines = 2,
             overflow = TextOverflow.Ellipsis,
         )
         Spacer(Modifier.height(4.dp))
         Text(
-            "${hit.deck.title(lang)} · Card ${hit.card.n} of ${hit.deck.cards.size}",
-            style = PaperType.small,
+            "${hit.deck.title(lang)}, Card ${hit.card.n} of ${hit.deck.cards.size}",
+            style = urduAware(hit.deck.title(lang), CashmereType.small),
             color = colors.muted,
             maxLines = 1,
             overflow = TextOverflow.Ellipsis,
@@ -943,9 +954,6 @@ private fun SearchRow(hit: SearchHit, lang: AppLang, onClick: () -> Unit) {
 
 /** One tab's share of the ink capsule: 252dp interior / 3 slots. */
 private val NavSlot = 84.dp
-
-/** Code points that render a label in the Nastaliq (Urdu) face. */
-private val ArabicRange: CharRange = '\u0600'..'\u06FF'
 
 /** The ink capsule's inset from its own rounded edge to the row of tabs. */
 private val NavInset = 8.dp
@@ -1219,209 +1227,100 @@ private fun ThemeBody(
     accountLabel: String?,
     onSignOut: () -> Unit,
 ) {
-    // Page background image, recorded into `backdrop`.
-    // The liquid-glass toggles are clear with no tint; the image gives
-    // the glass something to sit over and be read against.
-    //
-    // The toggles render INSIDE the screen-level `layerBackdrop`, so - exactly
-    // like the bottom bar - they must not sample a backdrop they are recorded
-    // into. `themeBackdrop` records only what sits BEHIND the toggles (page
-    // paper + floral image) with the same `rememberLayerBackdrop` +
-    // `layerBackdrop` pipeline the bottom navigation bar uses; no self-sampling.
-    val themeBackdropPaper = rememberUpdatedState(colors.paper)
-    val themeBackdropDraw: ContentDrawScope.() -> Unit = remember {
-        {
-            drawRect(themeBackdropPaper.value)
-            drawContent()
-        }
-    }
-    val themeBackdrop = rememberLayerBackdrop(onDraw = themeBackdropDraw)
-    Box(Modifier.fillMaxSize()) {
-        Box(Modifier.fillMaxSize().layerBackdrop(themeBackdrop)) {
-            Image(
-                painter = painterResource(R.drawable.interview_background),
-                contentDescription = null,
-                contentScale = ContentScale.Crop,
-                modifier = Modifier.fillMaxSize().alpha(0.7f),
-            )
-        }
-        LazyColumn(
-            modifier = Modifier.fillMaxSize(),
-            contentPadding = PaddingValues(start = 24.dp, end = 24.dp, top = 28.dp, bottom = 124.dp),
-        ) {
+    val cash = LocalCashmereColors.current
+    LazyColumn(
+        modifier = Modifier.fillMaxSize(),
+        contentPadding = PaddingValues(start = 20.dp, end = 20.dp, top = 28.dp, bottom = 124.dp),
+    ) {
         item {
-            Text("Preferences", style = PaperType.eyebrow, color = colors.ink)
-            Spacer(Modifier.height(8.dp))
-            Text("Settings", style = PaperType.title, color = colors.ink)
+            Text("Settings", style = CashmereType.screenTitle, color = cash.ink)
         }
 
         item {
-            Spacer(Modifier.height(30.dp))
-            Text("LANGUAGE", style = PaperType.micro, color = colors.ink)
-            Spacer(Modifier.height(8.dp))
-            GlassToggle(
-                options = listOf("English", "اردو"),
-                checked = lang == AppLang.UR,
-                colors = colors,
-                backdrop = themeBackdrop,
-                onCheckedChange = { on ->
-                    if (on != (lang == AppLang.UR)) onToggleLang()
-                },
-            )
-            Spacer(Modifier.height(10.dp))
-            Text(
-                "Urdu changes the card text only; the app's own labels stay English.",
-                style = PaperType.small,
-                color = colors.ink,
-            )
-        }
-
-        item {
-            Spacer(Modifier.height(26.dp))
-            Text("APPEARANCE", style = PaperType.micro, color = colors.ink)
-            Spacer(Modifier.height(8.dp))
-            GlassToggle(
-                options = listOf("Light", "Dark"),
-                checked = theme == ThemeMode.DARK,
-                colors = colors,
-                backdrop = themeBackdrop,
-                onCheckedChange = { on ->
-                    if (on != (theme == ThemeMode.DARK)) onToggleTheme()
-                },
-            )
-            Spacer(Modifier.height(10.dp))
-            Text(
-                "Follows your phone until you pick a theme here.",
-                style = PaperType.small,
-                color = colors.ink,
-            )
-        }
-
-        item {
-            Spacer(Modifier.height(26.dp))
-            Text("PRIVACY", style = PaperType.micro, color = colors.ink)
-            Spacer(Modifier.height(8.dp))
-            val context = LocalContext.current
-            val analyticsScope = rememberCoroutineScope()
-            var shareAnonymousUsage by remember { mutableStateOf(InstallTracker.isConsented(context)) }
-            GlassToggle(
-                options = listOf("Off", "On"),
-                checked = shareAnonymousUsage,
-                colors = colors,
-                backdrop = themeBackdrop,
-                onCheckedChange = { on ->
-                    shareAnonymousUsage = on
-                    InstallTracker.setConsent(context, on)
-                    // Firebase Analytics rides this same switch: off by default,
-                    // on only while the user keeps it on.
-                    Analytics.setEnabled(on)
-                    if (on) analyticsScope.launch { InstallTracker.onAppStart(context) }
-                },
-            )
-            Spacer(Modifier.height(10.dp))
-            Text(
-                "Share anonymous app usage. Sends a random per-install ID plus app " +
-                    "version and device model — never a name, account, contacts, location, " +
-                    "or card content — so the developer can count installs and see which " +
-                    "features get used. " +
-                    "Off by default; nothing is sent unless you turn this on.",
-                style = PaperType.small,
-                color = colors.ink,
-            )
-        }
-
-        item {
-            Spacer(Modifier.height(26.dp))
-            Text("ACCOUNT", style = PaperType.micro, color = colors.ink)
-            Spacer(Modifier.height(8.dp))
-            Text(
-                accountLabel ?: "Not signed in",
-                style = PaperType.title,
-                color = colors.ink,
-            )
-            if (accountLabel != null) {
-                Spacer(Modifier.height(6.dp))
-                Text(
-                    "Your mastered cards and settings sync across devices. " +
-                        "Updating the app keeps them either way.",
-                    style = PaperType.small,
-                    color = colors.ink,
+            Spacer(Modifier.height(24.dp))
+            CashmereSection("Language") {
+                CashmereSegmented(
+                    options = listOf("English", "اردو"),
+                    selectedIndex = if (lang == AppLang.UR) 1 else 0,
+                    onSelect = { index ->
+                        if ((index == 1) != (lang == AppLang.UR)) onToggleLang()
+                    },
                 )
-                Spacer(Modifier.height(12.dp))
-                ActionChip("Sign out", onClick = onSignOut)
+                Spacer(Modifier.height(10.dp))
+                Text(
+                    "Card text only; labels stay English",
+                    style = CashmereType.small,
+                    color = cash.muted,
+                )
             }
         }
-        }
-    }
-}
 
-/**
- * Liquid-glass ON/OFF switch rebuilt on the SAME [GlassSlidingBar] Liquid
- * Glass component as the bottom navigation bar — identical `drawBackdrop`
- * rendering (`vibrancy` ⇒ `lens`, `Highlight`, `Shadow`, clear no-tint glass),
- * identical slide spring (dampingRatio 0.9 / StiffnessMediumLow) and ink
- * animation, plus the tutorial's press-to-scale interaction ([Animatable] +
- * spring + `awaitEachGesture` + `layerBlock`, `pressToScale = true`).
- *
- * Two slots keep the current labels; `checked` is ON. Semantics are
- * [Role.Switch] toggleables (not radio), tapping flips state, layout,
- * captions and behaviour are unchanged. Samples a real `rememberLayerBackdrop`
- * of what is behind it — never a backdrop it is recorded into.
- */
-@Composable
-internal fun GlassToggle(
-    options: List<String>, // exactly two: OFF label, ON label
-    checked: Boolean,
-    colors: PaperColors,
-    backdrop: Backdrop,
-    onCheckedChange: (Boolean) -> Unit,
-) {
-    BoxWithConstraints(Modifier.fillMaxWidth(), contentAlignment = Alignment.Center) {
-        val slotWidth = ((maxWidth - NavInset * 2) / 2).coerceAtLeast(0.dp)
-        GlassSlidingBar(
-            selected = if (checked) 1 else 0,
-            slotCount = 2,
-            slotWidth = slotWidth,
-            backdrop = backdrop,
-            pressToScale = true,
-        ) {
-            val darkSurface = colors.paper.luminance() < 0.5f
-            options.forEachIndexed { index, label ->
-                val on = index == 1
-                val active = on == checked
-                Box(
-                    Modifier
-                        .weight(1f)
-                        .fillMaxHeight()
-                        .clip(RoundedCornerShape(21.dp))
-                        .toggleable(
-                            value = active,
-                            role = Role.Switch,
-                            interactionSource = remember { MutableInteractionSource() },
-                            indication = null,
-                            onValueChange = { onCheckedChange(on) },
-                        ),
-                    contentAlignment = Alignment.Center,
-                ) {
+        item {
+            Spacer(Modifier.height(14.dp))
+            CashmereSection("Appearance") {
+                CashmereSegmented(
+                    options = listOf("Light", "Dark"),
+                    selectedIndex = if (theme == ThemeMode.DARK) 1 else 0,
+                    onSelect = { index ->
+                        if ((index == 1) != (theme == ThemeMode.DARK)) onToggleTheme()
+                    },
+                )
+                Spacer(Modifier.height(10.dp))
+                Text(
+                    "Follows your phone",
+                    style = CashmereType.small,
+                    color = cash.muted,
+                )
+            }
+        }
+
+        item {
+            Spacer(Modifier.height(14.dp))
+            CashmereSection("Privacy") {
+                val context = LocalContext.current
+                val analyticsScope = rememberCoroutineScope()
+                var shareAnonymousUsage by remember { mutableStateOf(InstallTracker.isConsented(context)) }
+                CashmereSegmented(
+                    options = listOf("Off", "On"),
+                    selectedIndex = if (shareAnonymousUsage) 1 else 0,
+                    onSelect = { index ->
+                        val on = index == 1
+                        if (on != shareAnonymousUsage) {
+                            shareAnonymousUsage = on
+                            InstallTracker.setConsent(context, on)
+                            // Firebase Analytics rides this same switch: off by
+                            // default, on only while the user keeps it on.
+                            Analytics.setEnabled(on)
+                            if (on) analyticsScope.launch { InstallTracker.onAppStart(context) }
+                        }
+                    },
+                )
+                Spacer(Modifier.height(10.dp))
+                Text(
+                    "Off by default. Nothing is sent.",
+                    style = CashmereType.small,
+                    color = cash.muted,
+                )
+            }
+        }
+
+        item {
+            Spacer(Modifier.height(14.dp))
+            CashmereSection("Account") {
+                Text(
+                    accountLabel ?: "Not signed in",
+                    style = CashmereType.cardTitle,
+                    color = cash.ink,
+                )
+                if (accountLabel != null) {
+                    Spacer(Modifier.height(6.dp))
                     Text(
-                        label,
-                        // Urdu labels switch to the Nastaliq family: the Latin
-                        // instrument font has no Arabic glyphs, so it would show
-                        // boxes. Nastaliq is a single-weight face, so it stays
-                        // Normal rather than the synthetic-bold of the Latin slot.
-                        style = if (label.any { it in ArabicRange }) {
-                            PaperType.nav.copy(
-                                fontFamily = NooriNastaliq,
-                                fontSize = 16.sp,
-                                lineHeight = 34.sp,
-                                fontWeight = FontWeight.Normal,
-                            )
-                        } else {
-                            PaperType.nav.copy(fontSize = 14.sp, fontWeight = FontWeight.Bold)
-                        },
-                        // Toggle text is white in dark, ink in light.
-                        color = if (darkSurface) Color.White else colors.ink,
+                        "Saves progress across devices",
+                        style = CashmereType.small,
+                        color = cash.muted,
                     )
+                    Spacer(Modifier.height(12.dp))
+                    ActionChip("Sign out", onClick = onSignOut, modifier = Modifier.fillMaxWidth())
                 }
             }
         }
