@@ -61,13 +61,13 @@ fun UpdateBanner(
                 Modifier
                     .size(36.dp)
                     .clip(RoundedCornerShape(12.dp))
-                    .background(colors.popYellow),
+                    .background(colors.popGold),
                 contentAlignment = Alignment.Center,
             ) {
                 Icon(
                     painter = painterResource(R.drawable.ic_update),
                     contentDescription = null,
-                    tint = colors.onPopYellow,
+                    tint = colors.onPopGold,
                     modifier = Modifier.size(18.dp),
                 )
             }

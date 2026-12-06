@@ -327,8 +327,8 @@ private fun StudyProgress(progress: Float, reduceMotion: Boolean) {
         Modifier
             .fillMaxWidth()
             .padding(horizontal = 24.dp)
-            .height(4.dp)
-            .clip(RoundedCornerShape(2.dp))
+            .height(6.dp)
+            .clip(RoundedCornerShape(3.dp))
             .background(colors.sand)
             .semantics { progressBarRangeInfo = ProgressBarRangeInfo(animated, 0f..1f) },
     ) {
@@ -416,14 +416,14 @@ private fun FlipCard(
 @Composable
 private fun CardFace(content: @Composable () -> Unit) {
     val colors = LocalPaperColors.current
-    val shape = RoundedCornerShape(28.dp)
+    val shape = RoundedCornerShape(30.dp)
     Box(
         Modifier
             .fillMaxSize()
-            .shadow(elevation = 12.dp, shape = shape, clip = false)
+            .shadow(elevation = 16.dp, shape = shape, clip = false)
             .clip(shape)
             .background(colors.sand)
-            .border(1.dp, colors.ink.copy(alpha = 0.08f), shape),
+            .border(1.5.dp, colors.greenText.copy(alpha = 0.16f), shape),
     ) {
         content()
     }
@@ -619,8 +619,8 @@ private fun PillButton(
     content: Color? = null,
 ) {
     val colors = LocalPaperColors.current
-    val background = container ?: colors.yellow
-    val foreground = content ?: colors.onYellow
+    val background = container ?: colors.accent
+    val foreground = content ?: colors.onAccent
     Button(
         onClick = onClick,
         enabled = enabled,

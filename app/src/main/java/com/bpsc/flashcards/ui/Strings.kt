@@ -7,7 +7,6 @@ import androidx.compose.runtime.staticCompositionLocalOf
  * question/answer text, not the screen text.
  */
 data class AppStrings(
-    val appEyebrow: String,
     val appTitle: String,
     val appIntro: (total: Int) -> String,
     val mastered: String,
@@ -58,7 +57,6 @@ data class AppStrings(
 )
 
 val AppStringsEn = AppStrings(
-    appEyebrow = "REVISION · BPSC INTERVIEW",
     appTitle = "IT Teacher Interview",
     appIntro = { total -> "$total questions answered in short speakable lines, exactly as you wrote them. Tap a card to flip it." },
     mastered = "MASTERED",

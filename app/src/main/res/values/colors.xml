@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="paper">#FAF6EF</color>
-    <color name="ink">#1E211D</color>
-    <color name="ballpen">#2B4ECF</color>
-    <color name="ic_launcher_bg">#FAF6EF</color>
+    <color name="paper">#F3F5E7</color>
+    <color name="ink">#14201A</color>
+    <color name="ballpen">#1F5C3A</color>
+    <color name="ic_launcher_bg">#F3F5E7</color>
 </resources>

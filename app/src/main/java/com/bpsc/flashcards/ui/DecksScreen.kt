@@ -6,6 +6,7 @@ import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.Spring
 import androidx.compose.animation.core.animateDpAsState
+import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.spring
 import androidx.compose.animation.core.tween
 import androidx.compose.animation.expandHorizontally
@@ -65,6 +66,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusRequester
@@ -74,6 +76,7 @@ import android.net.Uri
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.GraphicsLayerScope
+import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.graphics.drawscope.ContentDrawScope
@@ -105,7 +108,6 @@ import com.kyant.backdrop.effects.blur
 import com.kyant.backdrop.effects.lens
 import com.kyant.backdrop.effects.vibrancy
 import com.kyant.backdrop.highlight.Highlight
-import com.kyant.backdrop.shadow.Shadow
 import kotlinx.coroutines.launch
 import com.bpsc.flashcards.data.MOST_REPEATED_DECK_ID
 import com.bpsc.flashcards.data.ReleaseInfo
@@ -179,15 +181,14 @@ private fun WhatsAppButton(colors: CashmereColors, modifier: Modifier = Modifier
         modifier
             .size(48.dp)
             .clip(CircleShape)
-            .background(colors.card)
-            .border(1.dp, colors.border, CircleShape)
+            .background(colors.primary)
             .clickable(onClick = { open() }),
         contentAlignment = Alignment.Center,
     ) {
         Icon(
             painter = painterResource(R.drawable.ic_iconoir_whatsapp),
             contentDescription = "Message the developer on WhatsApp",
-            tint = colors.success,
+            tint = colors.onPrimary,
             modifier = Modifier.size(22.dp),
         )
     }
@@ -381,12 +382,13 @@ private fun HomeBody(
     ) {
         item {
             Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.Top) {
-                Text(
-                    strings.appTitle,
-                    style = CashmereType.screenTitle,
-                    color = colors.ink,
-                    modifier = Modifier.weight(1f),
-                )
+                Column(Modifier.weight(1f)) {
+                    Text(
+                        strings.appTitle,
+                        style = CashmereType.screenTitle,
+                        color = colors.ink,
+                    )
+                }
                 Spacer(Modifier.width(12.dp))
                 WhatsAppButton(colors)
             }
@@ -428,7 +430,7 @@ private fun HomeBody(
                 Icon(
                     painter = painterResource(R.drawable.ic_iconoir_book),
                     contentDescription = null,
-                    tint = colors.muted,
+                    tint = colors.primary,
                     modifier = Modifier.size(16.dp),
                 )
                 Spacer(Modifier.width(8.dp))
@@ -492,24 +494,23 @@ private fun ContinueCard(
     Column(
         Modifier
             .fillMaxWidth()
-            .clip(RoundedCornerShape(24.dp))
-            .background(colors.card)
-            .border(1.dp, colors.border, RoundedCornerShape(24.dp))
-            .padding(20.dp),
+            .clip(RoundedCornerShape(28.dp))
+            .background(colors.hero)
+            .padding(22.dp),
     ) {
         Row(verticalAlignment = Alignment.CenterVertically) {
             Box(
                 Modifier
-                    .size(36.dp)
-                    .clip(RoundedCornerShape(12.dp))
-                    .background(colors.popGreen),
+                    .size(38.dp)
+                    .clip(RoundedCornerShape(13.dp))
+                    .background(colors.onHero.copy(alpha = 0.18f)),
                 contentAlignment = Alignment.Center,
             ) {
                 Icon(
                     painter = painterResource(R.drawable.ic_iconoir_check_circle),
                     contentDescription = null,
-                    tint = colors.onPopGreen,
-                    modifier = Modifier.size(20.dp),
+                    tint = colors.onHero,
+                    modifier = Modifier.size(21.dp),
                 )
             }
             Spacer(Modifier.width(12.dp))
@@ -517,7 +518,7 @@ private fun ContinueCard(
                 Text(
                     title,
                     style = CashmereType.cardTitle,
-                    color = colors.ink,
+                    color = colors.onHero,
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis,
                 )
@@ -525,59 +526,59 @@ private fun ContinueCard(
                 Text(
                     "All ${count(total)} cards, shuffled",
                     style = CashmereType.small,
-                    color = colors.muted,
+                    color = colors.onHeroMuted,
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis,
                 )
             }
         }
 
-        Spacer(Modifier.height(18.dp))
+        Spacer(Modifier.height(20.dp))
         Row(verticalAlignment = Alignment.Bottom) {
-            Text(count(mastered), style = CashmereType.display, color = colors.ink)
+            Text(count(mastered), style = CashmereType.display, color = colors.onHero)
             Spacer(Modifier.width(10.dp))
-            Column(Modifier.padding(bottom = 6.dp)) {
-                Text("of ${count(total)}", style = CashmereType.small, color = colors.muted)
-                Text("mastered", style = CashmereType.small, color = colors.muted)
+            Column(Modifier.padding(bottom = 8.dp)) {
+                Text("of ${count(total)}", style = CashmereType.small, color = colors.onHeroMuted)
+                Text("mastered", style = CashmereType.small, color = colors.onHeroMuted)
             }
         }
 
-        Spacer(Modifier.height(12.dp))
+        Spacer(Modifier.height(14.dp))
         PaperBar(
             progress = if (total > 0) mastered.toFloat() / total else 0f,
-            track = colors.surface,
-            fill = colors.success,
-            height = 6.dp,
+            track = colors.onHeroTrack,
+            fill = colors.heroAccent,
+            height = 8.dp,
         )
 
-        Spacer(Modifier.height(18.dp))
+        Spacer(Modifier.height(20.dp))
         Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
             Row(
                 Modifier
                     .weight(1f)
-                    .height(48.dp)
-                    .clip(RoundedCornerShape(24.dp))
-                    .background(colors.primary)
+                    .height(50.dp)
+                    .clip(RoundedCornerShape(25.dp))
+                    .background(colors.heroAccent)
                     .clickable(onClickLabel = "Resume mixed practice", onClick = onContinue)
                     .padding(horizontal = 16.dp),
                 horizontalArrangement = Arrangement.Center,
                 verticalAlignment = Alignment.CenterVertically,
             ) {
-                Text("Continue practice", style = CashmereType.button, color = colors.onPrimary)
+                Text("Continue practice", style = CashmereType.button, color = colors.onHeroAccent)
                 Spacer(Modifier.width(8.dp))
                 Icon(
                     painter = painterResource(R.drawable.ic_iconoir_arrow_right),
                     contentDescription = null,
-                    tint = colors.onPrimary,
+                    tint = colors.onHeroAccent,
                     modifier = Modifier.size(16.dp),
                 )
             }
             Box(
                 Modifier
                     .width(122.dp)
-                    .height(48.dp)
-                    .clip(RoundedCornerShape(24.dp))
-                    .border(1.dp, colors.border, RoundedCornerShape(24.dp))
+                    .height(50.dp)
+                    .clip(RoundedCornerShape(25.dp))
+                    .border(1.5.dp, colors.onHeroLine, RoundedCornerShape(25.dp))
                     .clickable(onClickLabel = "Review cards marked again", onClick = onReview),
                 contentAlignment = Alignment.Center,
             ) {
@@ -586,7 +587,7 @@ private fun ContinueCard(
                         Icon(
                             painter = painterResource(R.drawable.ic_iconoir_refresh),
                             contentDescription = null,
-                            tint = colors.ink,
+                            tint = colors.onHero,
                             modifier = Modifier.size(15.dp),
                         )
                         Spacer(Modifier.width(7.dp))
@@ -594,7 +595,7 @@ private fun ContinueCard(
                     Text(
                         if (again > 0) "Review $again" else "Review",
                         style = CashmereType.button,
-                        color = colors.ink,
+                        color = colors.onHero,
                     )
                 }
             }
@@ -610,9 +611,8 @@ private fun FeaturedDeckCard(deck: Deck, known: Int, lang: AppLang, onOpen: () -
     Column(
         Modifier
             .fillMaxWidth()
-            .clip(RoundedCornerShape(20.dp))
-            .background(colors.card)
-            .border(1.dp, colors.border, RoundedCornerShape(20.dp))
+            .clip(RoundedCornerShape(24.dp))
+            .background(pop)
             .clickable(onClickLabel = "Open deck", onClick = onOpen)
             .padding(horizontal = 18.dp, vertical = 16.dp),
     ) {
@@ -620,7 +620,7 @@ private fun FeaturedDeckCard(deck: Deck, known: Int, lang: AppLang, onOpen: () -
             Row(
                 Modifier
                     .clip(RoundedCornerShape(12.dp))
-                    .background(pop)
+                    .background(onPop.copy(alpha = 0.12f))
                     .padding(horizontal = 10.dp, vertical = 5.dp),
                 verticalAlignment = Alignment.CenterVertically,
             ) {
@@ -637,7 +637,7 @@ private fun FeaturedDeckCard(deck: Deck, known: Int, lang: AppLang, onOpen: () -
             Icon(
                 painter = painterResource(R.drawable.ic_chevron_right),
                 contentDescription = null,
-                tint = colors.muted,
+                tint = onPop,
                 modifier = Modifier.size(18.dp),
             )
         }
@@ -645,7 +645,7 @@ private fun FeaturedDeckCard(deck: Deck, known: Int, lang: AppLang, onOpen: () -
         Text(
             deck.title(lang),
             style = CashmereType.cardTitle,
-            color = colors.ink,
+            color = onPop,
             maxLines = 2,
             overflow = TextOverflow.Ellipsis,
         )
@@ -654,15 +654,15 @@ private fun FeaturedDeckCard(deck: Deck, known: Int, lang: AppLang, onOpen: () -
             Text(
                 "${count(known)} / ${count(deck.cards.size)}",
                 style = CashmereType.count,
-                color = colors.muted,
+                color = onPop.copy(alpha = 0.75f),
             )
             Spacer(Modifier.width(12.dp))
             Box(Modifier.weight(1f)) {
                 PaperBar(
                     progress = if (deck.cards.isNotEmpty()) known.toFloat() / deck.cards.size else 0f,
-                    track = colors.surface,
+                    track = onPop.copy(alpha = 0.18f),
                     fill = onPop,
-                    height = 4.dp,
+                    height = 5.dp,
                 )
             }
         }
@@ -677,17 +677,17 @@ private fun DeckRowCard(deck: Deck, known: Int, lang: AppLang, onOpen: () -> Uni
     Row(
         Modifier
             .fillMaxWidth()
-            .clip(RoundedCornerShape(18.dp))
+            .clip(RoundedCornerShape(20.dp))
             .background(colors.card)
-            .border(1.dp, colors.border, RoundedCornerShape(18.dp))
+            .border(1.dp, colors.border, RoundedCornerShape(20.dp))
             .clickable(onClickLabel = "Open deck", onClick = onOpen)
             .padding(horizontal = 14.dp, vertical = 12.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
         Box(
             Modifier
-                .size(36.dp)
-                .clip(RoundedCornerShape(12.dp))
+                .size(38.dp)
+                .clip(RoundedCornerShape(13.dp))
                 .background(pop),
             contentAlignment = Alignment.Center,
         ) {
@@ -766,7 +766,7 @@ private fun SyncLine(status: CardsStatus, total: Int, onRetry: () -> Unit) {
             Modifier
                 .size(6.dp)
                 .clip(CircleShape)
-                .background(if (live) colors.success else colors.onPopYellow),
+                .background(if (live) colors.success else colors.onPopGold),
         )
         Spacer(Modifier.width(6.dp))
         Text(text, style = CashmereType.small, color = colors.ink)
@@ -952,14 +952,17 @@ private fun SearchRow(hit: SearchHit, lang: AppLang, onClick: () -> Unit) {
 
 // ---------------------------------------------------------------- nav & settings
 
-/** One tab's share of the ink capsule: 252dp interior / 3 slots. */
+/** One tab's share of the ink capsule: 336dp interior / 4 slots. */
 private val NavSlot = 84.dp
 
 /** The ink capsule's inset from its own rounded edge to the row of tabs. */
 private val NavInset = 8.dp
 
+/** Height of the floating glass bar. */
+private val NavBarHeight = 68.dp
+
 /** Frosted-glass blur for the bottom bar track: hides anything behind it. */
-private val BottomNavBlur = 16.dp
+private val BottomNavBlur = 20.dp
 
 /**
  * Liquid-glass bottom bar (Backdrop "Glass Bottom Bar").
@@ -995,6 +998,12 @@ private fun GlassSlidingBar(
     // Default off ⇒ the bottom navigation bar rendering is unchanged.
     pressToScale: Boolean = false,
     modifier: Modifier = Modifier,
+    /** Frost tint laid over the blurred backdrop so tab labels stay legible. */
+    barTint: Color = Color.White.copy(alpha = 0.42f),
+    /** When set, the travelling chip is a solid pill in this colour instead of glass. */
+    chipColor: Color? = null,
+    /** Ink drawn inside the solid chip: icon, label and top gloss. */
+    chipInk: Color = Color.White,
     slots: @Composable RowScope.() -> Unit,
 ) {
     val slide by animateDpAsState(
@@ -1051,38 +1060,60 @@ private fun GlassSlidingBar(
             .height(barHeight)
             .then(pressModifier),
     ) {
-        // Track — clear liquid glass, no tint.
+        // Track — frosted glass with a crisp silhouette. The lift shadow is the
+        // platform's own (so it may sit outside the shape), then the glass is
+        // clipped to the capsule: the blur samples saturated content from
+        // behind and would otherwise bleed a coloured fringe past the edge.
         Box(
             Modifier
                 .matchParentSize()
+                .shadow(
+                    elevation = 20.dp,
+                    shape = RoundedCornerShape(barCorner),
+                    clip = false,
+                    ambientColor = Color.Black.copy(alpha = 0.18f),
+                    spotColor = Color.Black.copy(alpha = 0.26f),
+                )
+                .clip(RoundedCornerShape(barCorner))
                 .drawBackdrop(
                     backdrop = backdrop,
                     shape = { RoundedCornerShape(barCorner) },
                     effects = {
-                        vibrancy()
                         // Real frosted glass: blur whatever is behind the bar so
                         // its text/screenshots aren't readable through it, then
-                        // lens refraction on top. Padding covers the lens edges.
+                        // lens refraction on top. No vibrancy: on a saturated
+                        // lime ground it tints the bar's edges green.
                         blur(BottomNavBlur.toPx())
                         lens(
                             refractionHeight = barLensHeight.toPx(),
                             refractionAmount = barLensAmount.toPx(),
-                            depthEffect = true,
-                            chromaticAberration = true,
+                            depthEffect = false,
                         )
                     },
-                    highlight = { Highlight(width = 1.dp, alpha = 0.55f) },
-                    shadow = {
-                        Shadow(
-                            radius = 22.dp,
-                            color = Color.Black.copy(alpha = 0.34f),
-                        )
-                    },
+                    highlight = { Highlight(width = 1.dp, alpha = 0.7f) },
+                    shadow = null,
                     layerBlock = glassLayerBlock,
                 ),
         )
-        Box(Modifier.matchParentSize().padding(inset)) {
-            // One travelling glass chip, springs to the selected slot.
+        // Frost tint: a thin milk wash over the blur so the tab labels stay
+        // legible whatever scrolls underneath, while the glass still reads.
+        Box(
+            Modifier
+                .matchParentSize()
+                .padding(1.dp)
+                .clip(RoundedCornerShape(barCorner - 1.dp))
+                .background(barTint),
+        )
+        // Clip the moving parts to the track's own silhouette: the pill's soft
+        // shadow must read as depth *inside* the glass, never as a glow that
+        // spills past the bar's edge.
+        Box(
+            Modifier
+                .matchParentSize()
+                .padding(inset)
+                .clip(RoundedCornerShape(barCorner - inset)),
+        ) {
+            // One travelling pill, springs to the selected slot.
             Box(
                 Modifier
                     .offset(x = slide)
@@ -1092,22 +1123,46 @@ private fun GlassSlidingBar(
                 Box(
                     Modifier
                         .fillMaxSize()
-                        .padding(horizontal = 2.dp, vertical = 5.dp)
-                        .drawBackdrop(
-                            backdrop = backdrop,
-                            shape = { RoundedCornerShape(chipCorner) },
-                            effects = {
-                                vibrancy()
-                                lens(
-                                    refractionHeight = chipLensHeight.toPx(),
-                                    refractionAmount = chipLensAmount.toPx(),
+                        .padding(horizontal = 2.dp, vertical = 6.dp)
+                        .then(
+                            if (chipColor != null) {
+                                Modifier
+                                    .clip(RoundedCornerShape(chipCorner))
+                                    .background(chipColor)
+                                    .border(
+                                        width = 1.dp,
+                                        color = chipInk.copy(alpha = 0.12f),
+                                        shape = RoundedCornerShape(chipCorner),
+                                    )
+                            } else {
+                                Modifier.drawBackdrop(
+                                    backdrop = backdrop,
+                                    shape = { RoundedCornerShape(chipCorner) },
+                                    effects = {
+                                        vibrancy()
+                                        lens(
+                                            refractionHeight = chipLensHeight.toPx(),
+                                            refractionAmount = chipLensAmount.toPx(),
+                                        )
+                                    },
+                                    highlight = { Highlight(width = 1.dp, alpha = 0.8f) },
+                                    shadow = null,
+                                    layerBlock = glassLayerBlock,
                                 )
                             },
-                            highlight = { Highlight(width = 1.dp, alpha = 0.8f) },
-                            shadow = null,
-                            layerBlock = glassLayerBlock,
                         ),
-                )
+                ) {
+                    if (chipColor != null) {
+                        // Top gloss: a short, soft light line, not a gradient.
+                        Box(
+                            Modifier
+                                .align(Alignment.TopCenter)
+                                .fillMaxWidth(0.62f)
+                                .height(1.dp)
+                                .background(chipInk.copy(alpha = 0.16f)),
+                        )
+                    }
+                }
             }
             Row(Modifier.fillMaxSize()) { slots() }
         }
@@ -1121,59 +1176,91 @@ private fun GlassBottomBar(
     onSelect: (Int) -> Unit,
     modifier: Modifier = Modifier,
 ) {
-    // Shared liquid-glass sliding bar; 4 slots tile 252dp + inset.
+    val cash = LocalCashmereColors.current
+    val dark = colors.paper.luminance() < 0.5f
+    // Shared liquid-glass sliding bar; 4 slots tile 336dp + inset.
     Box(
         modifier
             .fillMaxWidth()
-            .padding(bottom = 24.dp),
+            .padding(bottom = 22.dp),
         contentAlignment = Alignment.Center,
     ) {
         GlassSlidingBar(
             selected = selected,
             slotCount = 4,
             slotWidth = NavSlot,
+            barHeight = NavBarHeight,
             backdrop = backdrop,
+            barTint = if (dark) {
+                Color(0xFF0B120E).copy(alpha = 0.52f)
+            } else {
+                Color.White.copy(alpha = 0.55f)
+            },
+            chipColor = cash.popLime,
+            chipInk = cash.onPopLime,
         ) {
-            NavTab(R.drawable.ic_grid, "Decks", selected == 0, colors, Modifier.weight(1f)) { onSelect(0) }
-            NavTab(R.drawable.ic_search, "Search", selected == 1, colors, Modifier.weight(1f)) { onSelect(1) }
-            NavTab(R.drawable.ic_mic, "Interview", selected == 2, colors, Modifier.weight(1f)) { onSelect(2) }
-            NavTab(R.drawable.ic_sliders, "Settings", selected == 3, colors, Modifier.weight(1f)) { onSelect(3) }
+            NavTab(
+                R.drawable.ic_grid,
+                "Decks",
+                selected == 0,
+                cash.onPopLime,
+                colors.muted,
+                Modifier.weight(1f),
+            ) { onSelect(0) }
+            NavTab(
+                R.drawable.ic_search,
+                "Search",
+                selected == 1,
+                cash.onPopLime,
+                colors.muted,
+                Modifier.weight(1f),
+            ) { onSelect(1) }
+            NavTab(
+                R.drawable.ic_mic,
+                "Interview",
+                selected == 2,
+                cash.onPopLime,
+                colors.muted,
+                Modifier.weight(1f),
+            ) { onSelect(2) }
+            NavTab(
+                R.drawable.ic_sliders,
+                "Settings",
+                selected == 3,
+                cash.onPopLime,
+                colors.muted,
+                Modifier.weight(1f),
+            ) { onSelect(3) }
         }
     }
 }
+
 @Composable
 private fun NavTab(
     icon: Int,
     label: String,
     active: Boolean,
-    colors: PaperColors,
+    activeInk: Color,
+    inactiveInk: Color,
     modifier: Modifier = Modifier,
     onClick: () -> Unit,
 ) {
-    // Hold the ink for a beat in both directions: it should not turn light while
-    // the white pill is still underneath, nor arrive before the pill does.
-    // Dark theme: the selected tab's icon + label ink is white/whitish so it
-    // stays visible; inactive icons stay as-is.
-    // Light theme: inactive icons use `muted` — the default `navIcon` wash is
-    // too pale to read against the paper-coloured glass pill.
-    val darkSurface = colors.paper.luminance() < 0.5f
+    // Hold the ink for a beat in both directions: it should not turn dark while
+    // the lime pill is still underneath, nor arrive before the pill does.
     val ink by animateColorAsState(
-        // Dark theme: EVERY tab's icon + label is white, selected or not, so
-        // the bar reads on any backdrop. Light theme keeps navActiveInk/muted.
-        targetValue = if (darkSurface) {
-            Color.White
-        } else if (active) {
-            colors.navActiveInk
-        } else {
-            colors.muted
-        },
+        targetValue = if (active) activeInk else inactiveInk,
         animationSpec = tween(durationMillis = 240, delayMillis = 110),
         label = "nav-ink",
     )
-    Row(
+    val iconScale by animateFloatAsState(
+        targetValue = if (active) 1.06f else 1f,
+        animationSpec = spring(dampingRatio = 0.55f, stiffness = Spring.StiffnessMediumLow),
+        label = "nav-icon-scale",
+    )
+    Column(
         modifier
             .fillMaxHeight()
-            .clip(RoundedCornerShape(21.dp))
+            .clip(RoundedCornerShape(22.dp))
             .selectable(
                 selected = active,
                 role = Role.Tab,
@@ -1181,39 +1268,29 @@ private fun NavTab(
                 indication = null,
                 onClick = onClick,
             ),
-        horizontalArrangement = Arrangement.Center,
-        verticalAlignment = Alignment.CenterVertically,
+        horizontalAlignment = Alignment.CenterHorizontally,
+        verticalArrangement = Arrangement.Center,
     ) {
         Icon(
             painter = painterResource(icon),
             contentDescription = null,
             tint = ink,
-            modifier = Modifier.size(16.dp),
+            modifier = Modifier
+                .size(20.dp)
+                .graphicsLayer {
+                    scaleX = iconScale
+                    scaleY = iconScale
+                },
         )
-        // Only the tab under the glider spells its name. The slot keeps its
-        // 72dp width while the label is there, so the pill never has to move
-        // anything around it.
-        AnimatedVisibility(
-            visible = active,
-            enter = fadeIn(tween(durationMillis = 200, delayMillis = 120)) +
-                expandHorizontally(expandFrom = Alignment.Start, animationSpec = tween(220)),
-            exit = fadeOut(tween(durationMillis = 90)) +
-                shrinkHorizontally(shrinkTowards = Alignment.Start, animationSpec = tween(140)),
-        ) {
-            Row(verticalAlignment = Alignment.CenterVertically) {
-                Spacer(Modifier.width(5.dp))
-                Text(
-                    text = label,
-                    style = PaperType.nav,
-                    // Dark theme: selected tab label is white/whitish; light
-                    // theme keeps navActiveInk.
-                    color = if (darkSurface) Color.White else colors.navActiveInk,
-                    maxLines = 1,
-                    softWrap = false,
-                    overflow = TextOverflow.Visible,
-                )
-            }
-        }
+        Spacer(Modifier.height(4.dp))
+        Text(
+            text = label,
+            style = PaperType.nav,
+            color = ink,
+            maxLines = 1,
+            softWrap = false,
+            overflow = TextOverflow.Clip,
+        )
     }
 }
 

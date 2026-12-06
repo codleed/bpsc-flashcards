@@ -728,8 +728,8 @@ private fun OverallScoreTile(score: Int, band: ScorecardQuestionResult.Verdict) 
 private fun VerdictChip(verdict: ScorecardQuestionResult.Verdict) {
     val colors = LocalCashmereColors.current
     val (bg, ink) = when (verdict) {
-        ScorecardQuestionResult.Verdict.CORRECT -> colors.popGreen to colors.onPopGreen
-        ScorecardQuestionResult.Verdict.PARTIAL -> colors.popYellow to colors.onPopYellow
+        ScorecardQuestionResult.Verdict.CORRECT -> colors.popForest to colors.onPopForest
+        ScorecardQuestionResult.Verdict.PARTIAL -> colors.popGold to colors.onPopGold
         ScorecardQuestionResult.Verdict.MISSING -> colors.surface to colors.muted
     }
     Box(

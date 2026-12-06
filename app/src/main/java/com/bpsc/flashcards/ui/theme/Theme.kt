@@ -20,36 +20,36 @@ import com.bpsc.flashcards.R
 /** Jameel Noori Nastaleeq — the proper Nastaliq face for Urdu (subset build, bundled). */
 val NooriNastaliq = FontFamily(Font(R.font.jameel_noori))
 
-// Ink & paper: warm paper, near-black ink, one ballpoint blue. No defaults, no purple.
-val Ballpen = Color(0xFF2B4ECF)
-val BallpenDark = Color(0xFF9DB4FF)
-val Umber = Color(0xFF9A5A2B)
-val UmberDark = Color(0xFFD9A06B)
+// Citrus Grove: forest-green action, pale lime-wash ground, autumn orange accent.
+val Ballpen = Color(0xFF1F5C3A)
+val BallpenDark = Color(0xFFBEF264)
+val Umber = Color(0xFFC2410C)
+val UmberDark = Color(0xFFF0B429)
 
 val BpscLightColors = lightColorScheme(
     primary = Ballpen,
     onPrimary = Color(0xFFFFFFFF),
-    background = Color(0xFFFAF6EF),
-    onBackground = Color(0xFF1E211D),
-    surface = Color(0xFFFFFDF8),
-    onSurface = Color(0xFF1E211D),
-    surfaceVariant = Color(0xFFF1EADC),
-    onSurfaceVariant = Color(0xFF5A5F55),
-    outline = Color(0xFF8C9084),
-    outlineVariant = Color(0xFFE0D7C2),
+    background = Color(0xFFF3F5E7),
+    onBackground = Color(0xFF14201A),
+    surface = Color(0xFFFFFFFF),
+    onSurface = Color(0xFF14201A),
+    surfaceVariant = Color(0xFFE9EDDB),
+    onSurfaceVariant = Color(0xFF5E6B5A),
+    outline = Color(0xFF7F8C78),
+    outlineVariant = Color(0xFFE0E6D1),
 )
 
 val BpscDarkColors = darkColorScheme(
     primary = BallpenDark,
-    onPrimary = Color(0xFF101426),
-    background = Color(0xFF141610),
-    onBackground = Color(0xFFEDE8DB),
-    surface = Color(0xFF1C1F17),
-    onSurface = Color(0xFFEDE8DB),
-    surfaceVariant = Color(0xFF23261E),
-    onSurfaceVariant = Color(0xFFADB0A2),
-    outline = Color(0xFF7E8275),
-    outlineVariant = Color(0xFF333827),
+    onPrimary = Color(0xFF1A2E05),
+    background = Color(0xFF0E1512),
+    onBackground = Color(0xFFEDF2E4),
+    surface = Color(0xFF16211C),
+    onSurface = Color(0xFFEDF2E4),
+    surfaceVariant = Color(0xFF1B2A22),
+    onSurfaceVariant = Color(0xFF9AA694),
+    outline = Color(0xFF7F8C78),
+    outlineVariant = Color(0xFF2A3A30),
 )
 
 object InkType {
@@ -99,10 +99,10 @@ object InkType {
 }
 
 val BpscShapes = Shapes(
-    extraSmall = RoundedCornerShape(4.dp),
-    small = RoundedCornerShape(6.dp),
-    medium = RoundedCornerShape(10.dp),
-    large = RoundedCornerShape(14.dp),
+    extraSmall = RoundedCornerShape(8.dp),
+    small = RoundedCornerShape(12.dp),
+    medium = RoundedCornerShape(18.dp),
+    large = RoundedCornerShape(26.dp),
 )
 
 @Composable

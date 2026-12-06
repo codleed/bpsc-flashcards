@@ -46,12 +46,13 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
 /**
- * Cashmere tokens (Better Design catalog) for the home screen: warm cream ground,
- * crisp white cards with hairline borders, flat near-black pill buttons and the
- * playful blue/green/orange/yellow/purple accent "pops".
+ * "Citrus Grove" tokens for the app chrome: a pale lime-wash ground, crisp
+ * white cards, near-black green ink, a forest-green action colour, autumn
+ * orange and lime accents. One solid deep-green hero card carries the
+ * resume-practice action — no gradients anywhere.
  *
- * The system exports light values only, so the dark scheme below is the same
- * warm-neutral family (hue ~85) with the primary inverted to a cream pill.
+ * Both schemes are authored here; the dark one keeps the same hues on a
+ * green-black ground.
  */
 
 @Immutable
@@ -65,75 +66,94 @@ data class CashmereColors(
     /** Muted surface: progress tracks and secondary fills. */
     val surface: Color,
     val surfaceAccent: Color,
-    /** Main action fill (near-black pill in light, cream pill in dark). */
+    /** Main action fill (forest green in light, lime in dark). */
     val primary: Color,
     val onPrimary: Color,
     val success: Color,
-    val popBlue: Color,
-    val onPopBlue: Color,
-    val popGreen: Color,
-    val onPopGreen: Color,
+    /** The one loud surface: a solid deep-green card. */
+    val hero: Color,
+    val onHero: Color,
+    /** Progress fill and primary action inside the hero. */
+    val heroAccent: Color,
+    val onHeroAccent: Color,
+    val popLime: Color,
+    val onPopLime: Color,
+    val popForest: Color,
+    val onPopForest: Color,
     val popOrange: Color,
     val onPopOrange: Color,
-    val popYellow: Color,
-    val onPopYellow: Color,
-    val popPurple: Color,
-    val onPopPurple: Color,
+    val popGold: Color,
+    val onPopGold: Color,
+    val popOlive: Color,
+    val onPopOlive: Color,
 ) {
-    /** Pop chips keep their light pairing in both themes: light ground, deep text. */
+    /** Pop chips keep their pairing in both themes. */
     fun pop(index: Int): Pair<Color, Color> = when (index % 5) {
-        0 -> popBlue to onPopBlue
-        1 -> popGreen to onPopGreen
+        0 -> popLime to onPopLime
+        1 -> popForest to onPopForest
         2 -> popOrange to onPopOrange
-        3 -> popYellow to onPopYellow
-        else -> popPurple to onPopPurple
+        3 -> popGold to onPopGold
+        else -> popOlive to onPopOlive
     }
+
+    /** Secondary text on the hero card. */
+    val onHeroMuted: Color get() = onHero.copy(alpha = 0.80f)
+    val onHeroTrack: Color get() = onHero.copy(alpha = 0.24f)
+    val onHeroLine: Color get() = onHero.copy(alpha = 0.45f)
 }
 
 val LightCashmere = CashmereColors(
-    ground = Color(0xFFF3F0EB),
+    ground = Color(0xFFF3F5E7),
     card = Color(0xFFFFFFFF),
-    ink = Color(0xFF32302D),
-    muted = Color(0xFF74716C),
-    border = Color(0xFFE2DFD9),
-    surface = Color(0xFFEBE7DF),
-    surfaceAccent = Color(0xFFE7E2D9),
-    primary = Color(0xFF1F1E1C),
-    onPrimary = Color(0xFFFBFAF8),
-    success = Color(0xFF05893E),
-    popBlue = Color(0xFFCDE9FF),
-    onPopBlue = Color(0xFF075EA9),
-    popGreen = Color(0xFFC9F1D0),
-    onPopGreen = Color(0xFF015D2D),
-    popOrange = Color(0xFFFFDDCF),
-    onPopOrange = Color(0xFFB93004),
-    popYellow = Color(0xFFFDEEC1),
-    onPopYellow = Color(0xFF845A0F),
-    popPurple = Color(0xFFE5DFFF),
-    onPopPurple = Color(0xFF624EB7),
+    ink = Color(0xFF14201A),
+    muted = Color(0xFF5E6B5A),
+    border = Color(0xFFE0E6D1),
+    surface = Color(0xFFE9EDDB),
+    surfaceAccent = Color(0xFFDDE4C7),
+    primary = Color(0xFF1F5C3A),
+    onPrimary = Color(0xFFFFFFFF),
+    success = Color(0xFF2F6B1E),
+    hero = Color(0xFF173D29),
+    onHero = Color(0xFFFFFFFF),
+    heroAccent = Color(0xFFBEF264),
+    onHeroAccent = Color(0xFF1A2E05),
+    popLime = Color(0xFFBEF264),
+    onPopLime = Color(0xFF1A2E05),
+    popForest = Color(0xFF1F5C3A),
+    onPopForest = Color(0xFFFFFFFF),
+    popOrange = Color(0xFFC2410C),
+    onPopOrange = Color(0xFFFFFFFF),
+    popGold = Color(0xFFF0B429),
+    onPopGold = Color(0xFF2A1A00),
+    popOlive = Color(0xFF556B2F),
+    onPopOlive = Color(0xFFFFFFFF),
 )
 
 val DarkCashmere = CashmereColors(
-    ground = Color(0xFF201E1A),
-    card = Color(0xFF282622),
-    ink = Color(0xFFECE8E0),
-    muted = Color(0xFF9C968A),
-    border = Color(0xFF3B3833),
-    surface = Color(0xFF302D29),
-    surfaceAccent = Color(0xFF35322D),
-    primary = Color(0xFFECE8E0),
-    onPrimary = Color(0xFF211F1B),
-    success = Color(0xFF2FBF6B),
-    popBlue = Color(0xFFCDE9FF),
-    onPopBlue = Color(0xFF075EA9),
-    popGreen = Color(0xFFC9F1D0),
-    onPopGreen = Color(0xFF015D2D),
-    popOrange = Color(0xFFFFDDCF),
-    onPopOrange = Color(0xFFB93004),
-    popYellow = Color(0xFFFDEEC1),
-    onPopYellow = Color(0xFF845A0F),
-    popPurple = Color(0xFFE5DFFF),
-    onPopPurple = Color(0xFF624EB7),
+    ground = Color(0xFF0E1512),
+    card = Color(0xFF16211C),
+    ink = Color(0xFFEDF2E4),
+    muted = Color(0xFF9AA694),
+    border = Color(0xFF2A3A30),
+    surface = Color(0xFF1B2A22),
+    surfaceAccent = Color(0xFF223329),
+    primary = Color(0xFFBEF264),
+    onPrimary = Color(0xFF1A2E05),
+    success = Color(0xFF8BD450),
+    hero = Color(0xFF1F5C3A),
+    onHero = Color(0xFFFFFFFF),
+    heroAccent = Color(0xFFBEF264),
+    onHeroAccent = Color(0xFF1A2E05),
+    popLime = Color(0xFFBEF264),
+    onPopLime = Color(0xFF1A2E05),
+    popForest = Color(0xFF1F5C3A),
+    onPopForest = Color(0xFFFFFFFF),
+    popOrange = Color(0xFFC2410C),
+    onPopOrange = Color(0xFFFFFFFF),
+    popGold = Color(0xFFF0B429),
+    onPopGold = Color(0xFF2A1A00),
+    popOlive = Color(0xFF556B2F),
+    onPopOlive = Color(0xFFFFFFFF),
 )
 
 @Composable
@@ -142,36 +162,39 @@ fun rememberCashmereColors(dark: Boolean): CashmereColors = if (dark) DarkCashme
 val LocalCashmereColors = staticCompositionLocalOf { LightCashmere }
 
 /**
- * Home type scale on the app's bundled faces: Fraunces carries the display
- * identity, Instrument the interface text.
+ * App type scale on the bundled Instrument grotesk. Display and titles are
+ * semi-bold with tight tracking for a bolder, more energetic read; Urdu falls
+ * back to Nastaliq through [urduAware].
  */
 object CashmereType {
     val display = TextStyle(
-        fontFamily = FrauncesTitle,
-        fontWeight = FontWeight.Medium,
-        fontSize = 44.sp,
-        lineHeight = 48.sp,
-        letterSpacing = (-1).sp,
+        fontFamily = Instrument,
+        fontWeight = FontWeight.SemiBold,
+        fontSize = 46.sp,
+        lineHeight = 50.sp,
+        letterSpacing = (-1.8).sp,
         fontFeatureSettings = "tnum",
     )
     val screenTitle = TextStyle(
-        fontFamily = FrauncesTitle,
-        fontWeight = FontWeight.Medium,
-        fontSize = 28.sp,
-        lineHeight = 32.sp,
-        letterSpacing = (-0.5).sp,
+        fontFamily = Instrument,
+        fontWeight = FontWeight.SemiBold,
+        fontSize = 30.sp,
+        lineHeight = 34.sp,
+        letterSpacing = (-0.9).sp,
     )
     val cardTitle = TextStyle(
         fontFamily = Instrument,
         fontWeight = FontWeight.SemiBold,
         fontSize = 16.sp,
         lineHeight = 20.sp,
+        letterSpacing = (-0.2).sp,
     )
     val rowTitle = TextStyle(
         fontFamily = Instrument,
         fontWeight = FontWeight.SemiBold,
         fontSize = 15.sp,
         lineHeight = 19.sp,
+        letterSpacing = (-0.1).sp,
     )
     val body = TextStyle(
         fontFamily = Instrument,
@@ -214,8 +237,8 @@ object CashmereType {
     )
 }
 
-/** Deep brick from the destructive hue, darkened until it reads as text on cream. */
-val CashmereError = Color(0xFFB2300A)
+/** Deep crimson from the destructive hue, darkened until it reads as text. */
+val CashmereError = Color(0xFFC0261B)
 
 private val ArabicRange: CharRange = '\u0600'..'\u06FF'
 
@@ -232,11 +255,11 @@ fun urduAware(text: String, base: TextStyle): TextStyle =
         base
     }
 
-/** White card on the cream ground: hairline border, Cashmere radius. */
+/** White card on the lavender ground: hairline border, bold radius. */
 @Composable
 fun CashmereCard(
     modifier: Modifier = Modifier,
-    radius: Dp = 20.dp,
+    radius: Dp = 24.dp,
     padding: PaddingValues = PaddingValues(0.dp),
     content: @Composable ColumnScope.() -> Unit,
 ) {
@@ -264,9 +287,9 @@ fun CashmereSection(
     Column(
         modifier
             .fillMaxWidth()
-            .clip(RoundedCornerShape(20.dp))
+            .clip(RoundedCornerShape(24.dp))
             .background(colors.card)
-            .border(1.dp, colors.border, RoundedCornerShape(20.dp))
+            .border(1.dp, colors.border, RoundedCornerShape(24.dp))
             .padding(horizontal = 16.dp, vertical = 14.dp),
     ) {
         Row(verticalAlignment = Alignment.CenterVertically) {
@@ -296,9 +319,9 @@ internal fun PrimaryButton(
         modifier
             .fillMaxWidth()
             .heightIn(min = 48.dp)
-            .clip(RoundedCornerShape(24.dp))
+            .clip(RoundedCornerShape(26.dp))
             .background(if (enabled) colors.primary else colors.surface)
-            .border(1.dp, if (enabled) colors.primary else colors.border, RoundedCornerShape(24.dp))
+            .border(1.dp, if (enabled) colors.primary else colors.border, RoundedCornerShape(26.dp))
             .clickable(enabled = enabled, onClick = onClick)
             .padding(horizontal = 20.dp, vertical = 13.dp),
         contentAlignment = Alignment.Center,
@@ -347,7 +370,7 @@ fun CashmereSegmented(
         modifier
             .fillMaxWidth()
             .height(48.dp)
-            .clip(RoundedCornerShape(24.dp))
+            .clip(RoundedCornerShape(26.dp))
             .background(colors.surface)
             .padding(4.dp),
         horizontalArrangement = Arrangement.spacedBy(4.dp),
@@ -405,9 +428,9 @@ internal fun CashmereField(
         modifier
             .fillMaxWidth()
             .heightIn(min = 56.dp)
-            .clip(RoundedCornerShape(16.dp))
+            .clip(RoundedCornerShape(18.dp))
             .background(colors.card)
-            .border(width = if (focused || isError) 1.5.dp else 1.dp, color = borderColor, shape = RoundedCornerShape(16.dp))
+            .border(width = if (focused || isError) 1.5.dp else 1.dp, color = borderColor, shape = RoundedCornerShape(18.dp))
             .padding(start = 16.dp, end = if (trailingIcon != null) 4.dp else 16.dp, top = 8.dp, bottom = 8.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {

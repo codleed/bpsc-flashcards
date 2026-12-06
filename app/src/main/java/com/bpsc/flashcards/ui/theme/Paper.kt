@@ -12,9 +12,9 @@ import androidx.compose.ui.unit.sp
 import com.bpsc.flashcards.R
 
 /**
- * The home design's material: warm paper, near-black ink, one deep green, one
- * marigold. Values come straight from the Home-html reference artboard; treat
- * that file as the source of truth when touching this screen.
+ * "Voltage" material: a cool lavender ground, deep indigo ink, one electric
+ * indigo action colour and one crimson accent. This replaces the old warm
+ * paper look everywhere the study screen and the nav bar read their tokens.
  */
 
 val FrauncesDisplay = FontFamily(Font(R.font.fraunces_display, FontWeight.Medium))
@@ -32,16 +32,18 @@ data class PaperColors(
     val paper: Color,
     val ink: Color,
     val muted: Color,
+    /** Solid forest green: the "got it" rating and the selected nav chip. */
     val green: Color,
-    val yellow: Color,
+    /** Autumn orange: the reveal action and other emphasis fills. */
+    val accent: Color,
     val sand: Color,
     val cream: Color,
     /** The solid dark tile in the two-up row; stays dark in both themes. */
     val inkCard: Color,
-    /** Label green: deep on paper, lifted for dark surfaces. */
+    /** Accent green for labels, progress and eyebrows. */
     val greenText: Color,
-    /** Text on the marigold surfaces; always dark, in both themes. */
-    val onYellow: Color,
+    /** Text on the autumn-orange surfaces. */
+    val onAccent: Color,
     val navBg: Color,
     val navActive: Color,
     val navActiveInk: Color,
@@ -52,9 +54,9 @@ data class PaperColors(
     val onGreenLine: Color get() = cream.copy(alpha = 0.20f)
     val onGreenBorder: Color get() = cream.copy(alpha = 0.50f)
 
-    /** Secondary text on the marigold card. */
-    val onYellowMuted: Color get() = onYellow.copy(alpha = 0.72f)
-    val onYellowLine: Color get() = onYellow.copy(alpha = 0.20f)
+    /** Secondary text on the autumn-orange card. */
+    val onAccentMuted: Color get() = onAccent.copy(alpha = 0.72f)
+    val onAccentLine: Color get() = onAccent.copy(alpha = 0.20f)
 
     /** Secondary text on the ink card. */
     val onInkMuted: Color get() = cream.copy(alpha = 0.70f)
@@ -62,37 +64,37 @@ data class PaperColors(
 }
 
 val LightPaper = PaperColors(
-    paper = Color(0xFFF4F0E6),
-    ink = Color(0xFF181816),
-    muted = Color(0xFF6E6A5E),
-    green = Color(0xFF1E4D3B),
-    yellow = Color(0xFFF0B93A),
-    sand = Color(0xFFE6E0CF),
-    cream = Color(0xFFF4F0E6),
-    inkCard = Color(0xFF181816),
-    greenText = Color(0xFF1E4D3B),
-    onYellow = Color(0xFF181816),
-    navBg = Color(0xFF181816),
-    navActive = Color(0xFFF4F0E6),
-    navActiveInk = Color(0xFF181816),
-    navIcon = Color(0xFFCFCABB),
+    paper = Color(0xFFF3F5E7),
+    ink = Color(0xFF14201A),
+    muted = Color(0xFF5E6B5A),
+    green = Color(0xFF1F5C3A),
+    accent = Color(0xFFC2410C),
+    sand = Color(0xFFFFFFFF),
+    cream = Color(0xFFFFFFFF),
+    inkCard = Color(0xFF14201A),
+    greenText = Color(0xFF1F5C3A),
+    onAccent = Color(0xFFFFFFFF),
+    navBg = Color(0xFF14201A),
+    navActive = Color(0xFFFFFFFF),
+    navActiveInk = Color(0xFFFFFFFF),
+    navIcon = Color(0xFFA9B39C),
 )
 
 val DarkPaper = PaperColors(
-    paper = Color(0xFF12140F),
-    ink = Color(0xFFEDE8DB),
-    muted = Color(0xFFA6A18F),
-    green = Color(0xFF23523D),
-    yellow = Color(0xFFF0B93A),
-    sand = Color(0xFF23261E),
-    cream = Color(0xFFF4F0E6),
-    inkCard = Color(0xFF2C2F26),
-    greenText = Color(0xFF8CC3A6),
-    onYellow = Color(0xFF181816),
-    navBg = Color(0xFF23261E),
-    navActive = Color(0xFFEDE8DB),
-    navActiveInk = Color(0xFF12140F),
-    navIcon = Color(0xFF8F8A7B),
+    paper = Color(0xFF0E1512),
+    ink = Color(0xFFEDF2E4),
+    muted = Color(0xFF9AA694),
+    green = Color(0xFF2A6E46),
+    accent = Color(0xFFC2410C),
+    sand = Color(0xFF16211C),
+    cream = Color(0xFFFFFFFF),
+    inkCard = Color(0xFF1B2A22),
+    greenText = Color(0xFFBEF264),
+    onAccent = Color(0xFFFFFFFF),
+    navBg = Color(0xFF16211C),
+    navActive = Color(0xFFEDF2E4),
+    navActiveInk = Color(0xFFFFFFFF),
+    navIcon = Color(0xFF7F8C78),
 )
 
 @Composable
@@ -114,43 +116,47 @@ object PaperType {
         lineHeight = 16.sp,
     )
     val title = TextStyle(
-        fontFamily = FrauncesTitle,
-        fontWeight = FontWeight.Medium,
-        fontSize = 40.sp,
+        fontFamily = Instrument,
+        fontWeight = FontWeight.SemiBold,
+        fontSize = 38.sp,
         lineHeight = 42.sp,
-        letterSpacing = (-0.8).sp,
+        letterSpacing = (-1.2).sp,
     )
     val heroTitle = TextStyle(
-        fontFamily = FrauncesText,
-        fontWeight = FontWeight.Medium,
+        fontFamily = Instrument,
+        fontWeight = FontWeight.SemiBold,
         fontSize = 20.sp,
-        lineHeight = 22.sp,
+        lineHeight = 24.sp,
+        letterSpacing = (-0.3).sp,
     )
     val heroNumber = TextStyle(
-        fontFamily = FrauncesDisplay,
-        fontWeight = FontWeight.Medium,
+        fontFamily = Instrument,
+        fontWeight = FontWeight.SemiBold,
         fontSize = 76.sp,
-        lineHeight = 68.sp,
-        letterSpacing = (-3).sp,
+        lineHeight = 70.sp,
+        letterSpacing = (-3.5).sp,
         fontFeatureSettings = "tnum",
     )
     val featuredTitle = TextStyle(
-        fontFamily = FrauncesText,
-        fontWeight = FontWeight.Medium,
+        fontFamily = Instrument,
+        fontWeight = FontWeight.SemiBold,
         fontSize = 19.sp,
         lineHeight = 24.sp,
+        letterSpacing = (-0.3).sp,
     )
     val cardTitle = TextStyle(
-        fontFamily = FrauncesText,
-        fontWeight = FontWeight.Medium,
+        fontFamily = Instrument,
+        fontWeight = FontWeight.SemiBold,
         fontSize = 20.sp,
-        lineHeight = 23.sp,
+        lineHeight = 24.sp,
+        letterSpacing = (-0.3).sp,
     )
     val bigCount = TextStyle(
-        fontFamily = FrauncesText,
-        fontWeight = FontWeight.Medium,
+        fontFamily = Instrument,
+        fontWeight = FontWeight.SemiBold,
         fontSize = 26.sp,
-        lineHeight = 28.sp,
+        lineHeight = 30.sp,
+        letterSpacing = (-0.5).sp,
         fontFeatureSettings = "tnum",
     )
     val small = TextStyle(
@@ -198,10 +204,11 @@ object PaperType {
         lineHeight = 22.sp,
     )
     val question = TextStyle(
-        fontFamily = FrauncesText,
+        fontFamily = Instrument,
         fontWeight = FontWeight.Medium,
         fontSize = 18.sp,
-        lineHeight = 24.sp,
+        lineHeight = 26.sp,
+        letterSpacing = (-0.2).sp,
     )
     val body = TextStyle(
         fontFamily = Instrument,
@@ -212,7 +219,8 @@ object PaperType {
     val nav = TextStyle(
         fontFamily = Instrument,
         fontWeight = FontWeight.SemiBold,
-        fontSize = 13.sp,
-        lineHeight = 16.sp,
+        fontSize = 10.5.sp,
+        lineHeight = 13.sp,
+        letterSpacing = 0.sp,
     )
 }
