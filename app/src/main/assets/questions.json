@@ -4977,6 +4977,14 @@
      "q_ur": "پاکستان بننے میں جمالیوں کا کیا کردار تھا؟",
      "a_ur": "جمالی قبائل نے پاکستان تحریک میں حصہ لیا؛ جعفر جمالی قائداعظم کے قریبی ساتھی اور سندھ میں مسلم لیگ کے رہنما تھے؛ بلوچستان کی علاقوں کے الحاق کی وکالت کی۔",
      "id": "c296af677157b00badafcb7f4b46558d090d8024208c4c73c490f4da8706553e"
+    },
+    {
+     "n": 130,
+     "q": "What is the distance from Kech (Turbat) to Tump?",
+     "a": "Tump is a town in Kech district on the Turbat–Gwadar road (towards Gwadar and the Iranian border); it is roughly 25–35 km from Turbat city by road. Verify the exact kilometre figure before the interview (road signs/GPS differ).",
+     "q_ur": "کیچ (توربت) سے ٹمپ کا فاصلہ کتنا ہے؟",
+     "a_ur": "ٹمپ کیچ ضلع کا ایک شہر ہے، توربت–گوادر سڑک پر (گوادر اور ایرانی سرحد کی طرف)؛ توربت شہر سے سڑک کے حساب سے تقریباً 25–35 کلومیٹر۔ اندازہ سے پہلۂ کلومیٹر گنے کی تصدیق کریں۔",
+     "id": "a1c0cc130839949f8c8e2635f2ac84b1796a2f350a2652037f5c607c548b8aa8"
     }
    ]
   },
@@ -8919,6 +8927,22 @@
      "q_ur": "اسکول طلبہ کو سائبر سیکیورٹی کیسے سکھائیں گے؟",
      "a_ur": "عمر کے مطابق، عادت سے آغاز: مضبوط پاس ورڈ + مینیجر، OTP/PIN ہمیشہ شیئر نہ کریں، فشنگ لنک پہچان، پبلک وائی فائی کے خطرات، سوشل میڈیا پرائیویسی، ہیک ہونے پر کیا کریں (والدین/استاد کو بتائیں، پاس ورڈ بدلیں)۔ طریقے: رول پلے (جھوٹی ای میل)، پاکستانی اصل کیسز، فشنگ صفحے کا مظاہرہ، پوسٹر پروجیکٹ — عملی، صرف لیچر نہیں۔",
      "id": "0dda7991b9b614c3fe9fff1b983dca71bfd22e78573e87dca967ca622582074a"
+    },
+    {
+     "n": 123,
+     "q": "What is LMS and how would you implement it in your school?",
+     "a": "LMS (Learning Management System) is software that delivers lessons, collects assignments, runs quizzes and tracks student progress — e.g., Google Classroom, Moodle, Microsoft Teams, Canvas. Implementation in a school: start free (Google Classroom), train teachers, upload notes and videos, digital attendance, quizzes/assignments with instant feedback, involve parents, keep offline copies for weak internet.",
+     "q_ur": "ایل ایم ایس کیا ہے؟ اسکول میں کیسے نافذ کریں؟",
+     "a_ur": "ایل ایم ایس (لرننگ مینجمنٹ سسٹم) سافٹ ویئر ہے جو اسباق دیتی ہے، اسائنمنٹ جمع کرتا، کوئز چلاتا اور طلبہ کی پیش رپی کرتا ہے — جیسے گوگل کلاس روم، موڈل، مائیکروسافٹ ٹیمز۔ نفاذ: مفت ٹول سے شروع، اساتذہ کو ٹریننگ، نوٹس/ویڈیوز اپ لوڈ، ڈیجیٹل حاضری، کوئز/اسائنمنٹ فوری فیڈبیک کے ساتھ، والدین کو ملا کر، کمزور انٹرنیٹ کے لیے آف لائن کاپی۔",
+     "id": "6a1b29b91fcd2f83a334f720ad15b40cb4f4fea2f471166a627012584092188c"
+    },
+    {
+     "n": 124,
+     "q": "How can non-IT subject teachers use projectors, diagrams, charts and flowcharts to clear concepts?",
+     "a": "Visual aids work: project a lesson instead of writing on the board; use diagrams for parts (a plant, a map, a machine); charts to compare (crop seasons, rulers, budget); flowcharts for step-by-step processes (water cycle, how a bill becomes law, solving an equation). Tips: one idea per slide, big images, local-language labels, ask students to redraw it. My role as IT teacher: train them, share ready-made slides/diagrams and simple animations, and co-teach lab sessions.",
+     "q_ur": "غیر آئی ٹی اساتذہ پروجیکٹر، ڈایگرام، چارٹ، فلو چارٹ سے تصور کیسے صاف کریں؟",
+     "a_ur": "بصری اسباب اثر کرتے ہیں: بورڈ کی جگہ پراجیکٹر پر سبق؛ حصوں کے لیے ڈایگرام (پودا، نقشہ، مشین)؛ موازنے کے لیے چارٹ (فصلیں، حکمران، بجٹ)؛ مرحلہ بہ مرحلہ عمل کے لیے فلو چارٹ (آب کا چکر، قانون بننے کا طریقہ، مساوات حل کرنا)۔ اشارے: ایک سلائیڈ ایک خیال، بڑی تصاویر، مقامی زبان کی لیبلز، طلبہ سے دوبارہ بنوائیں۔ میرا کردار: ٹریننگ، تیار سلائیڈز/ڈایگرامز کی دستیابی، شریک پراکٹیکل۔",
+     "id": "da73ae96a2d6521ea5158dd382538631d936cb721de72a51fcb026a2f90586ca"
     }
    ]
   },
@@ -10348,6 +10372,22 @@
      "q_ur": "وہ کھلاڑی جس نے گول کیا؟ (کون سا گول؟)",
      "a_ur": "اس سوال کے لیے میچ کا تعین ضروری۔ 2026 فیفا ورلڈ کپ فائنال (19 جولائی 2026، نیو یارک) میں: فران ٹورس نے 106 ویں منٹ میں ارجنٹائن ہیٹکہ اسپین کا فیصلہ کن گول کیا — اسپین کا دوسرا ٹائٹل۔",
      "id": "587c5dd89e50f73fe337d75d8d7da6abe70766733a44df3e1b65c2ce535a4361"
+    },
+    {
+     "n": 187,
+     "q": "What important IT event happened on 11 December in history?",
+     "a": "On 11 December 1946 Sir Frederick Williams received a patent for the Williams tube — the first practical random-access memory (RAM) device. Developed at Manchester University, it stored bits as dots and dashes of electric charge on a cathode-ray screen and became the main memory of early machines like the IBM 701. (Some also note 11 Dec 1994 — the idea for SETI@home was born; and 11 Dec 1972 Apollo 17's lunar landing.)",
+     "q_ur": "11 دسمبر کو آئی ٹی کی تاریخ میں کیا اہم واقعہ ہوا؟",
+     "a_ur": "11 دسمبر 1946 کو سر فریڈرک ولیمز کو ولیمز ٹیوب کا پیٹنٹ ملا — پہلی عملی رینڈم ایکسیس میموری (RAM) ڈیوائس؛ مانچسٹر یونیورسٹی میں بنی؛ بٹس کیپیٹیو اسکرین پر برقی چارج کے نقطوں کے طور پر محفوظ ہوتے تھے؛ آئی بی ایم 701 جیسی پہلی مشینوں کی میموری یہی تھی۔ (11 دسمبر 1994 SETI@home کے خیال کا جنم بھی)۔",
+     "id": "36c20abfe5bd3018bef976e9262525633641d2b1d0ddefe94f5cf73501238aae"
+    },
+    {
+     "n": 188,
+     "q": "What is the GT Summit (likely GITEX Global 2026)?",
+     "a": "If the panel meant GITEX Global — it is a major technology summit/expo held at Dubai World Trade Centre from 7–11 December 2026 (46th edition), with AI, cloud, cybersecurity and startups at the centre; Pakistan's tech companies exhibited in 'Tech Destination Pakistan' and the State Minister for IT and Telecom represented the government. If they meant another 'summit', ask for clarification.",
+     "q_ur": "جی ٹی سمٹ (GITEX Global 2026) کیا ہے؟",
+     "a_ur": "اگر مراد GITEX Global ہے — دبئی ورلڈ ٹریڈ سینٹر میں 7–11 دسمبر 2026 تک (46th ایڈیشن)؛ مرکزی موضوع: AI، کلاؤڈ، سائبر سیکیورٹی، اسٹارٹ اپس؛ پاکستان کے کمپنیاں 'ٹیک ڈیسٹینیشن پاکستان' میں نمائش کر رہی تھیں؛ وفاقی وزیرِ آئی ٹی نے حکومت کی نمائندگی کی۔ دیگر مراد ہو تو وضاحت مانگیں۔",
+     "id": "c023f0944f8f10ca3f02e975ae823cbede221b3765806ae60f7bdacf890c2586"
     }
    ]
   },
@@ -11015,6 +11055,14 @@
      "q_ur": "پی ڈی ایم اے کیا ہے اور کیا کرتی ہے؟",
      "a_ur": "صوبائی ڈیزاسٹر مینجمنٹ اتھارٹی — آفات کی تیاری، ریسکیو، ریلیف کی تقسیم، نقصان کا جائزہ، بحالی؛ این ڈی ایم اے اور ضلعی انتظامیہ کے ساتھ مل کر کام کرتی ہے۔",
      "id": "f9409a9066cba212b439835ef5147b5da0703b4bddb263ca889e45f5ae0357d7"
+    },
+    {
+     "n": 90,
+     "q": "Freelancing: which countries were your clients from, how much did you earn monthly, and what services did you give?",
+     "a": "Model answer: my clients were mostly from the USA, UK, Canada, Australia and the UAE (some EU); monthly earnings as a freelancer range from about $200 (beginner) to $1,000+ (with a long-term client) — be honest about your own figure; services I provided: web development (WordPress), graphic/logo design, video editing, SEO, content writing and small mobile apps. Give one named example project when the panel asks for proof.",
+     "q_ur": "فری لانسنگ: کلائنٹس کس ملک کے، ماہانہ کتنی کمائی، کون سی خدمات دیں؟",
+     "a_ur": "نمونہ جواب: کلائنٹس زیادہ تر امریکہ، برطانیہ، کینیڈا، آسٹریلیا، یو اے ای (کچھ یو یو)؛ ماہانہ کمائی فری لانسر کے طور پر تقریباً $200 (ابتدائی) سے $1,000+ (مستقل کلائنٹ) — اپنا اصل عدد دیں؛ خدمات: ویب ڈویلپمنٹ (ورڈ پریس)، گرافک/لوگو ڈیزائن، ویڈیو ایڈیٹنگ، SEO، کنٹینٹ رائٹنگ، چھوٹی موبائل ایپس؛ ثبوت کے لیے ایک پروجیکٹ کا نام دیں۔",
+     "id": "daa6bd0fb20b745482302c5144ca2bddc26ab0083aeb82b827d704bcf1dfd456"
     }
    ]
   }
