@@ -3992,6 +3992,14 @@
      "q_ur": "ایجوکیشن ڈپارٹمنٹ میں JVT پوسٹ کیا ہے؟",
      "a_ur": "JVT عموماً 'جونئر ووکیشنل ٹیچر' — صوبائی تعلیمی محکموں (بلوچستان سمیت) میں ٹیکنیکل/ووکیشنل تدریسی پوسٹ، عام طور پر ٹریڈز (الیکٹریشن، کمپیوٹر، کارخانگی) سیکھاتی ہے۔ صرف توسیع اور اہلیت کی تصدیق محکمے کے تازہ نوٹیفکیشن سے کریں — بلوچستان کے موجودہ JVT اسکیم میں میری تصدیق نہیں ہوسکی۔",
      "id": "a23cdbec7059447498715083b92a7ed026cda4e94893352d2de87214076dc716"
+    },
+    {
+     "n": 238,
+     "q": "What are banks and what services do they provide?",
+     "a": "A bank is a licensed financial institution that takes deposits and lends money — it connects people with surplus money to those who need it. Types in Pakistan: commercial banks (HBL, UBL, MCB, NBP), Islamic banks (Meezan, Bank Alfalah Islamic), microfinance banks, and the central bank (State Bank of Pakistan). Services: savings/current accounts, chequebooks, ATM/debit cards, mobile & internet banking, funds transfer, loans and mortgages, lockers, bills and international remittance.",
+     "q_ur": "بینک کیا ہے اور کون کی خدمات دیتا ہے؟",
+     "a_ur": "بینک مالی ادارہ ہے جو رقم جمع کرتا اور قرض دیتا ہے — ضرورت سے زائد رکنے والی رقم کو درکار رکھنے والوں سے جوڑتا ہے۔ پاکستان میں: کمرشل بینکس (ایچ بی ایل، یو بی ایل، ایم سی بی، نیشنل)، اسلامی بینکس (میزان)، مائیکرو فنانس، مرکزی بینک (اسٹیٹ بینک)۔ خدمات: اکاؤنٹس، چیک بک، ATM/ڈیبٹ کارڈ، موبائل و انٹرنیٹ بینکنگ، حوالہ، قرض، لاکر، بل۔",
+     "id": "ab43bae5830270d9fc9a1643cd1501147edf399e320c515ca9333f4c17ef923b"
     }
    ]
   },
@@ -8943,6 +8951,14 @@
      "q_ur": "غیر آئی ٹی اساتذہ پروجیکٹر، ڈایگرام، چارٹ، فلو چارٹ سے تصور کیسے صاف کریں؟",
      "a_ur": "بصری اسباب اثر کرتے ہیں: بورڈ کی جگہ پراجیکٹر پر سبق؛ حصوں کے لیے ڈایگرام (پودا، نقشہ، مشین)؛ موازنے کے لیے چارٹ (فصلیں، حکمران، بجٹ)؛ مرحلہ بہ مرحلہ عمل کے لیے فلو چارٹ (آب کا چکر، قانون بننے کا طریقہ، مساوات حل کرنا)۔ اشارے: ایک سلائیڈ ایک خیال، بڑی تصاویر، مقامی زبان کی لیبلز، طلبہ سے دوبارہ بنوائیں۔ میرا کردار: ٹریننگ، تیار سلائیڈز/ڈایگرامز کی دستیابی، شریک پراکٹیکل۔",
      "id": "da73ae96a2d6521ea5158dd382538631d936cb721de72a51fcb026a2f90586ca"
+    },
+    {
+     "n": 125,
+     "q": "What is the difference between teaching at school level and being a lecturer at college/university?",
+     "a": "School teacher: teaches foundations (ages 5–16), fixed syllabus and textbooks, more contact hours, manages discipline and personalities, teaches all-round development, board-exam oriented. College lecturer: teaches pre-university (FSc/FA, 2 years) in one or two specialities; students are 16–18, study for board/entry tests; more subject depth, still guided. University lecturer/professor: degree-level, students are adults, credit-hour system, critical thinking and independent study are central; research, supervision and publications are part of the job; a PhD is usually required. Same job title, different depth, independence and duties.",
+     "q_ur": "اسکول سطح کی تدریس اور کالج/یونیورسٹی لیکچرر میں کیا فرق ہے؟",
+     "a_ur": "اسکول ٹیچر: بنیاد (5–16 سال)، مقرر نصاب، زیادہ کلکٹ اکانٹ، انتظام اور شخصیت سازی، بورڈ امتحانات۔ کالج لیکچرر: پری یونیورسٹی (ایف ایس سی/ایف اے، دو سال) ایک-دو مضامین؛ طلبہ 16–18؛ گہری مضمون پر مگر رہنمائی۔ یونیورسٹی: ڈگری، طلبہ بالغ، کریڈٹ آور سسٹم، تنقیدی سوچ اور خود چیخ؛ تحقیق، نگرانی، اشاعت؛ پی ایچ ڈی عموماً ضروری۔",
+     "id": "e763c2cec14b88d757b9d42cf90d4b1275d21cc59870997aa27b3eadacec4289"
     }
    ]
   },
@@ -10388,6 +10404,46 @@
      "q_ur": "جی ٹی سمٹ (GITEX Global 2026) کیا ہے؟",
      "a_ur": "اگر مراد GITEX Global ہے — دبئی ورلڈ ٹریڈ سینٹر میں 7–11 دسمبر 2026 تک (46th ایڈیشن)؛ مرکزی موضوع: AI، کلاؤڈ، سائبر سیکیورٹی، اسٹارٹ اپس؛ پاکستان کے کمپنیاں 'ٹیک ڈیسٹینیشن پاکستان' میں نمائش کر رہی تھیں؛ وفاقی وزیرِ آئی ٹی نے حکومت کی نمائندگی کی۔ دیگر مراد ہو تو وضاحت مانگیں۔",
      "id": "c023f0944f8f10ca3f02e975ae823cbede221b3765806ae60f7bdacf890c2586"
+    },
+    {
+     "n": 189,
+     "q": "What is UNESCO?",
+     "a": "UNESCO = United Nations Educational, Scientific and Cultural Organization, founded 16 November 1945 (became a UN agency 1946), HQ Paris. It works to advance education, promote science, protect culture and press freedom — best known for World Heritage Sites, biosphere reserves, Global Education Monitoring, and its work on literacy and girls' education.",
+     "q_ur": "یونیسکو کیا ہے؟",
+     "a_ur": "یونیسکو = اقوامِ متحدہ کی تعلیمی، سائنسی اور ثقافتی تنظیم؛ 16 نومبر 1945 کو قائم (1946 میں ایجنسی شمولیت)، صدر دفار پیریس؛ کام: تعلیم، سائنس، ثقافت، آزادیِ صحافت؛ مشہور: ورلڈ ہیریٹیج سائٹس، بایوسفیئر ریزرو، خواندگی اور لڑکیوں کی تعلیم۔",
+     "id": "189bdc9ed5f4c53c9aa248065c185b9eea6f161f0b8552db9991a176bd1a30f3"
+    },
+    {
+     "n": 190,
+     "q": "What is UNICEF?",
+     "a": "UNICEF = United Nations Children's Fund (originally the UN Children's Emergency Fund), founded 11 December 1946, HQ New York. It works for children's rights, health (immunisation), nutrition, education, clean water and protection from violence and exploitation — present in nearly every country, including Pakistan (polio, education, children protection).",
+     "q_ur": "یونیسیف کیا ہے؟",
+     "a_ur": "یونیسیف = اقوامِ متحدہ کا بعامیل فنڈ (آغاز میں امرجنسی فنڈ)، 11 دسمبر 1946، صدر دفار نیویارک؛ کام: بچوں کے حقوق، صحت (وزی نریسل)، غذائیت، تعلیم، صاف پانی، تشدد اور استفال سے بچاؤ؛ تقریباً ہر ملک میں، پاکستان سمیت (پولیو، تعلیم، بچوں کی حفاظت)۔",
+     "id": "691a471f09ad9bc85eaabc48a0aad97cf33a207e0b9ff5da0c3fd567b716bda7"
+    },
+    {
+     "n": 191,
+     "q": "What is the difference between the UN, UNESCO and UNICEF?",
+     "a": "The UN (1945, 193 members, HQ New York) is the parent organisation for everything: peace and security, human rights, development. UNESCO (1945, Paris) is a UN specialagency for education, science and culture (World Heritage sites, literacy, science cooperation). UNICEF (1946, New York) is a specialagency devoted only to children — health, nutrition, education and protection. So: UN = whole world; UNESCO = education/science/culture; UNICEF = children only.",
+     "q_ur": "UN، یونیسکو اور یونیسیف میں فرق؟",
+     "a_ur": "UN (1945، 193 رکن، نیویارک) اصل ادارہ ہے: امن و سلامتی، انسانی حقوق، ترقی۔ یونیسکو (پیریس) کا خصوصی ادارہ ہے: تعلیم، سائنس، ثقافت (ورلڈ ہیریٹیج، خواندگی)۔ یونیسیف (نیویارک) خاص ہے صرف بچوں کے لیے: صحت، غذائیت، تعلیم، حفاظت۔ خلاصہ: UN = پوری دنیا؛ یونیسکو = تعلیم/سائنس/ثقافت؛ یونیسیف = صرف بچے۔",
+     "id": "1c5c833be81ceb83f7011f50ab9057283040dbeaffc31d83c9efa6ab262868b9"
+    },
+    {
+     "n": 192,
+     "q": "How many seats does the Israeli parliament (Knesset) have, and what is a vote of no confidence?",
+     "a": "The Knesset has 120 seats (unicameral). A vote of no confidence needs at least 61 of 120 MKs to topple the government or the prime minister — that is a majority. When Gadi Eisenkot was sworn in on 10 Dec 2026 his minority coalition was confirmed by a confidence vote (58–50), backed from outside by the Arab party Ra'am; he leads a minority government where 61 votes were needed to survive.",
+     "q_ur": "اسرائیلی پارلیمنٹ (کنسسٹ) میں کتنی نشستیاں؟ ووٹ آف کنفِڈنس کیا ہے؟",
+     "a_ur": "کنسسٹ میں 120 نشستیاں (ایک مجلس)۔ ووٹ آف کنفیڈنس کے لیے کم از کم 61 میں 120 ممبران درکار ہوتے ہیں (اکثریت) — حکومت یا وزیراعظم کو گرانے کے لیے۔ گادی آیزنکاٹ (10 دسمبر 2026) کی اقلیتی حکومت ایک اعتماد ووٹ (58–50) سے منظوری کے بعد) قائم ہوئی، باہر سے عربی پارٹی رعم کی حمایت پر؛ اقلیتی حکومت میں بچنے کے لیے 61 ووٹ درکار۔",
+     "id": "9a5f6326096cca66558284380da4919c339a0a7432d75510c914f4170302dfaa"
+    },
+    {
+     "n": 193,
+     "q": "In Israel, is the prime minister elected or selected?",
+     "a": "Selected, not directly elected. Israelis vote for party lists (proportional representation, whole country is one constituency). The President then invites the leader most likely to form a majority to try; that candidate assembles a coalition and is formally appointed and confirmed as PM by a Knesset confidence vote. So Netanyahu (earlier) and Eisenkot (now) reached the office by coalition politics, not a direct popular election for the office of PM.",
+     "q_ur": "اسرائیل میں وزیراعظم منتخب (elected) ہوتا ہے یا مقرر (selected)؟",
+     "a_ur": "مقرر، براہِ راست منتخب نہیں۔ لوگ پارٹی فہرستوں کو ووٹ دیتے ہیں (نسبت نمائندگی، ملک ایک حلقہ)۔ صدر اُس قائد کو دعوت دیتے ہیں جو اکثریت بنا سکتا ہو؛ وہ اتحاد بناتا اور پارلیمنٹ (کنسسٹ) کے اعتماد ووٹ سے وزیراعظم تعمیر ہوتا ہے۔ نیتن یاہو یا آیزنکاٹ — دونوں اتحاد کی سیاست سے، عہدے کے براہِ راスト عوامی الیکشن سے نہیں۔",
+     "id": "435a2851296e71487864a16e1ad6a1c27917b893e10162da8f93a26809552782"
     }
    ]
   },
