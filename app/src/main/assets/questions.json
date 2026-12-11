@@ -3944,6 +3944,14 @@
      "q_ur": "آبوہوا جانوروں پر منفی اثرات؟",
      "a_ur": "منفی اثرات: کورل بلیچنگ، مساحت کا خاتمہ، ہجرت، غذا اور حالتِ بے جوڑی، گرمی/پانی کی کمی، بیماریوں کا پھیلاؤ، سمندر کا تیزابیت؛ مثالیں: برفانی منکی (سمندر برف)، کسم کا گھر، مینڈک۔",
      "id": "44e0622a24b195d3dcd374973dcbc2bfaeb87d206dbe478c6198ea2dffe36689"
+    },
+    {
+     "n": 233,
+     "q": "Why is Multan called the City of Saints, and which saints are connected to it?",
+     "a": "Multan is called Madinat-ul-Auliya (the City of Saints) because for centuries great Sufi saints lived, taught and were buried there, making it a place of pilgrimage. The main saints: Hazrat Bahauddin Zakariya Multani (1170/1171–1262, Suhrawardi order, settled in Multan 1222); Hazrat Shah Rukn-e-Alam (1251–1335, his grandson and successor, whose mausoleum is a landmark of Tughlaq architecture); Hazrat Shah Shams Tabraiz Sabzwari (1166–1276); Hazrat Shah Yousaf Gardezi (1058–1136, Ghaznavid-era); Hazrat Musa Pak Shaheed (1545–1615); and Hazrat Hafiz Muhammad Jamal Multani (Chishti order).",
+     "q_ur": "ملتان کو 'شہرِ اولیا' کیوں کہا جاتا ہے؟ کون سے اولیا وابس تھے؟",
+     "a_ur": "ملتان کو 'مدینۃ الاولیاء' (شہرِ اولیا) اس لیے کہا جاتا ہے کہ صدیوں سے بڑے صوفی اولیا یہاں رہے، تبلیغ کی اور یہاں دفن ہوئے؛ یہ زیارت گاہ بن گئی۔ اہم اولیا: حضرت بہاؤ الدین زکریا ملتانی (1170/71–1262، سہروردیہ، 1222 میں ملتان میں آباد)؛ حضرت شاہ رکنِ عالم (1251–1335، پوتا و جانشین)؛ حضرت شاہ شمس تبریز سبزواری (1166–1276)؛ حضرت شاہ یوسف گاردیزی (1058–1136)؛ حضرت موسیٰ پاک شہید (1545–1615)؛ حضرت حافظ محمد جمال ملتانی (چشتیہ)۔",
+     "id": "9099654ed214d079d52c0932f3a5b5c7f4dc328819d846ba62d3309127c6306a"
     }
    ]
   },
@@ -7906,6 +7914,38 @@
      "q_ur": "آبوہوا کی تبدیلی جانوروں کو کیسے متاثر کرتی ہے؟",
      "a_ur": "آب و ہوا کی تبدیلی: مساحت کا خاتمہ (پرتتال/بلندی کی طرف منتقل)، فصل/ہجرت کے اوقات کا بے جوڑ ہونا (کورل بلیچنگ)، بیماریاں، گرمی کا دباؤ، سمندر کا تیزابیت۔ مثبت/منفی: کچھ انواع پھیلتی ہیں، مگر قطبی/کورال/ملکی انواع کو خطرہ بڑھتا ہے۔",
      "id": "13cb46b4198a11fc927645e82fc9c0490cca19c5e9cdf9842b975b3916dc80f1"
+    },
+    {
+     "n": 396,
+     "q": "What are your roles and responsibilities in GRC (Governance, Risk and Compliance) within cyber security?",
+     "a": "GRC in cyber security means: (1) Governance — policies, accountability and steering (who owns what risk; board/management oversight); (2) Risk management — identifying, assessing and treating risks (accept/avoid/mitigate/transfer); (3) Compliance — proving the organisation meets laws, standards and contracts (ISO 27001, NIST CSF, HEC/data laws, PCI-DSS for banks, audit trails). In practice: write policy, run risk assessments, ensure controls, collect evidence, prepare audits and report status to leadership.",
+     "q_ur": "سائبر سیکیورٹی میں GRC (Governance, Risk and Compliance) کے آپ کے کردار اور ذمہ داریاں؟",
+     "a_ur": "GRC کا مطلب: (1) گورننس — پالیسیاں، ذمہ داری اور نگرانی (کون کس خطرے کا مالک؛ بورڈ/انتظامیہ کی نگرانی)؛ (2) رسک مینجمنٹ — خطرات کی نشاندہی، جانچ اور علاج (قبول/اجتناب/کمی/منتقلی)؛ (3) کمپلائنس — قانون، معیار اور معاہدوں کی پابندی ثابت کرنا (ISO 27001، NIST CSF، PCI-DSS، آڈٹ ٹریلز)۔ عملاً: پالیسی لکھنا، رسک اسیسمنٹ، کنٹرولز، ثبوت جمع کرنا، آڈٹ کی تیاری اور رپورٹنگ۔",
+     "id": "ab4534241d253944e0ce43367fbefd22438dab6c9b281ef1cdd8a8886d19a955"
+    },
+    {
+     "n": 397,
+     "q": "How did cyber security evolve?",
+     "a": "Phase 1 (1960s–80s): passwords, physical access control (mainframes). Phase 2 (late 80s–90s): antivirus for spreading viruses/worms (Morris worm 1988), firewalls. Phase 3 (2000s): web threats, phishing, botnets, IDS/IPS, encryption (SSL/TLS). Phase 4 (2010s): advanced persistent threats (APT), mobile, cloud security, SIEM, threat intelligence; 2017 WannaCry/NotPetya ransomware. Phase 5 (2020s–now): AI/ML-driven attacks and defence, zero trust, cloud-native security, supply-chain attacks, deepfakes, and nation-state cyber warfare.",
+     "q_ur": "سائبر سیکیورٹی کیسے ترقی کی؟",
+     "a_ur": "مرحلہ 1 (1960–80): پاس ورڈز، جسمانی رسائی (مین فریمز)۔ 2 (1980–90): وائرس/ورم (Morris worm 1988) کے لیے اینٹی وائرس، فائر وال۔ 3 (2000): ویب، فشنگ، بوٹ نیٹ، IDS/IPS، SSL/TLS۔ 4 (2010): ایشیایی خطرے (APT)، موبائل، کلاؤڈ، SIEM، تھریٹ انٹلی جنس؛ 2017 WannaCry/NotPetya۔ 5 (2020–اب): AI سے حملے اور دفاع، زیرو ٹرسٹ، سپلائی چین حملے، ڈیپ فیک، ریاستی سائبر جنگ۔",
+     "id": "57b689c58fd93483d7f70f7845f0250deb9037f70af078747d0e74b346b39199"
+    },
+    {
+     "n": 398,
+     "q": "How can we get compromised by clicking links?",
+     "a": "Clicking a link can: (1) open a phishing page that steals login/OTP; (2) trigger a drive-by download of malware (no click needed on some pages); (3) run a fake 'update' that installs a trojan/spyware; (4) exploit browser/extension vulnerabilities; (5) harvest credentials via a lookalike domain (abc-bankk.com); (6) execute downloaded files after clicking. Defence: check sender, hover the URL, verify domain, don't rush, keep browser updated, never enter OTP on a linked page.",
+     "q_ur": "لنکس پر کلک کرکے ہم کیسے متاثر ہو سکتے ہیں؟",
+     "a_ur": "لنک پر کلک: (1) فشنگ پیج جو لاگ اِن/OTP چرو لے؛ (2) ڈرائیو بائی ڈاؤن لوڈ میلویئر؛ (3) جھوٹی 'اپ ڈیٹ' جو ٹروجین/اسپائی ویئر لگا دے؛ (4) براؤزر/ایکسٹینشن کی کمزوری کا فائدہ؛ (5) ملتے جلتے ڈومین (abc-bankk.com)؛ (6) ڈاؤن لوڈ شدہ فائل چل جانا۔ دفاع: مرسل چیک کریں، لنک پر ہور/ہور کریں، ڈومین تصدیق کریں، براؤزر اپ ڈیٹ، OTP ہرگز لنک پر درج نہ کریں۔",
+     "id": "c97c93beb55b37bb26c1278467d0069977ef4237a6f298678139df9716868bd7"
+    },
+    {
+     "n": 399,
+     "q": "How many cyber attacks have been carried out in Pakistan so far?",
+     "a": "Depends on the source and year, and it is a current-affairs-type answer — verify before quoting. As of late 2026: PKCERT recorded 1,000+ national incidents through 3 Nov 2026 (vs 517 in 2025, 410 in 2024); NTSOC reported 326 dark-web indicators Jul 2025–Jun 2026; NCCIA logged 77,023 cybercrime complaints; Kaspersky counted ~9.4 million attacks on its Pakistani users Nov 2025–Oct 2026 (6.3m device + 3.1m web). In an interview, say 'official PKCERT numbers cross a thousand in 2026; private firms report millions of attempts — the exact figure depends on the source.'",
+     "q_ur": "پاکستان میں اب تک کتنے سائبر حملے ہوئے؟",
+     "a_ur": "سوال موجودہ امور کا ہے — حوالہ دیں۔ 2026 کے آخر: PKCERT نے 3 نومبر 2026 تک 1,000+ واقعات درج کیے (2025: 517، 2024: 410)؛ این ٹی ایس او سی 326 مظلم ویب اشارے (جولائی 2025–جون 2026)؛ نیکسیا 77,023 شکایات؛ کاسپیسکی نے نومبر 2025–اکتوبر 2026 میں 94 لاکھ حملے گنے (63 لاکھ ڈیوائس + 31 لاکھ ویب)۔ انٹرویو میں کہیں: 'پہلی سرکاری تعداد 2026 میں ایک ہزار سے زائد؛ نجی اداروں نے لاکھوں کوششیں بتائی ہیں۔'",
+     "id": "c9287cec336da38f5efd28fee00d55b413cc1d951c98caaac1a344abf312dd74"
     }
    ]
   },
@@ -8823,6 +8863,22 @@
      "q_ur": "علم اور تعلیم میں فرق؟",
      "a_ur": "علم = کیا جانتے ہیں (مواد)؛ تعلیم = وہ عمل/نظام جس سے علم حاصل ہوتا اور شخصیت بنتی ہے؛ صرف معلومات ہونے سے آدمی ’تعلیم یافتہ‘ نہیں ہوتا؛ تعلیم کردار اور ذمہ داری سکھاتی ہے۔",
      "id": "4196abe3f859e04e990f5a254ee71fcc5f4aca6e5681cf580d1a4b78980a0422"
+    },
+    {
+     "n": 121,
+     "q": "How would you teach IT in schools? Would you face challenges teaching alongside senior or experienced teachers?",
+     "a": "My approach: start from what students use daily (phones/PCs), demo-driven lessons, pair programming/group projects, practical labs over theory, quizzes with Kahoot-style tools, and Balochistan-relevant examples (livestock records, climate, local business). With senior teachers: respect their experience, share via demonstrations, offer to co-teach (I take the lab part, they the theory), frame IT as supporting their subject (attendance sheets, result processing, digital notes) — never as replacing them.",
+     "q_ur": "اسکولوں میں آئی ٹی کیسے پڑھائیں گے؟ سینئر/تجربہ کار اساتذہ کے ساتھ چیلنج؟",
+     "a_ur": "طریقہ: روزمرہ (فون/پی سی) سے آغاز، مظاہرے، گروپ پروجیکٹس، لیب پر عمودیت، کہوٹ اسٹائل کوئز، مقامی مثالیں۔ سینئر اساتذہ کے ساتھ: ان کے تجربے کا احترام، مظاہرے سے سمجھائیں، شریک تدریس (میں لیب، وہ تھیوری)، آئی ٹی کو ان کے مضامین کے لیے معاون بنائیں (حاضری، رزلٹ، نوٹس) — متبادل نہیں، معاون۔",
+     "id": "ebf261dd828a4441031149998927f26d2c0f80a21f0aa61f663539ff86e59c2f"
+    },
+    {
+     "n": 122,
+     "q": "How would you teach cyber security to school students?",
+     "a": "Age-appropriate and habit-first: strong passwords + password manager, never sharing OTP/PIN, recognising phishing links, public Wi-Fi risks, social-media privacy settings, what to do if hacked (tell a teacher/parent, change passwords), healthy digital footprint. Methods: role-play (a fake 'scam' email in class), real Pakistani cases, simple demo of a phishing page, and a poster/mural project — keep it practical, not lecture-heavy.",
+     "q_ur": "اسکول طلبہ کو سائبر سیکیورٹی کیسے سکھائیں گے؟",
+     "a_ur": "عمر کے مطابق، عادت سے آغاز: مضبوط پاس ورڈ + مینیجر، OTP/PIN ہمیشہ شیئر نہ کریں، فشنگ لنک پہچان، پبلک وائی فائی کے خطرات، سوشل میڈیا پرائیویسی، ہیک ہونے پر کیا کریں (والدین/استاد کو بتائیں، پاس ورڈ بدلیں)۔ طریقے: رول پلے (جھوٹی ای میل)، پاکستانی اصل کیسز، فشنگ صفحے کا مظاہرہ، پوسٹر پروجیکٹ — عملی، صرف لیچر نہیں۔",
+     "id": "0dda7991b9b614c3fe9fff1b983dca71bfd22e78573e87dca967ca622582074a"
     }
    ]
   },
