@@ -2028,6 +2028,150 @@
      "q_ur": "روزے کا مطلب؟",
      "a_ur": "صوم کا مطلب رکنا ہے؛ رمضان میں اذانِ فجر سے غروبِ آفتاب تک کھانے پینے اور ازدواجی تعلق سے پرہیز؛ اسلام کا چوتھا رکن۔",
      "id": "8b34ed87e1442e30bc987c153bc8e740c7abf567751ac947c65826c474e6025c"
+    },
+    {
+     "n": 216,
+     "q": "What is the meaning of Assalamualaikum?",
+     "a": "It means 'Peace be upon you.' It is the greeting of Muslims; the reply is 'Wa alaikum assalam (wa rahmatullah / wa barakatuh)'. Exchanging greetings is a right of a Muslim over another (smiling and greeting are acts of charity).",
+     "q_ur": "السلام علیکم کا مطلب؟",
+     "a_ur": "اس کا مطلب ہے ’آپ پر امن ہو‘؛ مسلمانوں کا سلام ہے؛ جواب: وعلیکم السلام (و رحمة اللہ و برکاتہ)؛ مسلمان کا مسلمان پر حق ہے۔",
+     "id": "2969254951e9c79a39b8724b803444b925343ae584a57ab98e4da7b4a8e59a45"
+    },
+    {
+     "n": 217,
+     "q": "What is Meesaq-e-Madinah (the Charter of Madinah)?",
+     "a": "The written constitution/Medina Charter (622 CE) drawn up by the Prophet ﷺ after the Hijrah: it united the Muhajirun, Ansar and the Jewish tribes into one ummah with mutual defence, religious freedom, dispute resolution under the Prophet ﷺ, and equal rights and duties. Often called the first written constitution.",
+     "q_ur": "میثاقِ مدینہ کیا ہے؟",
+     "a_ur": "ہجرت کے بعد حضور ﷺ کا تحریری دستور (622ء)؛ مہاجر، انصار اور یہودی قبائل کو ایک امت میں جوڑتا تھا؛ مشترکہ دفاع، مذہبی آزادی، تنازعات کا حل، مساوی حقوق؛ اسے پہلا تحریری آئین بھی کہا جاتا ہے۔",
+     "id": "4d95b77ca9e387588d5f9fbea5952e0bbaa7de8b24d4a3d96411708400384648"
+    },
+    {
+     "n": 218,
+     "q": "Which book was revealed to Hazrat Dawood (AS)?",
+     "a": "The Zabur (Psalms) — 150 psalms of praise, guidance and wisdom revealed to Dawud (AS).",
+     "q_ur": "حضرت داؤد (ع) پر کون سی کتاب نازل ہوئی؟",
+     "a_ur": "زبور — حمد و ثنا اور نصیحت پر مشتمل 150 زبور؛ حضرت داؤد علیہ السلام پر نازل ہوئیں۔",
+     "id": "210fd5316970f5091ebb2f0b5edc76c344873eea3bfca04a53cff8545bc8940b"
+    },
+    {
+     "n": 219,
+     "q": "What special favours did Allah give to Hazrat Dawood (AS)?",
+     "a": "Prophethood and kingship in one person; a beautiful voice that made the mountains and birds glorify Allah with him; iron was softened for him to shape into armor; he was granted wisdom (ḥikmah) and decisive judgement. As a youth he killed Jalut (Goliath) with a slingshot.",
+     "q_ur": "اللہ نے حضرت داؤد (ع) کو کیا فضیلت دی؟",
+     "a_ur": "نبوت اور بادشاہت دونوں؛ خوبصورت آواز جس کے ساتھ پہاڑ اور پرندے اللہ کی تسبیح کرتے؛ لوہا نرم کیا گیا جس سے زرہ بناتے؛ حکمت اور فیصلہ کن سخن (فضل الخطاب) عطا ہوا؛ نوجوانی میں جالوت کو فلاخن سے مارا۔",
+     "id": "61d5ad02ee34fc878186a9fa0abe8d3103cc5f9d05977739024437ed951b12c4"
+    },
+    {
+     "n": 220,
+     "q": "What is the relationship between Hazrat Umar (RA) and the Prophet (ﷺ)?",
+     "a": "Umar (RA) was the Prophet's father-in-law: his daughter Hafsa (RA) was married to the Prophet (ﷺ). He was also one of the closest companions, known as Al-Farooq (one who distinguishes truth from falsehood), later the second caliph.",
+     "q_ur": "حضرت عمر (رض) اور حضور ﷺ کا کیا رشتہ تھا؟",
+     "a_ur": "حضرت عمر (رض) حضور ﷺ کے سسر تھے؛ ان کی بیٹی حضرت حفصہ (رض) حضور ﷺ کی زوجہ تھیں؛ قریبی صحابی، الفاروق کے لقب سے مشہور؛ دوسرے خلیفہ۔",
+     "id": "efa2dd2d25ab30cb8dded4380481da375542be11c5e3c411570110c43363e11f"
+    },
+    {
+     "n": 221,
+     "q": "What is the relation of Hazrat Abu Sufyan (RA) with the Prophet (ﷺ)?",
+     "a": "Abu Sufyan ibn Harb was a Quraysh chieftain of Banu Abd Shams — a chief of the same tribe, though an elder from a rival clan to the Prophet (ﷺ) (the Banu Hashim). He was initially the chief enemy of Islam, but accepted Islam at the Conquest of Makkah (630 CE). His son was Muawiya, later the first Umayyad caliph.",
+     "q_ur": "حضرت ابو سفیان (رض) اور نبی ﷺ کا رشتہ؟",
+     "a_ur": "ابو سفیان بن حرب قریش کے بنو عبد شمس قبیلے کے سردار؛ بنو ہاشم (نبی کی برادری) کے مدمقابل؛ اسلام کے بڑے دشمن، پھر صلحِ حدیبیہ کے بعد اسلام لائے؛ فتح مکہ (630ء) پر اعلان ایمان؛ ان کا بیٹا معاویہ پہلا اموی خلیفہ بنا۔",
+     "id": "995eb6f3924c0ae2f519b0951b7f033f25ddaf3c212f57ca7ca6d0c1b62dfd82"
+    },
+    {
+     "n": 222,
+     "q": "How was Hazrat Abu Bakr (RA) chosen as the first caliph?",
+     "a": "After the Prophet's (ﷺ) death (632 CE), the Muhajirun and Ansar gathered at the portico of Banu Sa'ida (Saqifa). After debate, Umar and Abu Ubayda pledged allegiance to Abu Bakr, and the people followed; the Prophet had also appointed him imam of prayer during his final illness.",
+     "q_ur": "حضرت ابو بکر (رض) پہلا خلیفہ کیسے منتخب ہوئے؟",
+     "a_ur": "حضور ﷺ کی وفات (632ء) کے بعد مہاجرین و انصار سقیفہ بنی ساعدہ میں جمع ہوئے؛ بحث کے بعد حضرت عمر اور ابو عبیدہ نے ابوبکر (رض) کی بیعت کی؛ لوگوں نے پیروی کی؛ حضور ﷺ نے اپنی آخری بیماری میں انہیں نماز کی امامت بھی دی تھی۔",
+     "id": "b1a23a0850b795c8bdcc85e919c2f8d40a59542637fa42fb57a064c480366f56"
+    },
+    {
+     "n": 223,
+     "q": "When did the Hijri (Islamic) calendar begin?",
+     "a": "The Hijri calendar began with the Hijrah — the Prophet's (ﷺ) migration from Makkah to Madinah — in 622 CE (1 Muharram 1 AH), set up formally in the caliphate of Umar (RA).",
+     "q_ur": "ہجری کیلنڈر کب سے شروع ہوا؟",
+     "a_ur": "ہجرت کی ابتدا سے — حضور ﷺ کی مکہ سے مدینہ ہجرت (622ء / 1 محرم 1 ہجری)؛ بعد میں خلیفہ عمر (رض) نے باقاعدہ کیلنڈر نافذ کیا۔",
+     "id": "635a6dbcb176694d49e5c8b7bc11417575ea45ab6fddd5e6133bb6b35e456b27"
+    },
+    {
+     "n": 224,
+     "q": "What are the pre-Islamic years called?",
+     "a": "The age before Islam is called the Jahiliyyah (Age of Ignorance) — the period before the Prophet's (ﷺ) mission, marked by idolatry, tribal feuds and no revealed law.",
+     "q_ur": "اسلام سے پہلے کے سالوں کو کیا کہتے ہیں؟",
+     "a_ur": "دورِ جاہلیت — حضور ﷺ کی بعثت سے پہلے کا دور؛ بت پرستی اور قبائلی جنگوں کا دور۔",
+     "id": "0e2d2b4c8836232364fdceca46510593ccf636d7e9d80faf16aeb48ce9d61759"
+    },
+    {
+     "n": 225,
+     "q": "How many Hajj did the Prophet (ﷺ) perform?",
+     "a": "He performed one Hajj — the Farewell Pilgrimage (Hajjat al-Wada) in Dhul Hijjah 10 AH (632 CE), shortly before his death.",
+     "q_ur": "حضور ﷺ نے کتنے حج کیے؟",
+     "a_ur": "ایک — حجۃ الوداع (ذوالحجہ 10 ہجری / 632ء) حضور ﷺ کی آخری حج تھی۔",
+     "id": "f1e69582cec9c076e4577417ea03a2bcd145d9222d6ca2f7c723e23646eae855"
+    },
+    {
+     "n": 226,
+     "q": "What happened at the Conquest of Makkah (Fath Makkah)?",
+     "a": "In Ramadan 8 AH (630 CE) the Prophet (ﷺ) entered Makkah with ~10,000 companions peacefully; general amnesty was declared ('Go, you are free'); 360 idols in the Kaaba were destroyed; it is called Fath al-Mubeen (the manifest victory).",
+     "q_ur": "فتح مکہ میں کیا ہوا؟",
+     "a_ur": "رمضان 8 ہجری (630ء) میں 10 ہزار صحابہ کے ساتھ پُرامن ورود؛ عام معافی ('جاؤ، تم آزاد ہو')؛ کعبہ کے 360 بت توڑے گئے؛ اسے فتح مبین کہا جاتا ہے۔",
+     "id": "181e35e3d3d96b9d4d13cbfbfd59edb3030f7d2c27555fcfa5d9218d9cf7a74a"
+    },
+    {
+     "n": 227,
+     "q": "Which surah of the Quran speaks about women's rights?",
+     "a": "Surah An-Nisa (4th surah, 'The Women') — it gives women inheritance rights, marriage rights, maintenance, and prohibits female infanticide; also An-Nur and Al-Ahzab deal with related rulings.",
+     "q_ur": "قرآن کی کس سورت میں عورتوں کے حقوق بیان ہوئے ہیں؟",
+     "a_ur": "سورۃ النساء (چوتھی سورۃ، 'عورتیں')؛ اس میں وراثت، نکاح، نان و نفقہ، بیٹیوں کے قتل پر پابندی؛ اس کے علاوہ النور اور الاحزاب بھی۔",
+     "id": "6a2f8a51bab63a77276225329fda8313aae61a4f7321ffea4485547b43f11691"
+    },
+    {
+     "n": 228,
+     "q": "Which is the greatest and which the longest verse of the Quran?",
+     "a": "The greatest verse is Ayat al-Kursi (2:255); the longest single verse is Ayat ad-Dayn (2:282 — the verse about debt and witnesses). The longest surah is Al-Baqarah (286 verses).",
+     "q_ur": "قرآن کی سب سے عظیم اور سب سے بڑی آیت کون سی ہے؟",
+     "a_ur": "سب سے عظیم آیت: آیت الکرسی (2:255)؛ سب سے طویل آیت: آیت الدین (2:282، قرض اور گواہی والی آیت)؛ سب سے بڑی سورۃ: سورۃ البقرہ (286 آیات)۔",
+     "id": "13c3cab433884d6fa1b4b93fdc455830839e673ecb666aa32a6fe86f00d54559"
+    },
+    {
+     "n": 229,
+     "q": "What does 'makhlooq' mean?",
+     "a": "Makhluq means 'creation' — everything created by Allah: humans, jinn, angels, animals, plants, the heavens and the earth.",
+     "q_ur": "مخلوق کیا ہے؟",
+     "a_ur": "مخلوق = اللہ کی بنائی ہوئی تمام چیزیں؛ انسان، جن، فرشتے، جانور، پودے، آسمان اور زمین — سب مخلوق ہیں۔",
+     "id": "1eec8c9066257c40fcb6556ab6f1c6a747eb441fa51121eb87aec3fb34a8c22f"
+    },
+    {
+     "n": 230,
+     "q": "Where in the Quran is Allah's greatness described?",
+     "a": "Everywhere — e.g., Surah Al-Fatiha (all praise belongs to Allah), Ayat al-Kursi (2:255), Surah Al-Ikhlas (Say: He is Allah, the One), and the end of Surah Al-Hashr (the last three verses glorify Allah).",
+     "q_ur": "قرآن میں اللہ کی بزرگی کہاں بیان ہوئی ہے؟",
+     "a_ur": "ہر جگہ — سورہ فاتحہ (الحمد للہ)، آیت الکرسی (2:255)، سورہ اخلاص (قل ھو اللہ احد)، سورہ حشر کے آخری تین آیات (اللہ کی تسبیح)۔",
+     "id": "57f5f6c0886678db3bf8325eb69987d64b8651eb55d471b0a8c06ddbc231e0f4"
+    },
+    {
+     "n": 231,
+     "q": "What is brotherhood in Islam (ukhuwwah)?",
+     "a": "Ukhuwwah (Islamic brotherhood/sisterhood): Muslims are brothers/sisters in faith regardless of race, tribe or wealth — based on taqwa; the Prophet (ﷺ) said: 'None of you believes until he wishes for his brother what he wishes for himself.' The Muwakhat (Muakhkah) of Madinah was its practical expression.",
+     "q_ur": "اسلام میں بھائی چارہ کیا ہے؟",
+     "a_ur": "اخوّت — ایمان کے رشتہ پر قائم بھائی چارہ؛ رنگ، نسل اور دولت سے بالا؛ حضور ﷺ نے فرمایا: 'تم میں سے کوئی کامل مومن نہیں جب تک اپنے بھائی کے لئے وہ پسند نہ کرے جو اپنے لئے پسند کرتا ہے'؛ مواخات اس کی عملی شکل تھی۔",
+     "id": "b6d92e1b2aff80361526a574bf4d173d73d4d4194bedeb1b581064373f06587e"
+    },
+    {
+     "n": 232,
+     "q": "What is Islam?",
+     "a": "Islam means sincere submission/obedience to Allah's will; the one God is One and Muhammad (ﷺ) is His messenger; the five pillars: Shahadah, Salah, Zakat, Sawm, Hajj; and Iman in Allah, His angels, His books, His messengers, the Last Day and Destiny. It is the final divine religion ('deen al-kamil' = the perfected religion).",
+     "q_ur": "اسلام کیا ہے؟",
+     "a_ur": "اسلام = اللہ کے حکم کے سامنے فرمانبرداری؛ اللہ ایک اور محمد ﷺ رسول؛ پانچ رکن: شہادت، نماز، زکوٰۃ، روزہ، حج؛ ایمان: اللہ، فرشتے، کتب، رسل، یومِ آخرت، تقدیر؛ یہ آخری مکمل دین ہے۔",
+     "id": "5705574c69964dcc1a97c94b9f47c13156b90032f19c41cc127e3af757a8f9ab"
+    },
+    {
+     "n": 233,
+     "q": "What is Namaz (prayer)?",
+     "a": "Namaz (Salah) is the second pillar of Islam — a prescribed worship with fixed actions (standing, recitation, bowing, prostration, sitting) performed five times daily (Fajr, Zuhr, Asr, Maghrib, Isha) facing the Ka'bah; it connects the servant directly to Allah; made obligatory on the night of Miraj (10th year of prophethood).",
+     "q_ur": "نماز کیا ہے؟",
+     "a_ur": "نماز (صلوٰۃ) اسلام کا دوسرا رکن — ردِ عمل (قیام، قرأت، رکوع، سجدہ، قعدہ) کے ساتھ دن میں پانچ بار (فجر، ظہر، عصر، مغرب، عشاء) خانہٴ کعبہ کی طرف؛ بندے کو اللہ سے جوڑتی ہے؛ شبِ معراج (نبوout کے دسویں سال) فرض ہوئی۔",
+     "id": "294ac9d42baf7bfd9470a9d266034d744bda53a8a555fa40806efd59cfc9ea3a"
     }
    ]
   },
@@ -3592,6 +3736,214 @@
      "q_ur": "چاغی کے جوہری دھماکے کیا تھے اور چاغی کہاں ہے؟",
      "a_ur": "28 مئی 1998 (یوم تکبیر) کو رشکئی/راشک کوہ پہاڑیوں میں ایٹمی تجربے؛ ضلع چاغی، جنوب مغربی بلوچستان، ایران و افغانستان کی سرحد کے قریب؛ تفتان آتش فشاں کے قریب۔",
      "id": "9dc3395ee51509235372b6b782b2d26e0c89bbade46b04bb092226b7a2705b83"
+    },
+    {
+     "n": 207,
+     "q": "Why is Bahawalpur called Bahawalpur?",
+     "a": "It is named after Nawab Muhammad Bahawal Khan Abbasi (Bahawal Khan I), who founded the city in 1748 as the seat of the Bahawalpur state (Abbasi/Daudpotra dynasty): 'Bahawal' + 'pur' (Persian for city) = 'city of Bahawal'. The princely state acceded to Pakistan in 1947 and was merged into West Pakistan in 1955.",
+     "q_ur": "بہاولپور کو بہاولپور کیوں کہتے ہیں؟",
+     "a_ur": "نواب محمد بہاول خان عباسی (بہاول خان اول) کے نام پر؛ انہوں نے 1748 میں شہر بسایا اور اسے بہاولپور (بہاول + پور = شہر) کہا؛ عباسی/دائودپوترا خاندان کی ریاست؛ 1947 میں پاکستان میں شمولیت؛ 1955 میں ون یونٹ میں ضم۔",
+     "id": "cdfd5f6fd306d83c9fe6da64d0c54613253b93b1361481c13d30211a5f723587"
+    },
+    {
+     "n": 208,
+     "q": "What was the Cabinet Mission Plan?",
+     "a": "A 1946 British plan (Pethick-Lawrence, Cripps, A.V. Alexander) to transfer power after WWII: a united India with three groups of provinces — Group A (Hindu-majority: Madras, Bombay, UP, Bihar, CP&Berar, Orissa), Group B (Punjab, Sindh, NWFP, Balochistan), Group C (Bengal, Assam) — a weak centre (defence, foreign affairs, communications) and optional opt-out after 10 years. The Muslim League accepted it in May 1946, then withdrew; Congress rejected grouping; negotiations collapsed → Direct Action Day (16 Aug 1946) → finally partition under the 3 June 1947 Mountbatten Plan.",
+     "q_ur": "کیبنٹ مشن پلان کیا تھا؟",
+     "a_ur": "1946ء کا برطانوی منصوبہ (پیتھک لارنس، کرِپس، اے وی الیگزینڈر)؛ متحدہ ہندوستان کو تین گروہوں میں تقسیم: گروپ اے (ہندو اکثریت)، گروپ بی (پنجاب، سندھ، این ڈبلیو ایف پی، بلوچستان)، گروپ سی (بنگال، آسام)؛ کمزور مرکز (دفاع، خارجہ، مواصلات)؛ 10 سال بعد نکلنے کا اختیار؛ مسلم لیگ نے مئی 1946 میں قبول کیا پھر واپس لے لیا؛ کانگریس نے گروپنگ مسترد کی؛ مذاکرات ناکام → 16 اگست 1946 یومِ راست اقدام → آخرکار 3 جون 1947 پلان (تقسیم)۔",
+     "id": "47a30c9d0bdd47420cfdc72745c68fcb18d0f7c22201b1b45655ddafc3a784cf"
+    },
+    {
+     "n": 209,
+     "q": "Until when was Pakistan a dominion?",
+     "a": "From 14 Aug 1947 until 23 March 1956 — about nine years. The 1956 Constitution made Pakistan an Islamic Republic; 23 March is celebrated as Republic Day / Pakistan Day.",
+     "q_ur": "پاکستان کب تک ڈومینین رہا؟",
+     "a_ur": "14 اگست 1947 سے 23 مارچ 1956 تک (~9 سال)؛ 1956ء کے آئین نے پاکستان کو اسلامی جمہوریہ بنایا؛ یومِ پاکستان بھی اسی دن منایا جاتا ہے۔",
+     "id": "087a6adeec7dc90375f8d5c6d8b716975d6fb5917d1e16a21eb39e86c0c25351"
+    },
+    {
+     "n": 210,
+     "q": "What are the shares of KP and Sindh in Pakistan's population and area?",
+     "a": "2023 census: KP ≈ 40.9 million people (~16.9% of 241.5m), area ≈ 101,741 km² (~11.5%). Sindh ≈ 55.7 million (~23.1%), area ≈ 140,914 km² (~16.0%). Together ≈ 40% of the population on about 27–28% of the land.",
+     "q_ur": "کے پی اور سندھ کا رقبہ اور آبادی کا حصہ؟",
+     "a_ur": "2023 مردم شماری: کے پی ≈ 4.09 کروڑ (~16.9٪)، رقبہ ≈ 101,741 کلومیٹر² (~11.5٪)؛ سندھ ≈ 5.57 کروڑ (~23.1٪)، رقبہ ≈ 140,914 کلومیٹر² (~16٪)؛ مجموعی ≈ 40٪ آبادی، ~27–28٪ رقبہ۔",
+     "id": "c58ed2a764431ff515fb01ad86d7feb4e95f562a9fd41aa167c09c552aba2475"
+    },
+    {
+     "n": 211,
+     "q": "Who moved the Lahore Resolution and who presided?",
+     "a": "The Lahore (Pakistan) Resolution was moved by A. K. Fazlul Huq, Chief Minister of Bengal, and the session was presided over by Quaid-e-Azam Muhammad Ali Jinnah; passed on 23 March 1940 at Minto Park, Lahore.",
+     "q_ur": "قراردادِ لاہور کس نے پیش کی اور صدارت کس نے کی؟",
+     "a_ur": "اے کے فضل الحق (وزیر اعظم بنگال) نے قرارداد پیش کی؛ آل انڈیا مسلم لیگ کے اجلاس (23 مارچ 1940، منٹو پارک لاہور) کی صدارت قائداعظم محمد علی جناح نے کی۔",
+     "id": "89f9bad0e3b174b95c905e179aaa7ef5e68054cabcd996d7de45d2585ccbb6d7"
+    },
+    {
+     "n": 212,
+     "q": "Where did Quaid-e-Azam spend his last days, and what was his illness?",
+     "a": "He spent his final months (from mid-June 1948) at the Ziarat Residency in Balochistan for rest; when his condition worsened he was moved to Quetta, where he died on 11 September 1948. His illness was tuberculosis (lung disease); some reports also mention lung cancer.",
+     "q_ur": "قائداعظم نے آخری دن کہاں گزارے اور ان کی بیماری کیا تھی؟",
+     "a_ur": "جون 1948 سے زیارت (بلوچستان) ریذیڈنسی میں آرام کیا؛ حالت بگڑنے پر کوئٹہ منتقل کیے گئے؛ 11 ستمبر 1948 کو وہیں وفات پائی؛ بیماری تپ دق (ٹی بی) تھی؛ بعض رپورٹس میں پھیپھڑوں کا کینسر بھی بتایا جاتا ہے۔",
+     "id": "fd61961d250e02c15a7c5b8a90695a55313cb4bfcba3b1581421fae0da47c571"
+    },
+    {
+     "n": 213,
+     "q": "What is Pakistan's dispute with Afghanistan about?",
+     "a": "Main issues: cross-border terrorism (TTP using Afghan soil — Pakistan says Kabul has not stopped it; Kabul denies control), the Durand Line border, the return of Afghan refugees, and border clashes in 2025–26. Pakistan's line: terrorism is internationally condemned; it wants dialogue through the Doha Process plus border security.",
+     "q_ur": "پاکستان کے افغانستان کے ساتھ کیا مسائل ہیں؟",
+     "a_ur": "دہشت گردی/ٹی ٹی پی افغانی مٹی پر کارروائی (پاکستان کا موقف)، ڈورانڈ لائن، افغان مہاجرین کی واپسی، 2025–26 سرحدی جھڑپیں۔ پاکستان: دہشت گردی غیر قانونی؛ دوحا پروسیس اور سرحدی حفاظت۔",
+     "id": "d790f8e4539b2548212aef35d93268771985ec211fcff5976029702e54de9d28"
+    },
+    {
+     "n": 214,
+     "q": "What is the Shimla Agreement and how many POWs were released?",
+     "a": "The Simla Agreement (2 July 1972) between Zulfikar Ali Bhutto and Indira Gandhi after the 1971 war: it fixed the Line of Control (LOC), made settling the dispute bilateral with no third-party mediation, and India promised troop withdrawal within 30 days. India released about 90,000+ Pakistani POWs (93,000 is the figure usually quoted), mostly by 1972–74.",
+     "q_ur": "شملہ معاہدہ کیا ہے؟ کتنے جنگی قیدی رہا کر دیے گئے؟",
+     "a_ur": "شملہ معاہدہ (2 جولائی 1972) بھٹو اور اندرا گاندھی کے درمیان 1971 کی جنگ کے بعد؛ کنٹرول لائن (LOC) مقرر؛ دو طرفہ حل (تسمح مداخلت نہیں)؛ 30 دن میں فوجی انخلا؛ 90,000+ پاکستانی جنگی قیدی رہا کر دیے گئے (عام طور پر 93,000 بتایا جاتا ہے)۔",
+     "id": "0d52ea1ae2310243076fc8def84362893ff0bece986ff0cf4a83a20b7793886c"
+    },
+    {
+     "n": 215,
+     "q": "How many princely states joined Pakistan, and which are the four of Balochistan?",
+     "a": "Around 565 princely states joined Pakistan at independence; the four famous Balochistan ones are Kalat, Kharan, Makran and Lasbela. The Khan of Kalat signed accession on 27 March 1948.",
+     "q_ur": "کتنے نوابی ریاستیں شمولیت اختیار کی؟ بلوچستان کی چار؟",
+     "a_ur": "تقریباً 565 نوابی ریاستیں؛ بلوچستان کی مشہور چار: قلات، خاران، مکران، لسبیلہ۔ خانِ قلات نے 27 مارچ 1948 کو الحاق کیا۔",
+     "id": "8515838873913e7d463dbf68c19edf37d40455f44db3cf0317edeaf378a31aad"
+    },
+    {
+     "n": 216,
+     "q": "Why was an interim constitution needed, and who took oath?",
+     "a": "After 1971 (the loss of East Pakistan) Zulfikar Ali Bhutto needed a legal framework for the remaining West Pakistan; the Interim/Provisional Constitution of 1972 was enforced on 21 April 1972 and Bhutto took oath as President. It stayed in force until the 1973 Constitution.",
+     "q_ur": "عبوری آئین کی ضرورت کیوں پڑی اور کس نے حلف لیا؟",
+     "a_ur": "1971 میں مشرقی پاکستان کے ضائع ہونے کے بعد ذوالفقار علی بھٹو کو باقی مغربی پاکستان کے لیے قانونی ڈھانچہ درکار تھا؛ 1972 کا عبوری آئین 21 اپریل 1972 نافذ ہوا اور بھٹو نے صدر کی حیثیت سے حلف لیا؛ 1973 کے آئین تک نافذ رہا۔",
+     "id": "f6a4e17bf7f9c276a7dbd9cfb707d6052161bbd2dd7092ea75e3244a8bae4d20"
+    },
+    {
+     "n": 217,
+     "q": "Where are Pakistan's oil refineries?",
+     "a": "The main oil refineries: National Refinery Ltd (NRL) in Karachi; Pakistan Refinery Ltd (PRL) in Karachi; Attock Oil Company (Morgah, Rawalpindi); Pak-Arab Refinery (PARCO) at Mahmood Kot near Multan; and Byco Oil and Cnergico at Hub, Karachi.",
+     "q_ur": "پاکستان میں تیل کی ریفائنریاں کہاں ہیں؟",
+     "a_ur": "نارل اور پی آر ایل کراچی؛ اٹک آئل (مورگاہ، راولپنڈی)؛ پارکو (محمود کوٹ، ملتان)؛ بائی کو اور سی نرجی کو (حب، کراچی)۔",
+     "id": "bd472a34c093e6729d9c670278fffe8993825e1cd2dc8d2a98c9bd4970f64d97"
+    },
+    {
+     "n": 218,
+     "q": "What is the Indus Waters Treaty?",
+     "a": "Signed in 1960 under World Bank mediation between India and Pakistan: the three western rivers (Indus, Jhelur, Chenab) go to Pakistan and the three eastern rivers (Ravi, Sutlej, Beas) to India.",
+     "q_ur": "انڈس واٹر معاہدہ کیا ہے؟",
+     "a_ur": "انڈس واٹر معاہدہ (1960) ورلڈ بینک کی ثالثی میں بھارت و پاکستان کے درمیان: مغربی تین دریاؤں (انڈس، جہلم، چناب) کو پاکستان؛ مشرقی تین (راوی، ستلج، بیاس) کو بھارت۔",
+     "id": "3736a0ce651858ecae14530634baa0951ae913b216a7c733ce8e6373cd7e9e40"
+    },
+    {
+     "n": 219,
+     "q": "How is Indus water shared among Pakistan's provinces?",
+     "a": "Under the 1991 Water Apportionment Accord: Punjab 63.57%, Sindh 27.4%, KP 9.8% fixed shares, delivered through barrages and canals; disputes go to IRSA and the Council of Common Interests (CCI).",
+     "q_ur": "پاکستان کے اندر انڈس کا پانی کیسے تقسیم ہوتا ہے؟",
+     "a_ur": "واٹر اپورشن ایکارڈ (1991): پنجاب 63.57٪، سندھ 27.4٪، کے پی 9.8٪؛ بحران پر آئرسیا اور سی سی آئی۔",
+     "id": "abdd5c4f3809ddce071d9e0cee71752e534f75361d21371c4d8edc1a9ec46e68"
+    },
+    {
+     "n": 220,
+     "q": "What is FATA and how many agencies?",
+     "a": "FATA (Federally Administered Tribal Areas) had 7 agencies — Bajaur, Mohmand, Khyber, Orakzai, Kurram, North Waziristan, South Waziristan — each run by a Political Agent; it was merged with KP under the 25th Amendment in May 2018.",
+     "q_ur": "فاٹا کیا ہے اور کتنے ایجنسیاں ہیں؟",
+     "a_ur": "فاٹا (وفاقی زیرِ انتظام قبائلی علاقہ جات) کی 7 ایجنسیاں تھیں: باجوڑ، مہمند، خیبر، اوریکزئی، کررام، شمالی اور جنوبی وزیرستان — ہر ایک کے سربراہ 'پولیٹیکل ایجنٹ'؛ 25 ویں ترمیم (مئی 2018) کے بعد خیبر پختونخوا میں ضم۔",
+     "id": "522642598dce1632437cd912370b9442ee0121b5fb9b116dbc06b79283270664"
+    },
+    {
+     "n": 221,
+     "q": "Who named NWFP and what is it called now?",
+     "a": "NWFP ('North-West Frontier Province') was named under British colonial rule (created 1901); it was renamed Khyber Pakhtunkhwa in 2010 after the 18th Amendment.",
+     "q_ur": "NWFP کا نام کس نے رکھا اور اب کیا کہلاتا ہے؟",
+     "a_ur": "NWFP (شمالی مغربی سرحدی صوبہ) برطانوی دور (1901) میں نام پڑا؛ 2010 میں 18 ویں ترمیم کے بعد خیبر پختونخوا۔",
+     "id": "dc44f9832efe14a08f57c8f305fd7ad0025757f3693afffd3130313803169a9b"
+    },
+    {
+     "n": 222,
+     "q": "Why is it called Sindh?",
+     "a": "Sindh is named after the Sindhu (Indus) river that flows through it — from Sanskrit 'Sindhu' (river); through Persian 'Sindhu' → Arabic 'Hind' → 'India'.",
+     "q_ur": "سندھ کا نام کیسے پڑا؟",
+     "a_ur": "سندھ کا نام دریائے سندھ (سندھو) سے آیا؛ سنسکرت 'سندھو' (دریا) → فارسی → عربی 'ہند' → 'انڈیا'۔",
+     "id": "a63e2d0a229d41b85d989158dcd5c406bf218c3997832429d814b52ecf305fda"
+    },
+    {
+     "n": 223,
+     "q": "Why is Jacobabad called Jacobabad?",
+     "a": "Jacobabad (Sindh) is named after Brigadier General John Jacob of the East India Company, who founded the city in the 1840s and developed canals from the Indus; it is also called the world's hottest city (50°C+ records).",
+     "q_ur": "جیکب آباد کا نام کیسے پڈا؟",
+     "a_ur": "جیکب آباد (سندھ) کمپنی کے برنیش برگیڈیر جنرل جان جیکب کے نام پر؛ 1840 کی دہائی میں شہر قائم اور انڈس سے نالے بنائے؛ دنیا کی گرم ترین شہر (50°C+) بھی کہلاتا ہے۔",
+     "id": "74cde02fe972b5826188f95f92e52326093d719fe97060cb41695ee2e71e174d"
+    },
+    {
+     "n": 224,
+     "q": "Which MoUs did Pakistan sign in Russia?",
+     "a": "On PM Shehbaz Sharif's Nov–Dec 2026 Moscow visit, 16 agreements/MoUs were signed covering taxation, trade, agriculture, industry, science and technology, education, outer space, transport, culture, youth, digital technology, pharmaceuticals and energy — with a $5 billion bilateral trade target by 2030.",
+     "q_ur": "روس میں کون سے معاہدات ہوئے؟",
+     "a_ur": "وزیراعظم شہباز شریف کی مشاہد روس دورے (30 نومبر-3 دسمبر 2026) میں 16 معاہدات: ٹیکس، تجارت، زراعت، صنعت، سائنس و ٹیکنالوجی، تعلیم، خلائی، نقل و نقل، ثقافت، نوجوان، ڈیجیٹل، ادویات، توانائی؛ $5 ارب تجارت کا ہدف 2030 تک۔",
+     "id": "5af6ca45588efc1fbbf459e7571a820e60fe90fbfeb27661da7a990211ddd3ce"
+    },
+    {
+     "n": 225,
+     "q": "Who helped Pakistan financially in its early years?",
+     "a": "After independence, Pakistan was aided by the USA (PL-480 food aid, Point Four, Colombo Plan) and Commonwealth partners. China-Pakistan friendship began early — Pakistan recognised the PRC in 1950 — and the 1966 friendship treaty deepened ties.",
+     "q_ur": "پاکستان کے ابتدائی عرصہ میں کس نے مالی مدد کی؟",
+     "a_ur": "آزادی کے بعد امریکہ (PL-480، پوائنٹ فور، کولمبو پلان) اور دولتِ مشترکہ شرکائے قافل؛ 1950 میں پاکستان نے عوامی جمہوریہ چین کو پہچانا؛ 1966 میں دوستی معاہدہ۔",
+     "id": "68e90b92ddea5f06e002ed2b1ffab3fe3688a17485873945937c4c6053b8d2e5"
+    },
+    {
+     "n": 226,
+     "q": "What is corruption, and why is 9 December important?",
+     "a": "Corruption is the abuse of public power for private gain — bribery, embezzlement, nepotism. 9 December is International Anti-Corruption Day (UNCAC adopted 2003); Pakistan's NAB investigates such cases.",
+     "q_ur": "کرپشن کیا ہے؟ 9 دسمبر کی اہمیت؟",
+     "a_ur": "کرپشن = عہدے کا غلط استعمال؛ رشوت، غبن، عفویت۔ 9 دسمبر عالمی یوم کرپشن کے خلاف (UNCAC 2003)؛ نیب تحقیقات کرتی ہے۔",
+     "id": "b0198775de587d506901615d19ea1fe18e88797a635101932e1f1efca30f4e23"
+    },
+    {
+     "n": 227,
+     "q": "What happened on 10 December and why is 9 December important for IT?",
+     "a": "10 December is Human Rights Day (UDHR 1948) and Nobel Day. For IT: 9 December 1968 was 'The Mother of All Demos' — Douglas Engelbart publicly demonstrated the mouse, hyperlinks, collaborative editing and video conferencing for the first time.",
+     "q_ur": "10 دسمبر کو کیا ہوا؟ 9 دسمبر کی آئی ٹی اہمیت؟",
+     "a_ur": "10 دسمبر = یومِ انسانی حقوق (UDHR 1948) اور نوبل ڈے۔ آئی ٹی: 9 دسمبر 1968 'دی ماں آف آل ڈیموز' — ڈگلس اینگلبرٹ نے ماؤس، ہائپر لنکس، مشترکہ تدوین، ویڈیو کانفرنسنگ کا پہلا مظاہرہ کیا۔",
+     "id": "fa04e96468efbebdb630980cb742c17842bfeeda3c7d4dabe8b429851d2a4854"
+    },
+    {
+     "n": 228,
+     "q": "What is the judicial role... no: what is Iman-e-Mufassil and Iman-e-Mujmal?",
+     "a": "Iman-e-Mujmal (comprehensive faith) is the short declaration: 'I believe in Allah as He is known by His names and attributes, and I accept all the prophets and books by heart' (a summary a person can state quickly). Iman-e-Mufassil (detailed faith) lists the articles: belief in Allah, His angels, His books, His messengers, the Last Day, and Destiny (Qadar) — good and bad. A common test: a panelist asks 'recite your faith' — salute your Iman-e-Mujmal by heart and explain Iman-e-Mufassil point by point.",
+     "q_ur": "ایمانِ مجمل اور ایمانِ مفصل کیا ہے؟",
+     "a_ur": "ایمانِ مجمل (مختصر): 'آمنت باللہ کما ھو باسمہ و صفاتہ، و قبلت جمیع شرائعہ' (خلاصہ اظہار)؛ ایمانِ مفصل (تفصیلی): اللہ، فرشتے، کتب، رسل، یومِ آخرت، تقدیر (خیر و شر) — چھ ایمانیات۔ پینل سوال کرے تو مجمل دلوں سے اور مفصل تفصیل سے۔",
+     "id": "2087cf535a32e4d207a8fe54d386046cb7455959408efe4bccda244fd1368ef7"
+    },
+    {
+     "n": 229,
+     "q": "Why was Pakistan's 1972 interim constitution made?",
+     "a": "After 1971 (the loss of East Pakistan) Zulfikar Ali Bhutto needed a legal framework to govern the remaining West Pakistan; he imposed the Interim (Provisional) Constitution of 1972 (enforced 21 April 1972) and took oath as President. It stayed in force until the 1973 Constitution. (If the panel asks 'what charge/oath did Bhutto take': he took the oath as President and CMLA.)",
+     "q_ur": "1972 کا عبوری آئین کیوں بنا؟",
+     "a_ur": "1971 میں مشرقی پاکستان کے ضائع ہونے کے بعد ذوالفقار علی بھٹو کو باقی مغربی پاکستان کے لیے قانونی ڈھانچہ درکار تھا؛ 21 اپریل 1972 عبوری آئین نافذ اور صدر (اور چیف مارشل لاء ایڈمنسٹریٹر) کے حلف لیے۔",
+     "id": "9b81d322cf4ba9ee2e7aec9c1db198c34d07b9b8346350438d2644e83e3890a9"
+    },
+    {
+     "n": 230,
+     "q": "When did Pakistan's 1970 events (Khutba-e-Alahabad?) happen?",
+     "a": "Hmm — the panel likely means the Lahore Resolution (23 March 1940) or the 1946 Cabinet Mission; '1940 mein kya hua tha?' → the Lahore (Pakistan) Resolution was passed on 23 March 1940 at Minto Park, moved by A.K. Fazlul Huq, presided by Jinnah. 'Khutba-e-Ilahabad' is not standard — ask for clarification.",
+     "q_ur": "1940 میں کیا ہوا تھا؟",
+     "a_ur": "1930s/W: پاکستان قراردادِ لاہور 23 مارچ 1940، منٹو پارک لاہور — اے کے فضل الحق نے پیش کی، جناح صدارت کی۔ 'خطبۂ الہ آباد' معیاری نہیں — وضاحت طلب کریں۔",
+     "id": "ea51353f12b19126d0ae3bb71ea6cdcb313824d4d4b04df45bfcb78c63f5b884"
+    },
+    {
+     "n": 231,
+     "q": "Why is a date important to computers? (e.g., 10 Dec, 1940)",
+     "a": "The date to remember is 9/10 December: 9 December 1968 was 'The Mother of All Demos' — Douglas Engelbart publicly demonstrated the mouse, hyperlinks, collaborative editing and video conferencing for the first time (the birth of modern computing). Other IT anniversaries: 1 Jan 1983 (ARPANET adopts TCP/IP), 25 Dec 1990 (first web server), 6 Aug 1991 (first website).",
+     "q_ur": "کمپیوٹر کے لیے تاریخ کی اہمیت؟",
+     "a_ur": "یاد رکھنے والی تاریخ 9/10 دسمبر: 9 دسمبر 1968 'دی ماں آف آل ڈیموز' — ڈگلس اینگلبرٹ نے ماؤس، ہائپر لنکس، مشترکہ تدوین، ویڈیو کانفرنسنگ کا پہلا مظاہرہ کیا (جدید کمپیوٹنگ کا آغاز)۔ دیگر: 1 جنوری 1983 (TCP/IP)، 25 دسمبر 1990 (پہلا ویب سرور)، 6 اگست 1991 (پہلی ویب سائٹ)۔",
+     "id": "200dfc85cc693349b4d3eb6be05168ca8ebd711bfb57d1dcd359a2715f767378"
+    },
+    {
+     "n": 232,
+     "q": "What is climate change's negative effect on animals?",
+     "a": "Negative effects: coral bleaching (ocean warming), habitat loss forcing migration, breeding seasons mismatching food supply, heat stress and dehydration, spread of tropical diseases to new areas, ocean acidification weakening shells; examples: polar bears (sea-ice loss), turtles (nesting sand temperature), frogs (chytrid fungus).",
+     "q_ur": "آبوہوا جانوروں پر منفی اثرات؟",
+     "a_ur": "منفی اثرات: کورل بلیچنگ، مساحت کا خاتمہ، ہجرت، غذا اور حالتِ بے جوڑی، گرمی/پانی کی کمی، بیماریوں کا پھیلاؤ، سمندر کا تیزابیت؛ مثالیں: برفانی منکی (سمندر برف)، کسم کا گھر، مینڈک۔",
+     "id": "44e0622a24b195d3dcd374973dcbc2bfaeb87d206dbe478c6198ea2dffe36689"
     }
    ]
   },
@@ -4473,6 +4825,110 @@
      "q_ur": "چاغی کہاں ہے اور کس پہاڑ کے قریب؟",
      "a_ur": "جنوب مغربی بلوچستان؛ ایران اور افغانستان کی سرحد (نوکنڈی)؛ کوہِ تفتان (آتش فشاں) کے قریب؛ راش کوہ سلسلے میں 1998 کے ایٹمی تجربے ہوئے۔",
      "id": "fec402164707a295ba3da9010f160d89aa0574b8dcaa66988736e1f60a552061"
+    },
+    {
+     "n": 117,
+     "q": "Who represented Musakhel (and Drazinda?) in the Shahi Jirga of 29 June 1947?",
+     "a": "VERIFIED: on 29 June 1947 the Shahi Jirga (tribal sardars) and Quetta Municipal Committee members voted unanimously for British Balochistan to join Pakistan. The published member lists (~53 sardars) do not identify a specifically 'Musakhel' or 'Drazinda' delegate by name; the panel's 'Durug' is probably Drazinda, a tehsil of Musakhel district. The specific Musakhel/Drazinda representative is a local genealogical/tribal fact (likely a Buzdar sardar) — confirm it from the Musakhel District Gazetteer or local elders before the interview; do NOT invent a name.",
+     "q_ur": "شاہی جرگے (29 جون 1947) میں موسیٰ خیل (اور دراندرا/درگ؟) کی نمائندگی کس نے کی؟",
+     "a_ur": "تصدیق شدہ: 29 جون 1947 کو شاہی جرگے نے یونانم قرار دیا کہ برٹش بلوچستان پاکستان میں شامل ہو؛ شائع شدہ فہرستوں میں موسیٰ خیل/دراندرا کے مخصوص رکن کا نام واضح نہیں؛ ’درگ‘ غالباً دراندرا (موسیٰ خیل کی تحصیل) ہے؛ مقامی بزرگوں یا ضلعی گزٹئر سے تصدیق کریں — نام خود نہ گھڑیں۔",
+     "id": "fa148545029c7c4e2967b1366fddbf9b640e691f45b099b7e181b5e4091323cd"
+    },
+    {
+     "n": 118,
+     "q": "What happened at Reko Diq in December 2026, and who operates it?",
+     "a": "Reko Diq is the huge copper-gold deposit in Chagai district, operated by Barrick Gold (Canada) — 50% Barrick, 25% federal government, 25% Balochistan government. On 3–5 Dec 2026 militants (BLA claimed) attacked the project; about nine people were killed — reports mention South African and Australian workers and Pakistani security personnel; several staff were taken hostage, most later freed; operations were suspended; Interior Minister Mohsin Naqvi visited Quetta and PM Shehbaz reviewed security. Dates and figures stay approximate — verify before quoting.",
+     "q_ur": "ریکوڈک میں دسمبر 2026 میں کیا ہوا؟ کون سی کمپنی چلا رہی ہے؟",
+     "a_ur": "ریکوڈک (ضلع چاغی) دنیا کا بڑا تانبا-سونے کا ذخیرہ؛ آپریٹر بیرک گولڈ (کینیڈا): 50٪ بیرک، 25٪ وفاقی حکومت، 25٪ حکومت بلوچستان؛ 3–5 دسمبر 2026 کو (بی ایل اے نے دعویٰ کیا) حملہ؛ کم از کم نو افراد ہلاک — غیر ملکی کارکن (جنوبی افریقی، آسٹریلوی) اور پاکستانی سیکیورٹی اہلکار؛ کئی افراد یرغمال، زیادہ تر رہا؛ عملیات معطل؛ وزیر داخلہ محسن نقوی کوئٹہ پہنچے؛ پی ایم نے سیکیورٹی جائزہ لیا۔",
+     "id": "f974822a7d651238f1d7f83708fea30d608fb1ff31908451afb7b7344e22f3e9"
+    },
+    {
+     "n": 119,
+     "q": "What is Hinglaj Mata?",
+     "a": "Hinglaj Mata is a revered Hindu goddess; her cave temple is at Hinglaj in Lasbela/Harnai district, Balochistan — one of the 52 Shaktipeethas. Hindus perform the long Hinglaj Yatra through Balochistan to reach it.",
+     "q_ur": "ہنگلاج ماتا کیا ہے؟",
+     "a_ur": "ہنگلاج ماتا ایک ہندی دیوی؛ ماتھ لسبیلہ/ہرنائی (بلوچستان) میں غار، 52 شکتی پیتھوں میں ایک؛ بلوچستان سے گزرتی ہنگلاج یاترا (تیرتھ یاترا) اہم ہے۔",
+     "id": "05e9645d74fbb3cea104298ade3c12277606c8413edea3a6c52c9506263c6fd7"
+    },
+    {
+     "n": 120,
+     "q": "Who was Murad Jamali?",
+     "a": "Murad Jamal/Jamali was a local leader after whom 'Dera Murad Jamali' (Nasirabad district) is named — the town's name became the district headquarters name. Verify exact lineage with local history before quoting.",
+     "q_ur": "مرد جمالی کون تھے؟",
+     "a_ur": "'دیرہ مراد جمالی' (ضلع نصیرآباد) کا نام مراد جمالی کے نام پر پڑا؛ صحیح نسب و سلسلہ مقامی تاریخ سے تصدیق کریں۔",
+     "id": "796e0483ff7bcf7febb1d6fd267b38cc8468c2e3c8eded9887ebc5c54b38f25d"
+    },
+    {
+     "n": 121,
+     "q": "What problems do fishermen face?",
+     "a": "Fishing is the main stay of Gwadar/Makran's coastal economy, but fishermen face diesel costs, no cold-storage or ice plants, weak harbour safety, old boats, no insurance or bank loans, over-fishing/trawling — and Gwadar expansions have displaced small fishing communities.",
+     "q_ur": "ماہی گیروں کے مسائل؟",
+     "a_ur": "گوادر/مکران ساحلی معیشت کا بنیادی ذریعہ؛ مسائل: ڈیزل مہنگا، برف/کولڈ اسٹوریج نہیں، کمزور بندرگاہی حفاظت، پرانے جہاز، ایشورنس/بینک قرض نہیں، بے دریغ ماہی گیری؛ گوادر کی توسیع سے چھوٹے ماہی گیر متاثر۔",
+     "id": "a00013cbd6f6472018453a04d39362b456e4186bb70126a5b16daef99c5ac75a"
+    },
+    {
+     "n": 122,
+     "q": "What is the economy of Turbat based on?",
+     "a": "Turbat (Kech district) is Balochistan's second largest city; its economy rests on agriculture (Turbat is famous for its dates), livestock, border trade with Iran, small industries, and now transport/trade routes via Gwadar.",
+     "q_ur": "توربت کی معیشت کیا ہے؟",
+     "a_ur": "توربت (ضلع کیچ) بلوچستان کا دوسرا سب سے بڑا شہر؛ زراعت (کھجور — مشہور)، بے پیشہ، ایران کے ساتھ سرحدی تجارت، چھوٹی صنعتیں، گوادر راستے۔",
+     "id": "ba56be4c4c2416d6d72cfa4a7cb8782beecca5d2c31ab2331b49c6ed0910d70f"
+    },
+    {
+     "n": 123,
+     "q": "How is irrigation done in your area?",
+     "a": "Most Balochistan land is irrigated by karez (underground qanat channels), springs and tubewells. The main systems are the Pat Feeder Canal and Kirthar Canal (Nasirabad), Daam and Khuzdar nullahs, and the Shahik dams. Problems: power/diesel cost, lack of canal lining and maintenance, and unequal water distribution.",
+     "q_ur": "علاقے کا آبپاشی نظام؟",
+     "a_ur": "زیادہ تر بلوچستان میں کریز (زیرزمین نالی)، چشما اور ٹیوب ویل؛ منصوبے: پیٹ فیڈر نہر، کیرتھر نہر (نصیرآباد)، دیم و خوزدار نالہ، شاہک ڈیم؛ مسائل: بجلی/ڈیزل، مرمت نہیں، غیر برابری۔",
+     "id": "c4decd5d182027299f7070478901a686925f0a4413bba70a35cbf88ca6ca3f74"
+    },
+    {
+     "n": 124,
+     "q": "What are the problems of schools in District Kalat?",
+     "a": "District Kalat lies in central Balochistan (Kalat Division), known for the historic Kalat State. School problems: distance and no transport, absentee teachers, shared or no buildings, water and electricity, single- or double-teacher schools, girls' schools lacking boundary walls and washrooms, and no IT labs or libraries.",
+     "q_ur": "ضلع قلات سکولوں کے مسائل؟",
+     "a_ur": "ضلع قلات وسطی بلوچستان (قلات ڈویژن)؛ تاریخی ریاستِ قلات۔ مسائل: فاصلہ/ٹرانسپورٹ، غیر حاضر اساتذہ، مشترک/غیر موجود عمارت، بجلی و پانی، ایک/دو استاد والی سکول، لڑکیوں کے سکول میں دیوار/باتھ روم نہیں، آئی ٹی لیب و لائبریری نہیں۔",
+     "id": "65bb1324a5dbe6f1b3bdd9fd4faad114f79442eb99a3347e8af0b5dbac2f05bf"
+    },
+    {
+     "n": 125,
+     "q": "What is Nasirabad named after?",
+     "a": "The commonly given answer is that Nasirabad is named after Sardar Nasir Khan Jamali; other local traditions exist, so confirm with a local elder before quoting.",
+     "q_ur": "نصیرآباد کا نام کیسے پڑا؟",
+     "a_ur": "عام روایت: نصیرآباد کا نام سردار نصیر خان جلالی سے؛ دیگر روایات بھی ہیں — اندازہ سے پہلہ مقامی بزرگ سے تصدیق کریں۔",
+     "id": "0d458a495cc5a8607a845f99933917210b9904ec96a94b207d05457f3a5ad89c"
+    },
+    {
+     "n": 126,
+     "q": "What is LUAWMS?",
+     "a": "The Lasbela University of Agriculture, Water and Marine Sciences (LUAWMS) in Uthal, Balochistan — a public university focusing on agriculture, water, marine sciences and allied fields.",
+     "q_ur": "LUAWMS کیا ہے؟",
+     "a_ur": "لسبیلہ یونیورسٹی آف ایگریکلچر، واٹر اینڈ میائن سائنسز (LUAWMS) اوتھل، بلوچستان — زراعت، پانی، سمندری علوم کی عوامی یونیورسٹی۔",
+     "id": "6dc67cfe9b6574935715973a4c71c6c628e6b32716011bee3ca1a22d8c7f2910"
+    },
+    {
+     "n": 127,
+     "q": "What are the advantages of Balochistan's coastal belt?",
+     "a": "Balochistan's ~771 km coastline gives Pakistan a deep-sea port (Gwadar), fish resources, CPEC connectivity, foreign investment and employment — an economic gateway for western China and Central Asia.",
+     "q_ur": "بلوچستان ساحلی پٹی کے فوائد؟",
+     "a_ur": "~771 کلومیٹر ساحلی پٹی؛ گوادر ڈیپ سی پورٹ؛ ماہی گیری؛ سی پیک؛ سرمایہ کاری اور روزگار؛ مغربی چین و وسطی ایشیا کا اقتصادی راستہ۔",
+     "id": "62df6ff487beeec4ff008a9ae322ddeb985d6d4bdc4dd2eabca1bfa8c1b2b696"
+    },
+    {
+     "n": 128,
+     "q": "What are the mountains around Quetta?",
+     "a": "The mountains around Quetta: Chiltan, Takatu (Takht-e-Sulaiman), Mehrgarh (Mehr Daro), Murdarzar, and Koh-e-Taftan is farther west; Koh-e-Sulaiman is the broader range; Zer Ghuni Pass and Harnai Pass connect it. (In the 11 Dec Naseerabad panel, the panelist added Koh-e-Mehrghur.)",
+     "q_ur": "کوئٹہ کے گرد و نواح کون سے پہاڑ ہیں؟",
+     "a_ur": "کوئٹہ کے گرد و نواح:چلتن، تکاتو (تخت سلیمان)، مہر گھر (مہر گھر)، مردارزار، کوہ تفتان (مغرب ہے)، سلیمان رینج، زرد گونی پاس، ہرنائی پاس۔",
+     "id": "d2edcc0d7efbe58a10ee81dccabbd8ec1bf1920891e17d1b45cb4507cc4e8cda"
+    },
+    {
+     "n": 129,
+     "q": "What role did Jamali tribes play in the Pakistan Movement?",
+     "a": "The Jamalis of Sindh/Balochistan (Jafar Jamali, Qazi Fazlullah etc.) supported the Pakistan Movement; Jafar Jamali was a close associate of Quaid-e-Azam and led the Muslim League in Sindh, advocating for the merger of Balochistan areas into Pakistan. For a Jamali candidate, keep answers focused on Muslim League activism and Jafar Jamali as the known figure.",
+     "q_ur": "پاکستان بننے میں جمالیوں کا کیا کردار تھا؟",
+     "a_ur": "جمالی قبائل نے پاکستان تحریک میں حصہ لیا؛ جعفر جمالی قائداعظم کے قریبی ساتھی اور سندھ میں مسلم لیگ کے رہنما تھے؛ بلوچستان کی علاقوں کے الحاق کی وکالت کی۔",
+     "id": "c296af677157b00badafcb7f4b46558d090d8024208c4c73c490f4da8706553e"
     }
    ]
   },
@@ -7338,6 +7794,118 @@
      "q_ur": "’گرین، ڈائنامک اور پرامڈ‘ پروگرامنگ سے کیا مراد؟",
      "a_ur": "سوال واضح نہیں؛ ممکنہ مطلب: (1) پروگرامنگ پیراڈائم (امپیریٹو، آبجیکٹ اورینٹڈ، فنکشنل، ڈائنامک ٹائپڈ)؛ (2) ’ٹیسٹنگ پرامڈ‘ (یونٹ → انٹیگریشن → اینڈ ٹو اینڈ)؛ (3) گرین کمپیوٹنگ۔ پینل سے وضاحت مانگیں۔",
      "id": "8c4faec79953d3afdec27329c05935ff9ff9385c7499c802a83c51b76faf62cd"
+    },
+    {
+     "n": 382,
+     "q": "Is a search engine a browser? What is the difference?",
+     "a": "No — a browser is software that fetches and displays web pages (Chrome, Firefox, Edge). A search engine is a website/service that indexes the web and returns matching pages for your query (Google, Bing). You open a browser first, then use a search engine inside it. The WWW is the linked-document system the browser displays.",
+     "q_ur": "سرچ انجن براؤزر ہے یا نہیں؟ فرق کیا ہے؟",
+     "a_ur": "نہیں؛ براؤزر وہ سافٹ ویئر ہے جو ویب صفحات دکھاتا ہے (کروم، فائر فاکس، ایج)؛ سرچ انجن ویب کا انڈیکس بنا کر سوال کا جواب دیتا ہے (گوگل، بنگ)؛ پہلے براؤزر کھولتے ہیں، پھر اس میں سرچ انجن استعمال کرتے ہیں؛ www وہ دستاویزوں کا نظام ہے جو براؤزر دکھاتا ہے۔",
+     "id": "c2248d5444ceba5da0ff456b79d41b60c741b6c42711e61984009ae31fdb2523"
+    },
+    {
+     "n": 383,
+     "q": "What is Microsoft?",
+     "a": "An American multinational technology company founded in 1975 by Bill Gates and Paul Allen ('microcomputer software'). Products: Windows OS, MS Office (Word, Excel, PowerPoint, Outlook), Azure cloud, Xbox, LinkedIn, GitHub, Teams. Headquartered in Redmond, Washington.",
+     "q_ur": "مائیکروسافٹ کیا ہے؟",
+     "a_ur": "امریکی ٹیکنالوجی کمپنی؛ 1975 میں بل گیٹس اور پال ایلن نے بنائی (’مائیکروکمپیوٹر سافٹ ویئر‘)؛ مصنوعات: ونڈوز، ایم ایس آفس، ایژر کلاؤڈ، ایکس بکس، لنکڈ اِن؛ ہیڈ کوارٹر ریڈمنڈ، واشنگٹن۔",
+     "id": "3d150d5ebf95805006c589d5d9a028942ac02f14a2b4dfaa0028dacd569e961b"
+    },
+    {
+     "n": 384,
+     "q": "What are the good and bad sides of ChatGPT / generative AI?",
+     "a": "Good: instant drafting, learning help, coding assistance, translation, summarizing, 24/7 availability, accessibility. Bad: confident wrong answers (hallucination), cheating in exams, bias in training data, privacy leaks if you paste secrets, over-reliance killing critical thinking, deepfakes/misinformation, jobs reshaped. Use it as an assistant, verify before trusting.",
+     "q_ur": "چیٹ جی پی ٹی / اے آئی کے اچھے اور برے پہلو؟",
+     "a_ur": "اچھے: فوری مسودہ، سیکھنے میں مدد، کوڈنگ، ترجمہ، خلاصہ، 24/7 دستیابی؛ برے: غلط جوابات (ہیلوسینیشن)، نقل، تعصب، راز فاش ہونے کا خطرہ، اندھا انحصار، ڈیپ فیک/جھوٹی خبریں؛ اسسٹنٹ کی طرح استعمال کریں، تصدیق ضروری۔",
+     "id": "4b3f0fdfd21fb009292b9341556d4659d7634ff1c9e0c9e7f3f3317f7fc3f4b6"
+    },
+    {
+     "n": 385,
+     "q": "What is reactive vs proactive security?",
+     "a": "Proactive = stopping attacks before they happen: patching, firewalls, least privilege, monitoring/IDS, training staff, threat hunting. Reactive = responding after an incident: detection response, incident response teams, recovery, forensics, patching after breach. Good defence needs both — mainly proactive.",
+     "q_ur": "ری ایکٹو بمقابلہ پرو ایکٹو سیکیورٹی؟",
+     "a_ur": "پرو ایکٹو = حملہ ہونے سے روکنا: پیچنگ، فائر وال، کم سے کم اختیار، نگرانی، ٹریننگ؛ ری ایکٹو = حملے کے بعد ردِعمل: انسیڈنٹ ریسپانس، فارنزکس، بحالی؛ اچھا دفاع دونوں چاہتا ہے — ترجیح پرو ایکٹیو کو۔",
+     "id": "187d8c09e005f2da5acae74538ed6dccf76b66a63a01eced43226de7098ba20a"
+    },
+    {
+     "n": 386,
+     "q": "Why are security forces often reactive rather than proactive?",
+     "a": "Attacks are asymmetric and unpredictable; intelligence is hard in vast terrain and porous borders; threats mutate faster than planning; legal/political constraints and resource limits; reactive operations are easier to fund and measure. Best practice mixes strong preventive intelligence with rapid reaction.",
+     "q_ur": "سیکیورٹی فورسز اکثر ری ایکٹو کیوں ہوتی ہیں؟",
+     "a_ur": "حملے غیر متناظر اور غیر متوقع؛ وسیع سرحدوں اور مشکل علاقوں میں انٹیلیجنس مشکل؛ خطرات تیز رفتاری سے بدلتے ہیں؛ قانونی/سیاسی حدود؛ وسائل کی کمی؛ بہتر حکمت: مضبوط حفاظتی اقدامات + تیز ردعمل۔",
+     "id": "3cb04b6c58b06b5c138fce341c74f0e9bf04f355b36135c72d823118f036a5e9"
+    },
+    {
+     "n": 387,
+     "q": "What is the energy behind the internet?",
+     "a": "Data travels as energy: light pulses through fiber-optic cables and electromagnetic radio waves (Wi-Fi, 4G/5G, microwave, satellite) in the air; the whole system (data centres, routers, servers, your phone) is powered by electricity. The internet is electricity + light.",
+     "q_ur": "انٹرنیٹ کے پیچھے کون سی توانائی ہے؟",
+     "a_ur": "ڈیٹا توانائی کی شکل میں سفر کرتا ہے: فائبر آپٹک میں روشنی کی پلسز اور ہوا میں برقی مقناطیسی لہریں (وائی فائی، 4G/5G، مائیکرو ویو)؛ پورا نظام (ڈیٹا سینٹر، روٹر، سرور، فون) بجلی سے چلتا ہے — انٹرنیٹ = بجلی + روشنی۔",
+     "id": "993611ad972c17ab87eda18549c72efccbad0e812a584c051bb327625721d08c"
+    },
+    {
+     "n": 388,
+     "q": "What are ICS and 'NWFP Pearl'?",
+     "a": "ICS = Intermediate in Computer Science (pre-engineering group in the Pakistani system: Physics, Maths, Chemistry/Computer Science after matric). 'Pearl' in the NWFP context is unclear — the panel probably meant a 'Pearl' (laptop/computer 'Pearl' model or the 'Pearl' name of a hosteller) — if unsure, say honestly that you don't recognise the term and ask for clarification.",
+     "q_ur": "آئی سی ایس اور 'پیئر' کیا ہے؟",
+     "a_ur": "آئی سی ایس = انٹریمیڈیٹ ان کمپیوٹر سائنس (میٹرک کے بعد فزکس، ریاضی، کیمیا/کمپیوٹر سائنس)۔ 'پیئر' کے حوالے سے سیاق غیر واضح — پیپر (لیپ ٹاپ) یا کسی ماڈل کا نام ہو سکتا ہے؛ یقین نہ ہو تو سچ بولو اور وضاحت مانگیں۔",
+     "id": "7c017732754823bf062d4640051aa11f96441230eb0615ce577524b65360d8dc"
+    },
+    {
+     "n": 389,
+     "q": "What is ICS?",
+     "a": "ICS (Intermediate in Computer Science) is the intermediate degree in Pakistan after matriculation — students study Physics, Mathematics and Computer Science as core subjects; a stepping stone for BS Computer Science / Software Engineering.",
+     "q_ur": "آئی سی ایس (ICS) کیا ہے؟",
+     "a_ur": "آئی سی ایس (انٹر میڈیٹ ان کمپیوٹر سائنس) میٹرک کے بعد پاکستان میں انٹرینیویٹ ڈگری — فزکس، ریاضی اور کمپیوٹر سائنس؛ بی ایس کمپیوٹر سائنس/سافٹ ویئر انجینئرنگ کا پہاڑی ہے۔",
+     "id": "aac8c987ffa87fcc9fa1a4c0c9e24f4daa4eae55b149dcfc17cf592a80fe81bd"
+    },
+    {
+     "n": 390,
+     "q": "What is the meaning of 'science' in the literal sense?",
+     "a": "Science = systematic knowledge of the physical or natural world gained through observation and experiment. The word comes from Latin 'scientia' = knowledge (from scire 'to know'); Arabic: 'ilm — knowledge.",
+     "q_ur": "سائنس کا لفظی مطلب؟",
+     "a_ur": "سائنس = مشاہدے اور تجربے سے حاصل ہونے والا منظم معلومات کا نظام، لفظی: لاطینی 'ساینشیا' (سچیر، جاننا)؛ عربی: علم۔",
+     "id": "20ea611e3e2a3f17f934a1ad4ccb0e8d54a03cc601cb339c57dde2b3de954c85"
+    },
+    {
+     "n": 391,
+     "q": "What is 'BSc' and why is it called a bachelor's degree?",
+     "a": "BSc = Bachelor of Science — the first degree after higher secondary, called a 'bachelor' (young graduate/learner) from the medieval tradition; 'Baccalaureus' in Latin = a beginner/young man, later an undergraduate degree holder. In the Pakistani system it takes four years after FSc/ICS.",
+     "q_ur": "بی ایس سی کا مطلب؟ بیچلر کیوں کہلاتا ہے؟",
+     "a_ur": "بی ایس سی = بیچلر آف سائنس — اعلیٰ ثانوی کے بعد پہلی ڈگری؛ 'بیچلر' لاطینی 'baccalaureus' (نو آموز/جوان) سے؛ پاکستانی نظام میں ایف ایس سی/ICS کے بعد چار سال۔",
+     "id": "05f7e3a12d6ca4e325bfc01338bab0cdf35a6c2cb5b6b17c9a21fd3f062eae26"
+    },
+    {
+     "n": 392,
+     "q": "What is AI (Artificial Intelligence)?",
+     "a": "AI = teaching machines to perform tasks that normally need human intelligence — learning (ML), reasoning, problem-solving, perception (vision/speech), language (NLP). Narrow AI is what we use today (ChatGPT, face unlock, spam filters); general AI (equal to human abilities) is still not real.",
+     "q_ur": "اے آئی (Artificial Intelligence) کیا ہے؟",
+     "a_ur": "اے آئی = مشینوں کو وہ کام سکھانا جس کے لیے انسانی ذہانت چاہیے — سیکھنا (مشین لرننگ)، استدلال، مسئلہ حل، ادراک (نظر/آواز)، زبان (NLP)۔ آج ہم Narrow AI (چیٹ جی پی ٹی، فیس ان لاک، اسپام فلٹر) استعمال کرتے ہیں؛ General AI ابھی غیر حقیقی ہے۔",
+     "id": "8850dc1629fef0ba30aacb60a06097b13bb56b4fdff5ccb316b92e42c96cae26"
+    },
+    {
+     "n": 393,
+     "q": "What is information and what is data?",
+     "a": "Data = raw facts/figures (e.g., 23, Karachi). Information = processed, organised data with meaning (e.g., '23 students in Karachi enrolled'). Chain: data → information → knowledge → wisdom.",
+     "q_ur": "انفارمیشن اور ڈیٹا کیا ہیں؟",
+     "a_ur": "ڈیٹا = خام حقائق/اعداد (مثلاً 23، کراچی)؛ انفارمیشن = پراسس شدہ، منظم ڈیٹا جس کا مطلب ہو ('کراچی میں 23 طلبہ داخل')۔ سلسلہ: ڈیٹا → معلومات → علم → حکمت۔",
+     "id": "93d4b14d315460234d617f57862716820a8f41976df124e7e1e347786f563dd2"
+    },
+    {
+     "n": 394,
+     "q": "What is WWW and who invented it?",
+     "a": "The World Wide Web (WWW) is the system of interlinked hypertext documents accessed via the Internet (HTTP/HTML/URL), invented by Tim Berners-Lee at CERN in 1989–1991; first website 1991. (Internet came earlier — 1969 ARPANET.)",
+     "q_ur": "ورلڈ وائڈ ویب کیا ہے؟ کس نے بنایا؟",
+     "a_ur": "ورلڈ وائڈ ویب (WWW) = انٹرنیٹ پر ہائپر ٹیکسٹ دستاویزوں کا باہم جڑا نظام (HTTP/HTML/URL)؛ ٹِم برنرز لی نے سرن میں 1989–91 ایجاد کیا؛ پہلی ویب سائٹ 1991۔ انٹرنیٹ پہلے (1969 ARPANET) تھا۔",
+     "id": "704b2667a692f84fa9bdd95f27370f5fdbbe9d3f4c44b1fc2e40f44d756b98c1"
+    },
+    {
+     "n": 395,
+     "q": "What is climate change's effect on animals?",
+     "a": "Climate change affects animals by: habitat loss (warming forces species to move to higher latitudes/altitudes), phenology mismatch (breeding/migration timing vs food availability), coral bleaching, disease spread, heat stress, and acidification of oceans. Positive/negative: some species expand range (e.g., jellyfish blooms), but extinction risk rises for polar/coral/endemic species.",
+     "q_ur": "آبوہوا کی تبدیلی جانوروں کو کیسے متاثر کرتی ہے؟",
+     "a_ur": "آب و ہوا کی تبدیلی: مساحت کا خاتمہ (پرتتال/بلندی کی طرف منتقل)، فصل/ہجرت کے اوقات کا بے جوڑ ہونا (کورل بلیچنگ)، بیماریاں، گرمی کا دباؤ، سمندر کا تیزابیت۔ مثبت/منفی: کچھ انواع پھیلتی ہیں، مگر قطبی/کورال/ملکی انواع کو خطرہ بڑھتا ہے۔",
+     "id": "13cb46b4198a11fc927645e82fc9c0490cca19c5e9cdf9842b975b3916dc80f1"
     }
    ]
   },
@@ -8231,6 +8799,30 @@
      "q_ur": "آئی ٹی اور تدریس کو کیسے جوڑتے ہیں؟",
      "a_ur": "آئی ٹی کو تدریس کے آلے کے طور پر: ڈیجیٹل لیسن پلان، ملٹی میڈیا، تعلیمی ویڈیوز، آن لائن کوئز/ایل ایم ایس، رزلٹ کے لیے اسپریڈشیٹ، یوٹیوب/خان اکیڈمی، لیب پریکٹس۔",
      "id": "f6e2d9aaed150809ba72c99e4ec81c4084e53ca6071d3deb6d007793e14e14ff"
+    },
+    {
+     "n": 118,
+     "q": "What is education?",
+     "a": "Education is the systematic process of acquiring knowledge, skills, values and attitudes — through teaching, learning and experience — for personal development, livelihood and responsible citizenship; it can be formal (schools), non-formal or informal (home).",
+     "q_ur": "تعلیم کیا ہے؟",
+     "a_ur": "علم، مہارتیں، اقدار اور رویے حاصل کرنے کا منظم عمل — تدریس، سیکھنے اور تجربے سے؛ ذا‏تی ترقی، روزگار اور ذمہ دار شہریت کے لیے؛ رسمی (اسکول)، غیر رسمی اور گھر کی تعلیم۔",
+     "id": "aed3c2172735ac29c581c89d68a7dd664f875cde39f1a6d1d1325665e75e27aa"
+    },
+    {
+     "n": 119,
+     "q": "What is knowledge?",
+     "a": "Knowledge is the facts, information and understanding gained through learning, experience and reasoning — e.g. knowing that prayer has 5 daily obligations, or how TCP/IP works. It can be explicit (codified, taught) or tacit (gained by doing).",
+     "q_ur": "علم (نالج) کیا ہے؟",
+     "a_ur": "حقائق، معلومات اور سمجھ جو سیکھنے، تجربے اور استدلال سے حاصل ہو؛ مثلاً نماز کے ارکان کا علم؛ واضح (کتابی) اور ضمنی (تجربہ سے) علم۔",
+     "id": "43f50b7fec5d5e9490450b5939aaba7adc2dd39564bbe1f362146d10a1dbbf84"
+    },
+    {
+     "n": 120,
+     "q": "What is the difference between knowledge and education?",
+     "a": "Knowledge is WHAT you know (the content — facts, understanding); education is the PROCESS by which knowledge is acquired and used (schools, teachers, curriculum, practice) and which shapes character. One can know facts without being educated (character/values), and education is the system that produces knowledgeable, responsible people.",
+     "q_ur": "علم اور تعلیم میں فرق؟",
+     "a_ur": "علم = کیا جانتے ہیں (مواد)؛ تعلیم = وہ عمل/نظام جس سے علم حاصل ہوتا اور شخصیت بنتی ہے؛ صرف معلومات ہونے سے آدمی ’تعلیم یافتہ‘ نہیں ہوتا؛ تعلیم کردار اور ذمہ داری سکھاتی ہے۔",
+     "id": "4196abe3f859e04e990f5a254ee71fcc5f4aca6e5681cf580d1a4b78980a0422"
     }
    ]
   },
@@ -9512,9 +10104,9 @@
     {
      "n": 168,
      "q": "Who is the Prime Minister / President of Iran?",
-     "a": "Iran has no Prime Minister: the president is Masoud Pezeshkian (since July 2024); the Supreme Leader is Ayatollah Ali Khamenei (since 1989), who holds ultimate authority.",
+     "a": "Iran has no Prime Minister: the president is Masoud Pezeshkian (since July 2024). The Supreme Leader is Ayatollah Mojtaba Khamenei, chosen by the Assembly of Experts in March 2026, succeeding his father Ayatollah Ali Khamenei, who was killed in a US-Israeli strike on 28 February 2026. The Supreme Leader holds ultimate authority. (Updated: Dec 2026.)",
      "q_ur": "ایران کا وزیراعظم / صدر کون ہے؟",
-     "a_ur": "ایران میں وزیراعظم نہیں ہوتا؛ صدر: مسعود پزشکیان (جولائی 2024 سے)؛ سپریم لیڈر: آیت اللہ علی خامنہ ای (1989 سے)۔",
+     "a_ur": "ایران میں وزیراعظم نہیں ہوتا؛ صدر: مسعود پزشکیان (جولائی 2024 سے)؛ سپریم لیڈر: آیت اللہ مجتبیٰ خامنہ ای (مارچ 2026 سے؛ والد علی خامنہ ای کے بعد، جو 28 فروری 2026 کے حملے میں مارے گئے)۔",
      "id": "986b8b4e258234ad26891def4d04330eca4957e1d85d29fb3406dacfd399fe50"
     },
     {
@@ -9580,6 +10172,86 @@
      "q_ur": "اے آئی کے فوائد؟",
      "a_ur": "دہرائی جانے والے کاموں کی آٹومیشن، بڑے ڈیٹا سے تیز فیصلے، طبی تشخیص، ذاتی نوعیت کی تعلیم، زراعت کا مشورہ، فراڈ کا پتا، معذور افراد کے لیے معاون اوزار۔",
      "id": "6f37d80a911ec7c401c55e5626d09c480aefd07e7895fc0e358756b1a4206ccc"
+    },
+    {
+     "n": 177,
+     "q": "Which continent is Australia in?",
+     "a": "Australia is both a country and a continent — the Australian continent / Oceania, the smallest continent (~8.6 million km²).",
+     "q_ur": "آسٹریلیا کس براعظم میں ہے؟",
+     "a_ur": "آسٹریلیا خود ایک براعظم ہے (آسٹریلوی براعظم / اوشینیا)؛ سب سے چھوٹا براعظم (~86 لاکھ مربع کلومیٹر)۔",
+     "id": "ff5cf7c01f83ade5e2bd312f180c65168d25daf929a475ae6e4b709f08b721c2"
+    },
+    {
+     "n": 178,
+     "q": "What is the climate of Antarctica?",
+     "a": "Polar ice-sheet climate: coldest place on Earth (Vostok record −89.2°C; average ≈ −49°C), very little precipitation (a polar desert, mostly snow/ice), katabatic winds, 24-hour daylight/night in summer/winter; almost fully covered by ice up to ~4.8 km thick.",
+     "q_ur": "انٹارکٹیکا کا موسم کیسا ہے؟",
+     "a_ur": "قطبی برفانی آب و ہوا؛ زمین کی سب سے سرد جگہ (ووستوک: −89.2°C؛ اوسط ≈ −49°C)؛ بارش بہت کم (قطبی صحرا؛ برف)؛ طاقتور ہوائیں؛ شدید سردی؛ تقریباً پوری برف سے ڈھکا۔",
+     "id": "cb2978e2105a45aa1ebe78f5d378d3a1770460fdbbb2436914f32b0d07f3d5f5"
+    },
+    {
+     "n": 179,
+     "q": "Which Pakistani players are famous in squash, and when?",
+     "a": "Jahangir Khan (World No.1 1982–1991, 10 World Open/British Open titles, 555-match winning streak); Jansher Khan (1990s dominant, eight World Championship titles; son-in-law of Jahangir); earlier: Qamar Zaman and Mohibullah Khan; current: Noor Zaman. The 1980s–90s were Pakistan's golden era.",
+     "q_ur": "اسکواش میں پاکستان کے مشہور کھلاڑی اور دور؟",
+     "a_ur": "جہانگیر خان (1982–91 دنیا نمبر 1؛ 10 برٹش اوپن ٹائٹل؛ 555 لگاتار فتوحات)؛ جان شیر خان (1990 کی دہائی؛ 8 عالمی ٹائٹل)؛ اس سے پہلے قمر زمان اور محیب اللہ خان؛ موجودہ: نور زمان؛ 1980–90 کی دہائی پاکستان کا سنہری دور۔",
+     "id": "8bb4055a096f25a7f4d374b75cbe6da2ae6c2d3c69087a9f7caee6d58815a539"
+    },
+    {
+     "n": 180,
+     "q": "Who is the CEO of Nvidia, and what is the recent controversy?",
+     "a": "Jensen Huang (co-founder, CEO since 1993). In late 2026 he admitted under oath that Nvidia chips had been diverted to China despite export bans, resigned then was reinstated at President Trump's urging, and faced Congressional hearings. US officials accused his associate Alice Huang — an ex-Megaspeed (Singapore) executive with alleged Chinese intelligence ties, to whom he admitted an extramarital relationship — of involvement in chip diversion. Export-control tightening and Trump-era H200 approvals are at the centre of the row. (Facts as of early Dec 2026.)",
+     "q_ur": "این ویڈیا کے سی ای او کون ہیں اور حالیہ تنازعہ کیا ہے؟",
+     "a_ur": "جنسن ہوانگ (شریک بانی، 1993 سے سی ای او)؛ 2026 کے آخر میں کانگریس میں حلف کے ساتھ اعتراف کیا کہ این ویڈیا چپس چین سمگل ہوئیں؛ استعفیٰ دیا پھر ٹرمپ کے کہنے پر بحال؛ امریکی حکام نے ان کے ساتھی ('ایلس ہوانگ'، میگاسپید کی سابق ایگزیکٹو، جن سے غیر ازدواجی تعلق کا اعتراف ہوا) کو چپ سمگلنگ میں ملوث ٹھہرایا؛ برآمدات پر پابندیوں پر تنازعہ۔ (حوالہ: دسمبر 2026)",
+     "id": "710286acc012ed6bc4831944e54449c183e40dbff163bf64301d867a7f156925"
+    },
+    {
+     "n": 181,
+     "q": "What is the difference between marital and extramarital affairs?",
+     "a": "Marital affairs = matters/relations between spouses within marriage (marital relations). Extramarital affairs = romantic or sexual relationships outside marriage — generally condemned, a breach of trust and in most religions/laws a serious wrong. In the Nvidia case, 'extramarital' = Huang's admitted affair outside marriage.",
+     "q_ur": "ازدواجی اور غیر ازدواجی تعلقات میں فرق؟",
+     "a_ur": "ازدواجی معاملات = شادی کے اندر شریکِ حیات کے درمیان تعلقات؛ غیر ازدواجی معاملات = شادی سے باہر رومانوی/جنسی تعلقات؛ عام طور پر اعتماد کی خلاف ورزی اور مذہبی و قانونی طور پر غلط۔",
+     "id": "a55db5815b071ce1de9e29f00173ddfa416840fb7554aea312cd761687daf011"
+    },
+    {
+     "n": 182,
+     "q": "What do 'mimic' and 'gimmick' mean?",
+     "a": "Mimic = to imitate someone's speech, behaviour or appearance (e.g., 'He mimics his teacher'). Gimmick = a trick or novelty used to attract attention, usually not genuine (e.g., 'The free gift was just a gimmick to get customers').",
+     "q_ur": "’مِمِک‘ اور ’گِمک‘ کا مطلب؟",
+     "a_ur": "مِمِک = نقل کرنا (بولنا/حرکات کی نقل)؛ گِمک = توجہ حاصل کرنے کی چال/نُمائشی چال (غیر حقیقی اشتہاری حکمت عملی)۔",
+     "id": "a29ff5b0316a4c1008a0d835e020900c51b4c3558d6f0583a5096ec17a91f04b"
+    },
+    {
+     "n": 183,
+     "q": "What is energy? Can it be created or destroyed?",
+     "a": "Energy is the capacity to do work or cause change (kinetic, potential, heat, light, chemical, electrical, nuclear). The law of conservation of energy: energy cannot be created or destroyed — it only changes form (e.g., electricity → light in a bulb; chemical → motion in a car). It is measured in joules.",
+     "q_ur": "توانائی کیا ہے؟ کیا یہ پیدا یا ختم ہو سکتی ہے؟",
+     "a_ur": "توانائی = کام کرنے یا تبدیلی لانے کی صلاحیت (حرکی، امکانی، حرارت، روشنی، کیمیائی، برقی، ایٹمی)؛ توانائی کے تحفظ کا قانون: توانائی نہ بن سکتی ہے نہ ختم — صرف شکل بدلتی ہے؛ اکائی: جول۔",
+     "id": "afc3c594cf531caa58cde466d54e234c24441ef09b037444a059800857c00b78"
+    },
+    {
+     "n": 184,
+     "q": "Who is Israel's current prime minister and what government did he form?",
+     "a": "Gadi Eisenkot (66), a former IDF chief of staff and leader of the centrist Yashar party, became Israel's 15th prime minister on 10 December 2026 — Israel's 38th government. The Knesset approved it 58–50 as a minority coalition (Yashar 21/27 seats, Yesh Atid, The Democrats, Yisrael Beiteinu, United Torah Judaism) with outside support from Arab parties (Ra'am); Benjamin Netanyahu (opposition leader now) lost office. Israel's Jan/Oct 2026 elections had produced no majority; nine Arab party seats were the kingmaker.",
+     "q_ur": "اسرائیل کے موجودہ وزیراعظم کون ہیں؟ کون سی حکومت بنائی؟",
+     "a_ur": "گادی آیزنکاٹ (66)، سابق فضائیہ / سابق آرمی چیف اور یاشر پارٹی کے قائد، 10 دسمبر 2026 کو اسرائیل کے 15ویں وزیراعظم بنے (38th حکومت)؛ کنیسیٹ نے 58–50 سے اق Accordمنظور کی (اقلیتی اتحاد: یاشر، یش اَتید، ڈیموکریٹس، اسرائیل بیتانو، یونائٹڈ تورہ جیواریا)؛ عربی پارٹیاں (رعم) نے باہری حمایت دی؛ بنیامین نیتن یاہو اب اپوزیشن لیڈر ہیں۔",
+     "id": "d25b416316b1a3ac4bf10b8145da661e192a8a2f4279ac246c0011fb98f3e98d"
+    },
+    {
+     "n": 185,
+     "q": "Which country held elections recently (Dec 2026) and who won?",
+     "a": "Among the late-2026 polls: The Gambia's presidential election (6 Dec 2026) — Adama Barrow won a controversial third term (~39%); Zambia (Aug 2026) — Hakainde Hichilema re-elected (60.9%); Japan (Feb 2026) — Sanae Takaichi's LDP won a record 316-seat majority; Nepal (March 2026) — Balen Shah's RSP landslide; Hungary — Viktor Orbán's 16-year rule ended; and the US midterms (Nov 2026) — Democrats took both chambers of Congress.",
+     "q_ur": "حال ہی میں کس ملک میں الیکشن ہوئے؟ کون جیتا؟",
+     "a_ur": "2026 کے اختتامی انتخابات: گیمبیا (6 دسمبر) — عداما بارو تیسری مدت (~39%)؛ زامبیا (اگست) — حاک نینا ہچیلاما (60.9%)؛ جاپان (فروری) — سانائے تاکاچی کی ایل ڈی پی (316 نشستیں)؛ نیپال (مارچ) — بالن شاہ کی آر ایس پی؛ ہنگری — اوربان کا 16 سال دور ختم؛ امریکہ مڈ ٹرمز (نومبر) — ڈیموکریٹس دونوں ایوانوں پر۔",
+     "id": "7cf69e3e9bc9f9aa167ba6e1ce623c83d93e0499d99ec108dac79ae8def932d2"
+    },
+    {
+     "n": 186,
+     "q": "Who scored the winning goal? (Which player scored the goal?)",
+     "a": "This question needs the specific match the panel means. If it was the 2026 FIFA World Cup final (19 July 2026, New York New Jersey): Ferran Torres scored the winning goal for Spain against Argentina in the 106th minute — Spain's second title.",
+     "q_ur": "وہ کھلاڑی جس نے گول کیا؟ (کون سا گول؟)",
+     "a_ur": "اس سوال کے لیے میچ کا تعین ضروری۔ 2026 فیفا ورلڈ کپ فائنال (19 جولائی 2026، نیو یارک) میں: فران ٹورس نے 106 ویں منٹ میں ارجنٹائن ہیٹکہ اسپین کا فیصلہ کن گول کیا — اسپین کا دوسرا ٹائٹل۔",
+     "id": "587c5dd89e50f73fe337d75d8d7da6abe70766733a44df3e1b65c2ce535a4361"
     }
    ]
   },
