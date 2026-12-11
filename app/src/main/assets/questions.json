@@ -11121,6 +11121,1617 @@
      "id": "daa6bd0fb20b745482302c5144ca2bddc26ab0083aeb82b827d704bcf1dfd456"
     }
    ]
+  },
+  {
+   "id": 9,
+   "title": "Ghulam Ali & Saboor Panels",
+   "desc": "All questions from panels naming Ghulam Ali and Saboor/Suboor Sahab (interview files 08, 14, 20, 33) - duplicates kept",
+   "tag": "PANEL",
+   "titleUr": "غلام علی اور صبور صاحب کے پینلز",
+   "descUr": "غلام علی اور صبور صاحب کے پینلز کے تمام سوالات (فائلز 08، 14، 20، 33) - تکرار کے ساتھ",
+   "tagUr": "پینل",
+   "questions": [
+    {
+     "n": 1,
+     "q": "What is technology pedagogy?",
+     "a": "Using technology purposefully in teaching: combining subject knowledge, teaching method and digital tools so that learning improves — not just using a projector for show.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "b87134924f173d5f7da1792eb44da289a479c9fa0e0258d7fae6137a17927757"
+    },
+    {
+     "n": 2,
+     "q": "Explain the TPACK framework.",
+     "a": "Technological Pedagogical Content Knowledge (Mishra & Koehler, 2006): a teacher needs content knowledge, pedagogical knowledge and technological knowledge, and must blend all three in the classroom.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "5eedd624079f61889aa058ba0042ef6e81ec9f0c29f5ce6189ef2e6057d0db57"
+    },
+    {
+     "n": 3,
+     "q": "Explain the SAMR model.",
+     "a": "Four levels of technology use (Puentedura): Substitution, Augmentation, Modification, Redefinition — from replacing a tool to creating learning that was impossible without technology.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "51c09c1842a4b1138cd558cd62c815ab8fbb21eb41332eee68a02bf83d1b4e41"
+    },
+    {
+     "n": 4,
+     "q": "What is digital pedagogy?",
+     "a": "Designing lessons where digital tools serve the learning objective: interaction, feedback, and critical thinking, with the teacher choosing the tool for a reason.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "18e02cd068e41b68af886101710b3c8e414b83071704a4a1d792abed583eff15"
+    },
+    {
+     "n": 5,
+     "q": "Give a SAMR example for an IT class.",
+     "a": "Substitution: typing notes instead of writing. Augmentation: typing with spell-check. Modification: making a database and sharing it online. Redefinition: students build a website used by the whole school.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "fb15124b137044c3814133d63462fb8a48f678a3ccc69042f5474c4155fd9adb"
+    },
+    {
+     "n": 6,
+     "q": "What is the flipped classroom framework?",
+     "a": "Students study the content at home (short video or reading), then class time is used for practice, discussion and problem-solving with the teacher as facilitator.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "fd104f091ac4cd6dcb4db4f7b920fc367df5d6767b3321e24d3295b5b1c85f03"
+    },
+    {
+     "n": 7,
+     "q": "What are the steps of a flipped lesson?",
+     "a": "Set one objective → give short pre-class content with 2–3 questions → check with a 3-question quiz at the start → in-class activity (practice, group work) → exit ticket.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "b368b9e76a2438453b14ba68b1f65351a3953889fdc16a90d2f4cadec1b847ac"
+    },
+    {
+     "n": 8,
+     "q": "What is the advantage of a flipped classroom?",
+     "a": "Class time is used for application, not lecturing; weak students get help while doing the work, and the teacher can see mistakes immediately.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "5de6d9e458b0006b7170c62bf2b2f018022e600009c7035d90697a761f79d866"
+    },
+    {
+     "n": 9,
+     "q": "What is the drawback of a flipped classroom?",
+     "a": "Students without internet or a device cannot prepare — so the school must provide offline material or lab time.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "f368f74e9d1802b806a82e5074dc2af5d3d97b96cb1df0ad536be5636faf1fc2"
+    },
+    {
+     "n": 10,
+     "q": "What is the Pakistan education profile?",
+     "a": "About 241 million people, 63 million school-age, 50–52 million enrolled, and roughly 25 million out of school — one of the highest numbers in the world.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "b15ccae3d044a2193346c068f0719c160f6984ea3be63405f17eb15de676ddad"
+    },
+    {
+     "n": 11,
+     "q": "What is the literacy rate of Pakistan?",
+     "a": "About 60–63% nationally; male around 73%, female around 52%, with Balochistan the lowest at about 43%.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "6b691be36487cc0f2b69268c9bdf2f7bed2d91bc12d1ce92d600a72770583323"
+    },
+    {
+     "n": 12,
+     "q": "Why are 25 million children out of school?",
+     "a": "Poverty, distance to schools, lack of girls' schools and female teachers, child labour, and poor retention after primary level.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "8bf048d2c58237ea9ea35c0439e67cb23348f0bae3b0e395db0c11ec57d590ee"
+    },
+    {
+     "n": 13,
+     "q": "Where does the net enrolment rate fall sharply?",
+     "a": "From about 68% at primary to about 40% at middle and 30% at matric — dropout during early adolescence is the main problem.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "fdfd6d3f9662438357a84c43264056d6c53108873e2c85daad6d658e102bd878"
+    },
+    {
+     "n": 14,
+     "q": "What is learning poverty in Pakistan?",
+     "a": "About 77% of 10-year-olds cannot read and understand a simple text — among the highest rates globally.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "7846a8fbd1d02b7a523d03fe33086ad3ffd112f45998696e418113b5e70277d6"
+    },
+    {
+     "n": 15,
+     "q": "What is the education system of Pakistan?",
+     "a": "Primary (1–5), middle (6–8), secondary (9–10), higher secondary (11–12), then university; also a parallel religious (madrasa) and technical stream.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "cac5c0878ed3c94d61c3d42321abd6d3fe7107ace6773460e02f955795243af6"
+    },
+    {
+     "n": 16,
+     "q": "What are the main education boards?",
+     "a": "Federal Board (FBISE), Punjab Boards (BISE Lahore, Rawalpindi, etc.), and provincial boards of Sindh, KP, Balochistan and AJK/GB.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "da33aa8c014bc54a960805547dd1c8c476647c7fa5452fe2a23c10de7e7d3209"
+    },
+    {
+     "n": 17,
+     "q": "What is the role of the Ministry of Education?",
+     "a": "Policy, curriculum, textbooks (with provincial textbook boards), teacher training and exams — provinces manage schools since the 18th Amendment.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "486074ad22783db6bdeb481cb251b2e7c99b6756dcfe17f473d089f26ac85756"
+    },
+    {
+     "n": 18,
+     "q": "What is the Single National Curriculum (SNC)?",
+     "a": "A common curriculum introduced from 2020 to bring government, private and religious schools onto one standard.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "3ad33f32a860154f6a241da8063612615c455665e2b1c5560fa4bc975af739f3"
+    },
+    {
+     "n": 19,
+     "q": "What is STEM, and why does it matter?",
+     "a": "Science, Technology, Engineering and Mathematics — builds logical and problem-solving skills needed for modern jobs.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "551c90a55aa784d2b91a1ea013a7d437a17c131d1c82241386769f612b5ea775"
+    },
+    {
+     "n": 20,
+     "q": "Where is the Caribbean Sea located?",
+     "a": "In the western Atlantic Ocean, between North and South America — bordered by Central America and Mexico to the west, Colombia and Venezuela to the south, and the Greater and Lesser Antilles to the north and east.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "8ded82b2a5d7224e0c711ff373452502e9f14e952677ba153878ff6fd2af1eb8"
+    },
+    {
+     "n": 21,
+     "q": "Which countries have a Caribbean coastline?",
+     "a": "Mexico, Belize, Guatemala, Honduras, Nicaragua, Costa Rica, Panama, Colombia and Venezuela; plus island states such as Cuba, Jamaica, Haiti and the Dominican Republic.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "1d2d31bf437a9b2cca280107c8edad7236cdca5d76e7621ccc4722f1f8c28be8"
+    },
+    {
+     "n": 22,
+     "q": "What is the area of the Caribbean Sea?",
+     "a": "About 2.75 million km² — the Atlantic's second-largest marginal sea.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "30c4f965deaf9d46f5a70661e85bcef61dc6dd7da3c6b9d7c83118d5a6ac6f96"
+    },
+    {
+     "n": 23,
+     "q": "Where does the monsoon come from?",
+     "a": "From the Arabian Sea and the Bay of Bengal. Moist south-westerly winds pick up moisture over these seas and, driven by the summer heat low over the subcontinent, bring rain to Pakistan.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "8453aa7e76a0e92d56475af54f02dbebc1947b720007971a0061e19e60f66aef"
+    },
+    {
+     "n": 24,
+     "q": "When does the monsoon reach Pakistan?",
+     "a": "Usually late June to July, and lasts until mid-September; the Arabian Sea branch reaches Sindh and Balochistan first.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "6994f454b815be5916c602ea269b6d1586f3fa946b30d915c90391e4cb2b9e92"
+    },
+    {
+     "n": 25,
+     "q": "What causes the monsoon to form?",
+     "a": "Differential heating of land and sea: the land heats faster, creating a low-pressure trough that pulls in moist sea winds, which rise over the Himalayas and condense into rain.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "3f02905ff2a16d96ab0e6160296a7d5585ed56f9fd23e1d10c89a15f2a037602"
+    },
+    {
+     "n": 26,
+     "q": "What are the two monsoon paths into Pakistan?",
+     "a": "The Bay of Bengal branch, deflected along the Himalayas into Punjab and KP; and the Arabian Sea branch, entering Sindh and Balochistan (Badin and Chhor are the first stations to receive it).",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "e0bd0faf446bce6863e2fa2ef1992087afa9b00c6d81e7681c2a45617a0b6a1b"
+    },
+    {
+     "n": 27,
+     "q": "What is the impact of climate change on Pakistan's monsoon?",
+     "a": "More erratic, intense rainfall and flooding — e.g., the 2022 floods — plus dry spells; this is why Pakistan needs climate-resilient planning.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "86f60f51fcf6066d4067093f28a99a6ad15fee8512ef1c563e66d4ebd58b42b0"
+    },
+    {
+     "n": 28,
+     "q": "What is the highest peak of Pakistan and its height?",
+     "a": "K2 (Mount Godwin-Austen), 8,611 m — the second-highest mountain in the world.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "53f36dded0ccabbf64e76aadbaf32ec6386128bf876b2f1eabf50f30fd933ff3"
+    },
+    {
+     "n": 29,
+     "q": "What are the major mountain ranges of Pakistan?",
+     "a": "Karakoram, Himalaya, Hindu Kush and the Sulaiman range.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "e597d623954ecc12e8215e77f788c36bf3a2336ff17e0feed5740c7cfbdc3cf4"
+    },
+    {
+     "n": 30,
+     "q": "Which deserts are in Pakistan?",
+     "a": "Thar (Sindh/Rajasthan), Cholistan (Punjab) and Thal (Punjab/KP).",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "bf3e59698a6c87159413afba25f5940dfe638201a79b8cd15cdb4b9d72e21ec7"
+    },
+    {
+     "n": 31,
+     "q": "What is the longest river of Pakistan?",
+     "a": "The Indus, about 3,180 km, flowing from Tibet through Gilgit-Baltistan and the whole length of Pakistan to the Arabian Sea.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "1fe8449c6754099bf656df42f46e9382f82c2ee147b61cb76b95bb41eb253730"
+    },
+    {
+     "n": 32,
+     "q": "What are the tributaries of the Indus?",
+     "a": "Jhelum, Chenab, Ravi, Sutlej, Beas and Kabul; the five rivers of Punjab are Jhelum, Chenab, Ravi, Sutlej and Beas.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "f396bb4bebae03dfffd582b332afa915bba01860c2ee46c1a249cb3d59c8531e"
+    },
+    {
+     "n": 33,
+     "q": "What are the major dams of Pakistan?",
+     "a": "Tarbela, Mangla, Warsak, Hub and Diamer-Bhasha (under construction); Tarbela is the largest earth-filled dam in the world.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "758ee3d5edf766afd278615a92ee9891f79cabf2d401eb67ee4a2e8ed29207a5"
+    },
+    {
+     "n": 34,
+     "q": "What is the coastline length of Pakistan?",
+     "a": "1,046 km along the Arabian Sea.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "5ac54dff29c182f3413acef76a695bcb538a1337a6866341cb1ce42bc469d5ae"
+    },
+    {
+     "n": 35,
+     "q": "Which ports does Pakistan have?",
+     "a": "Karachi Port, Port Qasim, and Gwadar (deep-sea, CPEC terminus); also Pasni, Ormara and Jiwani on the Makran coast.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "602b077deaa2b51631b4454d8611dc2faf4e759f065c19ac0b4a32d0a14b3aff"
+    },
+    {
+     "n": 36,
+     "q": "What is CPEC?",
+     "a": "China–Pakistan Economic Corridor — road, rail, energy and Gwadar port projects linking Kashgar (China) to Gwadar.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "28575b1120dae4b1c08a4d4b5a23c87b7f8bea482040bd8dc1ebe74ab92327b3"
+    },
+    {
+     "n": 37,
+     "q": "Where is Gwadar, and why is it important?",
+     "a": "On the Makran coast of Balochistan near the Strait of Hormuz — a deep-sea port and trade gateway for Central Asia.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "b93bcd2506b5e048adfd51d55361270d2bf49f79aa1345d7efab28cefb2ddf17"
+    },
+    {
+     "n": 38,
+     "q": "Which pass connects Pakistan and China?",
+     "a": "Khunjerab Pass on the Karakoram Highway.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "6fec6a07569fb49321bd26d8a58af4cb5a39bb510845f8ec89a5e7bd9ddf6d0e"
+    },
+    {
+     "n": 39,
+     "q": "What is the Khunjerab Pass?",
+     "a": "The highest paved international border crossing in the world, about 4,693 m, on the Pakistan–China border.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "f002cd3fd000183b6e03ba7312cf92d0538a8ed54a955932da05468cd6be6ecb"
+    },
+    {
+     "n": 40,
+     "q": "What is the Line of Control?",
+     "a": "The military control line between Indian-administered and Pakistan-administered Kashmir, following the 1972 ceasefire line.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "45a65039c5c5e5a18bd9f6a817ea7353d4d52a0fd11e25f08590442a0dfc1f1a"
+    },
+    {
+     "n": 41,
+     "q": "What is the Durand Line?",
+     "a": "The 2,670 km border between Pakistan and Afghanistan, drawn in 1893; it is Afghanistan's longest border with Pakistan.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "d68b274200de115a1caea22f4b7cc7f12bf4fbc3f3d419e083bd46d140be85a3"
+    },
+    {
+     "n": 42,
+     "q": "What is the Wakhan Corridor?",
+     "a": "A narrow strip of Afghan territory separating Pakistan from Tajikistan.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "8c24dfe41c97d03091ac1ddaf3f7b76ff5a08fa76ebd4f3b445a606628cc4ce3"
+    },
+    {
+     "n": 43,
+     "q": "Which is the largest province by area and the smallest by population?",
+     "a": "Balochistan is the largest by area and the smallest by population.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "44c3e98cfc348a89f83186dbe7e203846b78a75d28403edd68980a312e2a4cd4"
+    },
+    {
+     "n": 44,
+     "q": "What are the main natural resources of Balochistan?",
+     "a": "Copper and gold (Reko Diq, Saindak), coal, chromite, marble, iron ore and natural gas (Sui).",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "9c35d92bbf711800c4f5997cb9cc9f0c12f7f4c6db076c42fddd5b06ac296bc5"
+    },
+    {
+     "n": 45,
+     "q": "What is Reko Diq?",
+     "a": "One of the world's largest undeveloped copper-gold deposits, in Chagai district, Balochistan.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "0aa0f6be84813bf656244a882f0269ea364369686005f01a37428237cfa8ce17"
+    },
+    {
+     "n": 46,
+     "q": "What is the economy of Loralai district?",
+     "a": "Agriculture (wheat, fruits), livestock and trade; the town is a market hub on the route to Zhob and Afghanistan.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "0ffd289e44203f40591532e941ea34824155eff2b07e0b2604f09e44432c9e56"
+    },
+    {
+     "n": 47,
+     "q": "What are the languages spoken in Loralai?",
+     "a": "Pashto is the main language, with Urdu as official; the district is in Loralai Division.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "2299a939dc31594d30b1e836e2cea18775d67c3338154955ca15a0cd9ec9f928"
+    },
+    {
+     "n": 48,
+     "q": "What is the literacy situation in Balochistan?",
+     "a": "The lowest in Pakistan — about 43% overall, with a large rural and female gap; this is why education posts here matter.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "049f5262a71a2df17f06ca65895f19324f5cffd19bb6c2c3d99aad085f20210b"
+    },
+    {
+     "n": 49,
+     "q": "What is the population of Loralai district?",
+     "a": "Around 0.7 million (district profile estimates); the district was formerly known as Bori and was created in 1903.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "cb25939f3e75410925cc91df554abd333979502c197e2383bf561bc8f8d85f25"
+    },
+    {
+     "n": 50,
+     "q": "Why is IT education important in a district like Loralai?",
+     "a": "It connects students to the wider economy — freelancing, online courses, digital records — and gives girls and remote students a path to learning and work.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "dfb61576e407fe1edd0990ae39418031f70471b883f71c9b930da8aab855940f"
+    },
+    {
+     "n": 51,
+     "q": "What is a flipped classroom?",
+     "a": "A teaching model where students learn the content at home (short video or reading), and class time is used for practice, discussion and problem-solving with the teacher guiding — \"lecture at home, homework in class\".",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "494e05a7e4490524e58eecdb6d9f830a74114e94744170926322735ff4c482be"
+    },
+    {
+     "n": 52,
+     "q": "Why use a flipped classroom?",
+     "a": "Class time is used for application instead of lecturing, so weak students get help while doing the work and mistakes are caught immediately.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "4c348d4ca0f0d5911ad2ab03f02fd3a4009ac081204738a5f3abd69cb41ed4af"
+    },
+    {
+     "n": 53,
+     "q": "What are the steps of a flipped lesson?",
+     "a": "Set one objective → short pre-class content with 2–3 questions → 3-question quiz at the start → in-class activity → exit ticket.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "d126d119c632e7104ff67efa18cef25e5baeade9a9f6c55de3ba151681a77763"
+    },
+    {
+     "n": 54,
+     "q": "Give an example of flipping an IT lesson.",
+     "a": "Students watch a 5-minute video on \"what is RAM\" at home; in class they open a task manager to see real RAM usage and explain it to each other.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "d4746b72a28dab45bac39f3b6e59fb26cc05cd5104358dd8c05fc7f27c754b55"
+    },
+    {
+     "n": 55,
+     "q": "What is the drawback of a flipped classroom?",
+     "a": "Students without internet or a device cannot prepare — so the school must provide offline material or lab time.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "bbd1e4190e2a6540f18cbc45bd61bf5b796f911ec12d84f696c2ff697f9a2836"
+    },
+    {
+     "n": 56,
+     "q": "How does a flipped classroom differ from a traditional one?",
+     "a": "Traditional: teacher explains in class, students revise at home. Flipped: students study at home, and class time is for applying that knowledge.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "13596b3988ff8560441aec61782b1e344b33506e634bfb53d8a6554c96a7e884"
+    },
+    {
+     "n": 57,
+     "q": "What is pedagogy?",
+     "a": "The method and practice of teaching — how we plan, deliver and assess learning, not just what we teach.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "7cfd93d61315a55d4483bd7e5f13abe1d5a3465dba23bca3704f3a304da049a8"
+    },
+    {
+     "n": 58,
+     "q": "What is IT pedagogy?",
+     "a": "Using technology purposefully in teaching: choosing digital tools that fit the topic and the class, rather than using a projector only for show.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "cf7b227cbb27964e95a781fc34aca28b1205d1488b0f3603380be6182c2fd287"
+    },
+    {
+     "n": 59,
+     "q": "Explain the TPACK framework.",
+     "a": "Technological Pedagogical Content Knowledge: a teacher needs subject knowledge, teaching-method knowledge and technology knowledge, blended together.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "36eea6a071afe70ea1cedf18764770594249092d2c00829ec899bdb0d2fff4d1"
+    },
+    {
+     "n": 60,
+     "q": "Explain the SAMR model.",
+     "a": "Four levels of technology use: Substitution, Augmentation, Modification, Redefinition — from replacing a tool to creating learning impossible without technology.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "03bc5eab9b0bf23a71b3d18de7a5c5b225c5adf7d05f904bd1481eb6b4b57bf1"
+    },
+    {
+     "n": 61,
+     "q": "Give a SAMR example from your subject.",
+     "a": "Substitution: typing notes. Augmentation: spell-check. Modification: making and sharing a database. Redefinition: students build a website used by the whole school.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "548e41c7c541b47d65a6c4f5c470eb424d579f8935d4457759e254e5268b94bc"
+    },
+    {
+     "n": 62,
+     "q": "What is critical thinking?",
+     "a": "Looking at information carefully before accepting it: asking \"is this true?\", \"what is the evidence?\", \"what is the other side?\" and then forming your own reasoned opinion.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "c3c144e70985217366fa183dc7ec0ef81c0080349063b32e7a4e8845fc5594ba"
+    },
+    {
+     "n": 63,
+     "q": "How do you teach critical thinking in an IT class?",
+     "a": "Give students two websites on the same topic and ask which is more reliable and why; have them check the author, date and source before trusting the content.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "1156fa5e926de044b7e4edab20f4e57d567eba7a177b4db5ed9a648f68cd07a1"
+    },
+    {
+     "n": 64,
+     "q": "What is the difference between critical thinking and analytical thinking?",
+     "a": "Critical thinking judges whether something is true or valid; analytical thinking breaks a problem into parts to understand how it works. Both are needed.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "f9a71c19a48fca7040a94f94491e7355f02dce3069c64d68c59fa15bbf41e69b"
+    },
+    {
+     "n": 65,
+     "q": "What is analytical thinking?",
+     "a": "Breaking a big problem into smaller parts, examining each part, and seeing how they connect — e.g., finding why a computer will not start by checking power, cable, display and software separately.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "54c6d048c9a711f00b8687eb34516a74a8bf9b478c9662776e54ba076829db52"
+    },
+    {
+     "n": 66,
+     "q": "Give an example of analytical thinking in daily life.",
+     "a": "A student's marks fall: analyse attendance, study time, subject-wise performance and health separately instead of blaming one thing.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "aef130483ddfaab09c97c4fc2419a679892341c335e5ad1c2f7f5386b9ac71d5"
+    },
+    {
+     "n": 67,
+     "q": "Why is analytical thinking important for an IT teacher?",
+     "a": "IT problems are rarely single-cause; I must diagnose step by step — and teach students to do the same instead of guessing.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "b72bd2bf419623cc3c9f2f614694afe03593574162f8a5aec571610d2e33d747"
+    },
+    {
+     "n": 68,
+     "q": "How can a school develop these skills in students?",
+     "a": "Problem-based tasks, puzzles, group discussions, science projects, debate, and checking answers rather than only memorising them.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "dfed348ac923c2ae610081221c15019f344c6675571d6e8f20faad83b22328f8"
+    },
+    {
+     "n": 69,
+     "q": "What is the education system of Balochistan like?",
+     "a": "It has the lowest literacy rate (about 43%) and the highest out-of-school rate; the system includes government schools, private schools, madrasas and newly introduced English-medium schools.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "0c5af12bfda438b0310bc3c6407d30191a50d64e177fa0946f6404390dfe60d1"
+    },
+    {
+     "n": 70,
+     "q": "What are the main problems of education in Balochistan?",
+     "a": "Vast distances, scattered population, missing teachers, few girls' schools and female teachers, poverty, and weak infrastructure.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "65d90ad4c4fe9b93505fad73bc69e1dad40291825b05e7edf156e829c167d27f"
+    },
+    {
+     "n": 71,
+     "q": "Why are girls out of school in Balochistan?",
+     "a": "Distance to school, absence of female teachers, early marriage and poverty — so more girls' schools and women teachers are needed.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "c630940b3a76af785c0259ae92a8e27ddb7d90276f4e33f356fc8ae5f6eda2ed"
+    },
+    {
+     "n": 72,
+     "q": "What is the government doing for education in Balochistan?",
+     "a": "Free textbooks, enrolment drives, stipends for girls, new schools and colleges, and the Single National Curriculum.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "893f12f487fe0546f358593ba00df6b663b10c084758f52ee0d38762699afebf"
+    },
+    {
+     "n": 73,
+     "q": "What is the role of an IT teacher in a province with such challenges?",
+     "a": "To give students digital skills despite weak resources — offline software, a working lab, and connecting remote students to online learning and freelancing.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "800d250f522df0d4ff6c8c766b437d87769d259b25ac67c59cb816dc50c76e15"
+    },
+    {
+     "n": 74,
+     "q": "How is information communication changing the world?",
+     "a": "It has removed distance: news, education, trade, banking and government services now move instantly, so the world has become a global village.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "a55f22c03fabce41d1ad0af3c78c1b5067fd693df63caea93811af757b433aca"
+    },
+    {
+     "n": 75,
+     "q": "What is the positive social impact of ICT?",
+     "a": "Fast access to education and health information, women working from home, farmers getting market prices, and quick help during disasters.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "d016fdfae6cddafec34ce41eef72d7c75bfb11ce71c836bb6a080ba4597cae9a"
+    },
+    {
+     "n": 76,
+     "q": "What is the negative social impact of ICT?",
+     "a": "Screen addiction, fake news, cyberbullying, loss of face-to-face interaction, cheating in exams and privacy violations.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "2ea5aab1891742837fb5ee6717c9ebb9f6a1144ae9d31aa73c9785f54ce30d30"
+    },
+    {
+     "n": 77,
+     "q": "What did the panelist mean by \"authenticity of information\"?",
+     "a": "Whether a piece of information is genuine, reliable and from a trustworthy source — not just because it appears on the internet.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "301595798625b0f864427a4821957a9a415c2900fd1a90af87e8aff53c0fe2d7"
+    },
+    {
+     "n": 78,
+     "q": "How do you verify authenticity of information?",
+     "a": "Check who wrote it and their qualification, the date, the publisher, whether other reliable sources say the same, and look for evidence or references.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "f170f0f339032d6a3aed925635216a5a2e2b7db02044842a753cae87b285f199"
+    },
+    {
+     "n": 79,
+     "q": "What makes a source authentic?",
+     "a": "A known institution (university, government, newspaper), a named author, a recent date, citations, and no sensational language.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "afa0c2bfb31450506bfbf34feecde186f0471aeb423e951b7eab5ddd5bd9cd9f"
+    },
+    {
+     "n": 80,
+     "q": "What is fake news, and how do students avoid it?",
+     "a": "False or misleading information presented as news; avoided by cross-checking with two or three trusted sources and not sharing unchecked posts.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "35076ac7ddff7ee34060137c01635893d5a25255efb1a02b5093cb54496ddc92"
+    },
+    {
+     "n": 81,
+     "q": "What is deepfake technology?",
+     "a": "AI-generated fake images, audio or video that look real; dangerous because people believe what they see without checking the source.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "2dedf91b0ae2723b5e3a2853a5bc939bfb14b12de43e8a337384558e20fa4bce"
+    },
+    {
+     "n": 82,
+     "q": "What is plagiarism in the age of the internet?",
+     "a": "Copying text or ideas from the internet and presenting them as your own — it is cheating, and students must be taught to cite sources.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "4e6804c8e7efb499c4fd40b68dbca373059688b2d3cca26f4c2115b4fad4a3d7"
+    },
+    {
+     "n": 83,
+     "q": "How should an IT teacher handle students copying homework from the internet?",
+     "a": "Teach citation, set tasks that need personal experience or local examples, check the writing style, and explain why copying defeats learning.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "4f3d90e18dadd8bf13b401cd58ed0f888dd1d746d066ab5ebeed7a2177dd0a41"
+    },
+    {
+     "n": 84,
+     "q": "What is digital ethics?",
+     "a": "Using technology responsibly — honesty about sources, respect for others, protecting privacy and no cyberbullying.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "4e9a11f28922c43fecd74f63db3b6972272edf1cced65f488d751f57594bb803"
+    },
+    {
+     "n": 85,
+     "q": "What is the meaning of \"information literacy\"?",
+     "a": "The ability to find, evaluate, use and create information effectively and ethically.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "043f788af5d77f8cd268ce29c60af465f2c24695b1b6b0153042cb090b3003b0"
+    },
+    {
+     "n": 86,
+     "q": "What is media literacy?",
+     "a": "Understanding how media messages are made and why, and judging whether they are fair and accurate.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "64903f45a533e805c8a826df6bb511969edcf485e45cdc0ea16083f95d3bd75d"
+    },
+    {
+     "n": 87,
+     "q": "How has mobile technology changed society in Pakistan?",
+     "a": "Banking (JazzCash/Easypaisa), online classes, government services (NADRA, police), and access to markets — even in villages.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "62c56e4524304162b8a31a0d470386cb6d943f84ae1cba66bd893c580ca6cc3a"
+    },
+    {
+     "n": 88,
+     "q": "What is the \"digital divide\"?",
+     "a": "The gap between those who have internet and devices and those who do not — urban/rural, rich/poor, and male/female.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "362e59c6147c849b062521ea2701a29cb5bd91f08beca6827095d1f7396a132c"
+    },
+    {
+     "n": 89,
+     "q": "How can the digital divide be reduced in Balochistan?",
+     "a": "More broadband in rural areas, cheap devices, computer labs in schools, and digital-literacy training for teachers and parents.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "c2210fe0f27d164a3eeaaa9de91fe3c510997dfc10b6bc44de7bab9e66795f8d"
+    },
+    {
+     "n": 90,
+     "q": "What is an LMS, and where is it useful here?",
+     "a": "Learning Management System (Moodle, Google Classroom) — posts lessons, homework and marks online, so absent students can keep up.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "caf39bfb26247ad32ba0db91e71f1314b4ec6019037e4eaa14502362472b017e"
+    },
+    {
+     "n": 91,
+     "q": "What is e-governance?",
+     "a": "Delivering government services online — forms, payments, records — saving time and reducing corruption.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "67d664f3ae4e1e635feeeac6a9c01368431ad7645a3a14761bcd1b975832fc94"
+    },
+    {
+     "n": 92,
+     "q": "What is the role of IT in disaster management?",
+     "a": "Early warning SMS, satellite imagery, GIS mapping of affected areas, and online relief coordination.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "7c15121c3baa7829a23ebd58a6c8dd91a7552204dda8589903fe3fb91f6e4268"
+    },
+    {
+     "n": 93,
+     "q": "What is cybersecurity awareness for students?",
+     "a": "Strong passwords, two-factor authentication, no unknown links, no sharing OTPs, and reporting cyberbullying.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "31b2be63f400bb7bc96a339e8e642c7fd1f7939f4a0d2867fb77aeba3b676c1e"
+    },
+    {
+     "n": 94,
+     "q": "What is the most important skill for a student today?",
+     "a": "The ability to learn independently — find reliable information, think critically, and use technology productively.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "30abc1b99f59b9e7669f32fe41325a96e2e74220d8e88cba6f986614f36e1c44"
+    },
+    {
+     "n": 95,
+     "q": "How do you keep your own knowledge updated?",
+     "a": "Online courses, official documentation, YouTube channels, and one small practical project every month.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "2acbea92ca9f466b33971d1e967eee2c90567f6fdbf321ad9a3935c511e88b77"
+    },
+    {
+     "n": 96,
+     "q": "What would you do if a panelist says your answer is wrong?",
+     "a": "Stay calm, accept the correction politely if it is right, and present my point once with reason — never argue or lose composure.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "8127a5874b717c4b0721187e0145a60c74942693f14f4048b112878adaaf0a28"
+    },
+    {
+     "n": 97,
+     "q": "What did you learn from this interview?",
+     "a": "Answer honestly: e.g., \"I need to prepare ICT-in-education topics more deeply, and I learned how to keep my answers short.\"",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "9b05c078dfc319fb4a2e5a2bd76e885de2c9116551419d61a770c3e805c3ed91"
+    },
+    {
+     "n": 98,
+     "q": "How do you respond when you do not know an answer?",
+     "a": "Say clearly \"I do not know this\" and offer to find out — bluffing costs more than admitting ignorance.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "fb0c1be869f105c2958e044621907dd5766b2fca40fb26d07e321de70e9bf027"
+    },
+    {
+     "n": 99,
+     "q": "Why should we select you over other candidates?",
+     "a": "Subject knowledge plus practical skills, patience with weak students, and the ability to run a lab and train other teachers in a remote district.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "f58484eda6d69859ac8786f7ce372ed000f0a9402a9a3d4ac0a6c93511e1e9df"
+    },
+    {
+     "n": 100,
+     "q": "Do you have any questions for us?",
+     "a": "Ask one professional question, e.g., \"What IT facilities and subjects will I be handling, and is there a lab already in place?\"",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "c9deae43ca4da8e62ba1be251d407047a0d4295bdbc98a5d4cf522ed32491a37"
+    },
+    {
+     "n": 101,
+     "q": "Apna taruf dijiye.",
+     "a": "Name, district and tribe, education (matric → BS/MS), teaching experience and one strength — keep it under 90 seconds.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "dd16e410292aabf647d99856f8365a789ae528c2df0f5ab387296baf49952f9f"
+    },
+    {
+     "n": 102,
+     "q": "Aap ke ilaqe me IT ki kya ahmiyat hai?",
+     "a": "In Kalat and coastal Balochistan, IT means digital literacy for students, online access to jobs and markets for fishing and trade, e-governance, and Telemedicine/online education in remote areas.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "22df81a8a5d62320524c461cca0238f18a4341ae8294acc0a11e14b11623cdb9"
+    },
+    {
+     "n": 103,
+     "q": "Surah Maryam me kya bayan hua hai?",
+     "a": "Chapter 19 (Makki, 98 verses) — the story of Hazrat Maryam (AS) and the miraculous birth of Hazrat Isa (AS); also Zakariya's prayer, prophets such as Yakub, Yusuf, Musa and Ibrahim, and the warning that Isa is a messenger, not the son of God. It begins with \"Kaf Ha Ya Ain Sad\".",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "ee2e27940947c3652355c16aa8b0a5eaa2685f79cf00b97cd48e3aa058b20c7e"
+    },
+    {
+     "n": 104,
+     "q": "Surah Maryam ka kya matlab hai?",
+     "a": "The chapter is named after Hazrat Maryam (AS), the mother of Hazrat Isa (AS); \"Maryam\" means a woman who is pure and devout.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "72a4eb94822c6c6d60c8f3222ba76a4aaa52ad64db05ec80daee0240e2bd41e0"
+    },
+    {
+     "n": 105,
+     "q": "Flip class kya hai?",
+     "a": "A flipped classroom reverses the traditional lesson: students study the video/notes at home, and class time is used for practice, discussion and problem-solving.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "4aad39a8df7a47b2ee6639f4afb41aee38ab2b2935584bb8d5b54144b9312cc5"
+    },
+    {
+     "n": 106,
+     "q": "Flip classroom ke fayde kya hain?",
+     "a": "Students learn at their own pace; class time is active; the teacher can help individuals; better use of technology and group work.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "94a08389ed8617dddcaf06badb9e4283eeef72a9ed0df7797590607b4c2b2a8f"
+    },
+    {
+     "n": 107,
+     "q": "Flip class kaise shuru karein?",
+     "a": "Record or choose a 5–10 minute video, share it before class (WhatsApp/YouTube), start class with a quick quiz, then spend most of the period on exercises and discussion.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "38950c98871ad2a8bdfc548eafecdbefdc355735b23ef4b8fb3be3415a1020f5"
+    },
+    {
+     "n": 108,
+     "q": "Isme teacher ka kya role hai?",
+     "a": "Facilitator and guide — prepare material, check who watched it, run activities, clear doubts and assess learning.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "f6277b589b6b0b385e08b34f3548a890136af0370df15a15d1773d5aadb189c0"
+    },
+    {
+     "n": 109,
+     "q": "Pedagogy kya hai?",
+     "a": "The science and art of teaching: how a teacher plans, delivers and assesses a lesson, and how students learn.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "5693e88cc68140fa17d4ff113879812e8c57c1e6c5358774bba22a1adcb53c53"
+    },
+    {
+     "n": 110,
+     "q": "Pedagogy ke kaun se tareeqe hain?",
+     "a": "Direct instruction, discussion, demonstration, project-based, collaborative, inquiry-based, and blended/flipped learning.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "58e09b0baff197c1f947d3026271dfef5410d96a3a440b43117a3dbcdcb96e05"
+    },
+    {
+     "n": 111,
+     "q": "Technological pedagogy kya hai?",
+     "a": "Using digital tools purposefully to improve teaching and learning — not technology for its own sake, but choosing the right tool for the concept.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "67c3cab07a264027af5ff7889ab271d10cd61f5479a33f2b7d6006a14107611b"
+    },
+    {
+     "n": 112,
+     "q": "TPACK kya hai?",
+     "a": "Technological Pedagogical Content Knowledge — the overlap of technology knowledge, teaching method and subject knowledge; effective IT teaching needs all three.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "b955cce655e742f9a79f0dbc351931729dc85420d034d8a372be9e9aec817a8b"
+    },
+    {
+     "n": 113,
+     "q": "Technology se pedagogy kaise badli hai?",
+     "a": "From lecturing to interactive classes: videos, quizzes, simulations, online collaboration and instant feedback; students can learn beyond the classroom.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "00bd25663cee40d2a7da1f0c6496a676739b1e6c17496d686558d96e2735480f"
+    },
+    {
+     "n": 114,
+     "q": "Kya technology hamesha madadgar hai?",
+     "a": "No — only when aligned with the objective. Distraction, unequal access and copying are risks, so the method and classroom management matter.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "54d8c217c32fba363ec2d55e2ef61dea50c6c6a0d78dee266c42f5815713ebe3"
+    },
+    {
+     "n": 115,
+     "q": "Caribbean Sea kahan hai?",
+     "a": "Between North and South America — bounded by the Caribbean islands to the north/east, Venezuela and Colombia to the south, and Central America to the west; connected to the Atlantic Ocean and Gulf of Mexico.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "37305404cf6e71c966c14413734c2a42b3f49e1a9db6108d943333da5a9c0943"
+    },
+    {
+     "n": 116,
+     "q": "Caribbean Sea ke bare me ek baat?",
+     "a": "Area about 2.75 million km², one of the largest seas; the Panama Canal links it to the Pacific, making it a major trade route.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "be796686a07ca91a6497305bf03ba7a38ed5ef29a3d3b1227dc7280da1337871"
+    },
+    {
+     "n": 117,
+     "q": "Panama Canal kya hai?",
+     "a": "A ship canal across Panama linking the Caribbean Sea/Atlantic to the Pacific Ocean, completed in 1914.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "f12f6635bb47b980860ed64fdeb95632b9ecd25a24b5e16ed8d96e312012a2cb"
+    },
+    {
+     "n": 118,
+     "q": "Aap ne \"technology pedagogy\" kaise samjha?",
+     "a": "I said it means choosing digital tools to fit the lesson — e.g., a simulation to teach a network, then a hands-on lab task to apply it.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "d9ab2069a6779d83a3dabfd9cb037894893d130ab736e2cc65b175fef6793e97"
+    },
+    {
+     "n": 119,
+     "q": "Information communication dunya ko kaise badal rahi hai?",
+     "a": "Faster sharing of knowledge, online learning, remote work, digital trade and social connection — but also misinformation and a digital divide.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "3e3aa7b3b71c4e80b39bd589024e38fe108d5ff44016aff8ed4fa03f886b2c70"
+    },
+    {
+     "n": 120,
+     "q": "Social impacts kya hain?",
+     "a": "More access to education and services; new jobs; also social isolation, privacy loss and the spread of fake news.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "facd2f9837c606a98829c93ae07ef0a2979cb4bbd8e6bd8e368f27d0cc7ae794"
+    },
+    {
+     "n": 121,
+     "q": "Authenticity of information kyun zaroori hai?",
+     "a": "Since anyone can publish online, students must verify sources, dates and authors before trusting or sharing information.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "8c8595aab3bb1187258bbcb98e40759940255da198ffef8d1db81f6a57fcb2e1"
+    },
+    {
+     "n": 122,
+     "q": "Aap fake news ko kaise pehchante hain?",
+     "a": "Check the source, cross-check with a reliable site, read the date and full story, and be alert for emotional or sensational wording.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "91335a3b3e8775941b0999b6c2ab70231e3350489f2a9ccb684719e0509cde1c"
+    },
+    {
+     "n": 123,
+     "q": "IT teacher kyun zaroori hai?",
+     "a": "To give students functional digital skills, maintain the lab and connect the curriculum to real technology.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "b014c061d538e45b872af0c52994ee2172138b9a0f195652aac4ca4b2633682e"
+    },
+    {
+     "n": 124,
+     "q": "Aap computer lab kaise chalayengi?",
+     "a": "Keep an inventory, fix machines, schedule classes, set rules for care, train two student helpers and keep a practical register.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "a994127576635afebe6d4303fd7fff7ca5eb83e4aaf5451dabb5962896a3cd32"
+    },
+    {
+     "n": 125,
+     "q": "Balochistan ka education system kaisa hai?",
+     "a": "Government schools, community schools and madrassas, with low literacy in remote districts; main issues are teacher shortage, girls' access, distance and infrastructure.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "af5ee325c52ca317564452abd4855f5e8a54a490b2ccf233be0f72c9e0d26e7c"
+    },
+    {
+     "n": 126,
+     "q": "Aapko internee/on-the-job training kaise mili?",
+     "a": "Give a short, honest account of institution, dates and the skills learned; connect it to the job.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "96eef32cc3942dc4700c46d5df43f363e32def085184cbb6b7d9138bd84c9ab0"
+    },
+    {
+     "n": 127,
+     "q": "Aapki taqat kya hai?",
+     "a": "Patience with beginners, clear explanation and practical lab management.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "eb2a69c3fe8138ff0390402f6ce199e06804038310b2fd983fcbf37af4a95939"
+    },
+    {
+     "n": 128,
+     "q": "Aapki kamzori kya hai?",
+     "a": "One real weakness with a remedy — e.g., \"I used to speak too fast; I now pause and check understanding.\"",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "14f967baef3ff25ae0a1d9b10b0f46cf1127b63784dd9e61c0f8f71a395bbb6b"
+    },
+    {
+     "n": 129,
+     "q": "Class me discipline kaise rakhenge?",
+     "a": "Clear rules, seating plan, ready material, equal attention and respectful correction.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "5cf6bc11b99ccfa7de2883c924c3d2eea48e6b625af5ac846a1ca592232b74ef"
+    },
+    {
+     "n": 130,
+     "q": "Kamzor student ki madad kaise karein?",
+     "a": "Find the exact concept he missed, re-teach with a simple example, pair him with a peer and give short, achievable tasks.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "b062f0640cc5188f27abcae06d8ea77160eee1d02de56b803f4a8fcfce5048fb"
+    },
+    {
+     "n": 131,
+     "q": "Students ko coding kaise sikhayengi?",
+     "a": "Start with the idea of an algorithm and flowcharts, then a small program in Python, then debug together.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "8907d0df3727305776b85f5c8357375757e91a06c8a9f6cafd3a1bea104cf75d"
+    },
+    {
+     "n": 132,
+     "q": "Algorithm kya hai?",
+     "a": "Ordered steps to solve a problem — e.g., steps to withdraw money from an ATM.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "34a5efbde72a72d04e9fc2e97c2ecddfa7433c395139636221fa67a387715f42"
+    },
+    {
+     "n": 133,
+     "q": "Computer kya hai?",
+     "a": "A machine that takes input, processes it, stores it and gives output.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "a49a31434cd76eca1b6c678b8ff9c1d2dc6f55cc3b2c48f61a130f63808cb3e6"
+    },
+    {
+     "n": 134,
+     "q": "Hardware aur software me antar?",
+     "a": "Hardware is physical; software is the set of instructions.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "5c3e1c5f3b2d16378b41eaa90fa8dcecf3cb6d257ec2d72e2d87982b4498c21b"
+    },
+    {
+     "n": 135,
+     "q": "RAM aur ROM me antar?",
+     "a": "RAM is temporary and fast; ROM is permanent and keeps startup instructions.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "891d615f8a672c69264008b84f630d09eb13c06db4675d839a774e5d89b12bdd"
+    },
+    {
+     "n": 136,
+     "q": "Operating system ke examples?",
+     "a": "Windows, Linux, macOS, Android, iOS.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "65a24c512a94269b5b94271634637b7f28ba45f3779c78490826524b90b32271"
+    },
+    {
+     "n": 137,
+     "q": "Microsoft ke founder kaun hain?",
+     "a": "Bill Gates and Paul Allen, 1975.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "2c5131be389b91ce0646866602971fa51b8730acacd3b301b32ea4aaa7a7dc86"
+    },
+    {
+     "n": 138,
+     "q": "Mouse ke inventor kaun hain?",
+     "a": "Douglas Engelbart, 1964.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "3b57e16de494e2ee4637733273136403a534acaf3b2adb7fad3cd0d6cf9477a1"
+    },
+    {
+     "n": 139,
+     "q": "WWW ke inventor kaun hain?",
+     "a": "Tim Berners-Lee, 1989–90.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "fb941b901896b87edff60d653ab99ce02848d093f319b8d1ded1fd57d953d311"
+    },
+    {
+     "n": 140,
+     "q": "Arkan-e-Islam kya hain?",
+     "a": "Shahadah, Salah, Zakah, Sawm, Hajj.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "2d4cbe96bb3ce65bae91a77486f73d00b3eb1ac123324db3fd5dafd0aa4d5f76"
+    },
+    {
+     "n": 141,
+     "q": "Tauheed kya hai?",
+     "a": "Allah is one, without partner or equal, and only He is worshipped.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "ee3347305f4baa3546f9c51f4049d5606a96033151da733c552d40b10f0555dc"
+    },
+    {
+     "n": 142,
+     "q": "Namaz kyun farz hai?",
+     "a": "By Allah's command; it keeps a Muslim mindful of Him and builds discipline and character.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "2c3dfb4811a8d8cb2994d3d96ea177419eb73ebacd4234d477179b0999e619c7"
+    },
+    {
+     "n": 143,
+     "q": "Roze ka maqsad kya hai?",
+     "a": "Taqwa (piety), self-control and empathy for the poor.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "c6f811a29dfaccc729ae7e7e75c258a2972b9752c46aa5f240e9d6488a95fb87"
+    },
+    {
+     "n": 144,
+     "q": "Zakat kya hai?",
+     "a": "An annual charitable levy on wealth that reaches the specified limit, distributed to the deserving.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "765451bffb8fc58979e5e68bb82d88816b7f4458bd684ba14e25eaf74fe9d13c"
+    },
+    {
+     "n": 145,
+     "q": "Hajj kya hai?",
+     "a": "The annual pilgrimage to Makkah, obligatory once in a lifetime for those who can afford it.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "e2ac449f488a52d0aa29a1f00f43891959ae2461d2f725e2d614225092bb812f"
+    },
+    {
+     "n": 146,
+     "q": "Pakistan ka sab se bara jheel kaunsa hai?",
+     "a": "Manchar Lake in Sindh.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "e4aff5d289375a9645bd5fb80d503422fd91498196d44a2b4444748b53b3662b"
+    },
+    {
+     "n": 147,
+     "q": "Strait of Hormuz kahan hai?",
+     "a": "Between Iran and Oman, linking the Persian Gulf to the Arabian Sea.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "885d49489440f8ee12fd972092314ac2d5a702d81d7720d2774352dbb58a1942"
+    },
+    {
+     "n": 148,
+     "q": "Hormuz se kitna oil guzarta hai?",
+     "a": "About 25% of global seaborne oil trade, roughly 20 million barrels per day.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "aa8dde10abcd547ea5d57d2ce1d6622a81631d2a3f0c0d5d46c6fd20bcabcbe8"
+    },
+    {
+     "n": 149,
+     "q": "Pichhle interview se kya seekha?",
+     "a": "I learned to keep answers focused and to prepare ICT-in-education topics in detail.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "d7385ebfffc03a462cb4fbc89b575dff1c73b675d7501656ff25cf7cca27bad8"
+    },
+    {
+     "n": 150,
+     "q": "Aap ke paas panel ke liye koi sawal?",
+     "a": "\"Sir, what subjects and lab facilities will I be handling, and is there scope for teacher training?\"",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "c1d7e469064088565f58ec4ea1a74bd753db734974213671084c30bfef405f28"
+    },
+    {
+     "n": 151,
+     "q": "Introduction.",
+     "a": "Name, father's name, district and tribe, education (matric → BS/MS), what you did from 2022 onward, one strength and why you want this post in Kalat. Keep it to 90 seconds.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "3388ab189553969a3760cc6e919221eae2d16120d54852bbb28d6e3beb53f94b"
+    },
+    {
+     "n": 152,
+     "q": "2022 se lekar ab tak kiya kiya?",
+     "a": "Give a clean timeline: degree/completion in 2022, any teaching or lab work, courses or certifications, job applications, and the skills you built. End with \"ab main is post ke liye tayyar hoon\".",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "0a4234eda829d919a0b52768aa295ad3b181daa00c74d0430cc42a6287f26c76"
+    },
+    {
+     "n": 153,
+     "q": "Apne district ke bare me batayen.",
+     "a": "State district headquarters, 2023 population and area, main tribes and language, main crops/business, and two real problems. For Kalat: historic Khanate of Kalat, mostly Brahui/Balochi, dry climate, issues of water, distance and schools.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "4df9f1f43f5dc20e95bf8fa5fd72e4d4324aac0f257505636e6c4f7862fd2375"
+    },
+    {
+     "n": 154,
+     "q": "Wikipedia ka Urdu matlab kya hai?",
+     "a": "Wikipedia = \"آزاد دائرۃ المعارف\" — a free online encyclopedia that anyone can edit. \"Wiki\" comes from the Hawaiian word \"wikiwiki\" meaning quick, and \"-pedia\" from encyclopedia (Greek *paideia*, education/knowledge).",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "8c41d60d21fda5ea3cb32f2beb164694026b2303c1900255f487e308030c16b4"
+    },
+    {
+     "n": 155,
+     "q": "NGP kya hai?",
+     "a": "NGP has no single fixed meaning. In an education/panel context it usually means the **National Gateway Programme** (launched in 2022 by Concordia Colleges to link study with industry through visits, workshops and internships). Other common expansions are Next Generation Pakistan (a youth organisation) and National Grid Project. Confirm which one the panel meant.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "4eb44e32c5df112399366f1ccb62558c18f0c78f8be6e5749bfdd213f82833ba"
+    },
+    {
+     "n": 156,
+     "q": "Koh-e-Suleiman kahan hai?",
+     "a": "A mountain range forming the natural boundary between Balochistan and Punjab, running from the Afghan border through Waziristan and northern Balochistan down to Dera Ghazi Khan and Rajanpur; its highest peak is Takht-e-Sulaiman (3,487 m).",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "761926f62bac69d8aee484dff8f406df6bd20a39d4c1f7cfdf8d7bf5212e8d66"
+    },
+    {
+     "n": 157,
+     "q": "Balochistan ki taraf se kaun se districts hain?",
+     "a": "Along the range: **Barkhan, Kohlu and Upper Dera Bugti** (now in Koh-e-Sulaiman Division), plus Loralai/Musakhel and Dera Bugti toward the south.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "47c89e7cbdc151042c9d5cd2af32c790b8f7122f437b6baacc2ba06dbac1a32f"
+    },
+    {
+     "n": 158,
+     "q": "Punjab ki taraf se kaun se districts hain?",
+     "a": "Mainly **Dera Ghazi Khan, Taunsa and Rajanpur** in Punjab's Dera Ghazi Khan Division, west of the Indus.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "33c0ac14914c24c5eb40810361e6393e041d96315b4df1a575d6d1dfffb218d5"
+    },
+    {
+     "n": 159,
+     "q": "Kirthar (Keratar) kya hai aur kahan hai?",
+     "a": "The Kirthar Range is a mountain chain on the Sindh–Balochistan border, running from the Thatta/Jamshoro area down past Dadu towards Khuzdar and Lasbela. Its highest peak is Zarghun Ghar (about 3,578 m) near Quetta.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "c6a916736967df52db7932b584dea5906ef99ac18c25f6fb87ea950e9f1a59b3"
+    },
+    {
+     "n": 160,
+     "q": "IT pedagogy kya hai?",
+     "a": "The purposeful use of digital tools to teach and learn — choosing technology that fits the concept, then combining it with sound teaching method. TPACK (Technology + Pedagogy + Content knowledge) is the usual framework.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "ad50521d6c2b1fda6f7d57f7a88dd3c464f98d98bf1492fdc05977fecac0b394"
+    },
+    {
+     "n": 161,
+     "q": "IT pedagogy ke fayde?",
+     "a": "Visualises abstract ideas, gives instant feedback, supports different learning speeds, enables practice and collaboration, and prepares students for digital work.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "1abd43a17f764fc9210d3957fc46ed8149eb642af8182f6ab9d7df1e49f3c803"
+    },
+    {
+     "n": 162,
+     "q": "Agar aapko Education Minister banaya jaye to apne district ke liye kya karein?",
+     "a": "First survey schools and teacher gaps, then: repair buildings and toilets/water, provide electricity and internet, set up working IT labs, fill teacher posts, expand girls' schools and transport, train teachers, and link schools to online learning and skill courses.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "0cf98a0df26d0badfaae87b06a38b3b0aaed92bf5d4d197b7e3e9130a50c7d2e"
+    },
+    {
+     "n": 163,
+     "q": "Teen priorityyaan batayen.",
+     "a": "(1) Every school gets a teacher and a safe building; (2) every high school gets a working computer lab and internet; (3) girls' enrolment and retention through transport and female teachers.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "721ecc7db50ec5b94e844d9325226c392635320d6d47e7b9e76bda0d34ec951c"
+    },
+    {
+     "n": 164,
+     "q": "Agriculture me IT ka kya kirdar hai?",
+     "a": "Weather and irrigation information on mobile, soil and crop data, satellite/drone monitoring, market price apps, online farming advice and e-commerce for produce — all of which raise yield and income.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "ba7fba435bebf40eb99198954080b934f6a7ea712b796cb8ec12bf5cda49b5ba"
+    },
+    {
+     "n": 165,
+     "q": "Precision farming kya hai?",
+     "a": "Using data, sensors, GPS and satellite images to apply water, fertiliser and pesticide exactly where and when needed.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "379dc0d72ef6492afb07816f4c7c572542f02be77821c5e6243bf638a75b945c"
+    },
+    {
+     "n": 166,
+     "q": "Aapne IT se ab tak kaunsa kaam kiya hai?",
+     "a": "Give concrete examples: typed and formatted documents, prepared presentations, taught computer practicals, used online courses, applied through portals, communicated by email/WhatsApp, and troubleshot lab machines.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "e234817cce04d06f53df017f78f6b26ce396e6f0570516e16b92cbc1b8fd830c"
+    },
+    {
+     "n": 167,
+     "q": "IT aur education ka taluq?",
+     "a": "IT changes how students learn and how teachers teach; it supports research, presentation, assessment and access to knowledge beyond the classroom.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "11a095415f9dab3e2ab01ed92e72209265a08e3f6d4b0b9cebcf1693b5588574"
+    },
+    {
+     "n": 168,
+     "q": "Aapko IT teacher kyun hona hai?",
+     "a": "Because I enjoy explaining technology to beginners and can give students in this district skills that lead to study and work.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "388f4fb0e53a6019084b712a68458aa65ef346b39413ead256f764a827b28957"
+    },
+    {
+     "n": 169,
+     "q": "Computer kya hai?",
+     "a": "An electronic programmable device that accepts input, processes data according to instructions, stores it and produces output.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "c9d0837f6e49a258c0baf4f967eb413d4633e3e9b8326ecc8e51bb974a05254d"
+    },
+    {
+     "n": 170,
+     "q": "Hardware aur software me farq?",
+     "a": "Hardware is the physical parts; software is the instructions that tell the hardware what to do.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "0e7280a1f946d6cf606a1975f90eb23b23277e315c13fbccd8a2fac39c506529"
+    },
+    {
+     "n": 171,
+     "q": "RAM aur ROM me farq?",
+     "a": "RAM is temporary working memory; ROM stores permanent startup instructions.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "0c03ce63751eea6a214fc0873c574ef88cb353b5a158fdbf1b7c5b82f7c56029"
+    },
+    {
+     "n": 172,
+     "q": "CPU kya karti hai?",
+     "a": "Executes instructions and does calculations — the brain of the computer.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "ce2192942ed34490280a6028c2ed48cf7fe6f1ed1c98e238cb70856953a9529a"
+    },
+    {
+     "n": 173,
+     "q": "Input/output devices ke examples?",
+     "a": "Input: keyboard, mouse, scanner. Output: monitor, printer, speaker.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "3a6684dff6ece1e9aca8a8723c2f6ba49a2787f178198d20325a37ddd235ff07"
+    },
+    {
+     "n": 174,
+     "q": "Operating system kya hai?",
+     "a": "Software that manages hardware and runs applications — Windows, Linux, macOS, Android.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "85ae4a2640f910c4e95ca3c238e625dfabac18058f44ad2bb25d18db0cc38f50"
+    },
+    {
+     "n": 175,
+     "q": "System software aur application software?",
+     "a": "System software runs the machine (OS, drivers); application software does user tasks (Word, browser).",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "f3eeb10c40d6c419760c21dbf1533fea8183ae2125f887931041b067ab37f556"
+    },
+    {
+     "n": 176,
+     "q": "open source software kya hai?",
+     "a": "Software whose source code is free to use and modify — Linux, LibreOffice, Firefox.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "74fdcb9ab74ff2394eaac3c63148173b7190f82a83ff1909251ea022a55a9470"
+    },
+    {
+     "n": 177,
+     "q": "Cloud computing kya hai?",
+     "a": "Storing and using data and programs on remote internet servers instead of on your own device.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "72a15f84e5a1d6c4e96be91dc4ded10823d723cb37f2785f223bbf549110603f"
+    },
+    {
+     "n": 178,
+     "q": "AI kya hai?",
+     "a": "Machines performing tasks that need human intelligence — e.g., ChatGPT, translation, image recognition.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "ffcaa00099325d1816a58c0f8b9f3a81f5ad90de2e86488ec683bf8d7057b95f"
+    },
+    {
+     "n": 179,
+     "q": "AI se teaching kaise badli hai?",
+     "a": "Lesson preparation, quizzes, personalised practice and instant feedback — with teacher checking for accuracy.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "ee40e89e20ba526ac34ad3d63955c334e51e373ec9c29ddc33f43ecb3e272e17"
+    },
+    {
+     "n": 180,
+     "q": "Cyber security kyun zaroori?",
+     "a": "To protect data, passwords and school systems from hackers, viruses and fraud.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "1a8a8ae0446681bb9784bdad71d1dec803905d27594dae99959b5d1db2ff853c"
+    },
+    {
+     "n": 181,
+     "q": "Internet aur WWW me farq?",
+     "a": "Internet is the physical network; WWW is the service of web pages on it.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "fc188154228c2b762971a35a1609619f9c06816110e521a89f69543a012aa185"
+    },
+    {
+     "n": 182,
+     "q": "Browser aur search engine me farq?",
+     "a": "A browser opens web pages; a search engine finds pages for your query.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "dd2a188199551656dead615b6621759fd2b59db6ec2e77a5fcff09cfe44ef129"
+    },
+    {
+     "n": 183,
+     "q": "HTTP aur HTTPS me farq?",
+     "a": "HTTPS is the encrypted, secure version of HTTP.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "05c9dd6dc9a3372ab5aae709559b6a23f1b8441beeec6048445d44e6a0bc1015"
+    },
+    {
+     "n": 184,
+     "q": "URL kya hai?",
+     "a": "The address of a page on the web.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "16ef99891fe23cd397db5be5fb5e6d6a23ca02d03e16e5bef97f5a62ff6a04d3"
+    },
+    {
+     "n": 185,
+     "q": "Algorithm kya hai?",
+     "a": "Ordered steps to solve a problem.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "b4922194717b45ef07f82d3fa1ebfe0fcc3d8d9566fdf3a0c1a8d9c09176d7e9"
+    },
+    {
+     "n": 186,
+     "q": "Database kya hai?",
+     "a": "Organised data that can be stored, searched and updated — e.g., student records.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "9a8fc169a9cf239ae72d4c3de9c3bb5653e916554dd8c0640687cdda309967f1"
+    },
+    {
+     "n": 187,
+     "q": "Presentation kis se banate hain?",
+     "a": "MS PowerPoint or Google Slides; good slides are short, visual and well ordered.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "4814f3ee7ba45f8758b62e65958ca4e5f10572140caeb19f5dcac4a8310ce2db"
+    },
+    {
+     "n": 188,
+     "q": "Table kis se banate hain?",
+     "a": "MS Word for simple tables, MS Excel for data tables.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "e33275a4ecec042a438d62b9ddb2a717bdda02045a949d5ebe93445a482099c2"
+    },
+    {
+     "n": 189,
+     "q": "E-governance se kya matlab hai?",
+     "a": "Government services delivered online — NADRA, online fee payment and complaint systems.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "6f959575d509debb63bda701058572a7fd3be0b9ceed4b2e6bb3e331970fdc0b"
+    },
+    {
+     "n": 190,
+     "q": "SMEDA kya hai?",
+     "a": "Small and Medium Enterprise Development Authority — a government body supporting small businesses, useful for rural entrepreneurship.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "f0e74f5c4c1695634cbf9bb9d8f6fe7e7111946651c4cf35ee195c0124cdcf4f"
+    },
+    {
+     "n": 191,
+     "q": "Balochistan ke bade districts kaun se hain?",
+     "a": "By area Chagai, Washuk and Kharan are large; by population Quetta, Kalat/Khuzdar and Lasbela are significant.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "28ac60d432afdbc2d46cf14198222a51b973551342297c74c3668fdabafc8d30"
+    },
+    {
+     "n": 192,
+     "q": "Kalat Division kahan hai?",
+     "a": "Central Balochistan; the historic Kalat town was the capital of the Khanate of Kalat and also suffered the devastating 1935 earthquake.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "7c2e1d9dd29e17a2bdf121426726fafa8e36180f9bee5f5a49b94db5b8169fae"
+    },
+    {
+     "n": 193,
+     "q": "Balochistan ki abaadi aur area?",
+     "a": "About 14.9 million people and 347,190 km² — largest province by area, smallest by population.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "2f80471f662cbaf7c6a8203066253f8a7b3afd7162cf986ed58095c4a46df4dd"
+    },
+    {
+     "n": 194,
+     "q": "Kirthar aur Suleiman me farq?",
+     "a": "Suleiman range is on the Balochistan–Punjab border in the north/east; Kirthar is on the Balochistan–Sindh border in the south.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "451dfcedf982135b3c5e2954c3316c5e2deb90923bbd4416ec2c3aa6b52df2b6"
+    },
+    {
+     "n": 195,
+     "q": "Pakistan ki sab se lambi river?",
+     "a": "The Nile is traditionally the longest in the world; within Pakistan the Indus is the longest and most important.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "4ff4ca7889bedd11fd98a0450ebbbe131ccb5e190a500ad42b4e9c4a38f5b502"
+    },
+    {
+     "n": 196,
+     "q": "Arkan-e-Islam kya hain?",
+     "a": "Kalima, Namaz, Zakat, Roza, Hajj.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "095b4c0d5dc5a99ad722de6a445eab18765d3fd8e7a64b8d1578ba7d87907bbe"
+    },
+    {
+     "n": 197,
+     "q": "Arkan-e-Iman kya hain?",
+     "a": "Allah, His angels, His books, His messengers, the Last Day and qadr.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "63f3a459ca8a781c0d9bf638ae247e257ad83be7981511a2988a218f6fe899fc"
+    },
+    {
+     "n": 198,
+     "q": "Pehli wahi kab hui?",
+     "a": "Cave Hira, Ramadan 610 CE — \"Iqra' bismi rabbika alladhi khalaq\".",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "9ff403ef214de970e56da7f5fe5d26c7c897251a572e1c93fe8cfd32104df456"
+    },
+    {
+     "n": 199,
+     "q": "Aapki strength aur weakness?",
+     "a": "Strength: clear explanation and patience with beginners. Weakness: I sometimes over-explain — I now keep answers short and check understanding.",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "a6df5e5f36b541377c9985c719cf0360488aef721acff8b6c8205de3ca571652"
+    },
+    {
+     "n": 200,
+     "q": "Aapke paas panel ko koi sawal?",
+     "a": "\"Sir, what subjects and classes will I teach, and is there a plan for the school's IT lab?\"",
+     "q_ur": "",
+     "a_ur": "",
+     "id": "186330947af45be5eb8a1507c5e59a2ba3a69260462810013f9fe265b95efb00"
+    }
+   ]
   }
  ]
 }
