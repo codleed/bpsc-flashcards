@@ -2188,6 +2188,14 @@
      "q_ur": "جنگ حنین کیا تھی؟",
      "a_ur": "جنگ حنین 8 ہجری (630 عیسوی) مکہ کے بعد، مکہ سے طائف جانے والی سڑک پر وادی حنین میں ہوئی۔ قبیلتیں ہوازن اور ثقلیف نے سحروں کا گھات لگا کر مسلمانوں پر حملہ کیا؛ پہلی صف بھاگ گئی مگر نبی ﷺ کھڑے رہے اور مسلمان جب جمع ہوئے تو دشمن ہار گیا — بڑی غنیمت ملی اور طائف جلد اسلام قبول کر گیا۔ قرآن سورۃ التوبہ (9:25-27) میں: ’اور کتنے ہی موقعے پر تم پر جنگ حنین میں جب تم اپنی زیادتی پر ناز کر رہے تھے تو وہ تمہیں کچھ بھی فائدہ نہ پہنچائی‘۔",
      "id": "f2945adaadbe4b63316873871608afdeac9ffa9c29b10e84056e69cd1ea57eb4"
+    },
+    {
+     "n": 236,
+     "q": "Which surah is 'Ahtiyat surah'?",
+     "a": "No surah is named 'Ahtiyat'. If the panel meant the surahs recited for protection (ehtiyat), it is the Three Quls - Surah Al-Ikhlas, Surah Al-Falaq and Surah An-Nas - which the Prophet's companions recited morning and evening and before sleep, and Ayat al-Kursi (2:255) is also recited as protection. Confirm with the panel what exactly was asked before quoting a specific surah.",
+     "q_ur": "'احتیاط سورۃ' کون سی سورۃ ہے؟",
+     "a_ur": "کوئی سورۃ 'احتیاط' کا نام نہیں۔ اگر پینل کا مطلب حفاظت (احتیاط) کے لیے پڑھی جانے والی سورتیں ہوں تو وہ تین قُل ہیں — سورۃ الاخلاص، سورۃ الفلق اور سورۃ الناس — جنہیں صحابہ صبح و شام اور سونے سے پہلے پڑھتے تھے، اور آیت الکرسی (2:255) بھی حفاظت کے لیے پڑھی جاتی ہے۔ پینل سے تصدیق کر لیں کہ اصل سوال کیا تھا۔",
+     "id": "a3bda6449698b29374194269d1d9f75e330faa0e096877cd994a55f6080ec9a9"
     }
    ]
   },
@@ -8098,6 +8106,30 @@
      "q_ur": "ڈیٹا پرائیویسی اور سیکیورٹی میں کیا فرق ہے؟",
      "a_ur": "ڈیٹا پرائیویسی = کون ڈیٹا دیکھ اور استعمال کر سکتا ہے: رضامندی، مقصد کی محدودیت، صرف ضروری ڈیٹا، جاننے/درست کرنے/مٹوانے کا حق (ذاتی ڈیٹا کے قوانین)۔ ڈیٹا سیکیورٹی = ڈیٹا کو کیسے بچایا جائے: انکرپشن، ایکسیس کنٹرول، بیک اپ، فائر وال، نگرانی۔ پرائیویسی بغیر مضبوط سیکیورٹی ہو سکتی ہے (شفاف پالیسی مگر کمزور تالے) اور سیکیورٹی بغیر پرائیویسی (بغیر رضامندی جمع شدہ مگر محفوظ ڈیٹا)۔ خلاصہ: پرائیویسی = حقوق اور قواعد؛ سیکیورٹی = حفاظت اور اوزار۔",
      "id": "afda5c714cc8f986d8ae5ea8461390361bb000a199591fdcbc1a4c7212bb2024"
+    },
+    {
+     "n": 402,
+     "q": "What does BUITEMS stand for?",
+     "a": "BUITEMS = Balochistan University of Information Technology, Engineering and Management Sciences, Quetta. It is Quetta's public-sector university for IT, engineering and management - the university most Balochistan IT-teacher candidates graduated from, so interviewers ask it directly. (Full name: Balochistan University of Information Technology, Engineering and Management Sciences.)",
+     "q_ur": "BUITEMS کا پورا نام کیا ہے؟",
+     "a_ur": "BUITEMS = بالوچستان یونیورسٹی آف انفارمیشن ٹیکنالوجی، انجینئرنگ اینڈ مینجمنٹ سائنسز، کوٹہ۔ یہ کوٹہ کا آئی ٹی، انجینئرنگ اور مینجمنٹ کے لیے عوامی یونیورسٹی ہے — اکثر بلوچستان کے آئی ٹی ٹیچر امیدوار اسی سے فارغ ہوتے ہیں، اس لیے پینل اس کا نام پوچھتا ہے۔",
+     "id": "18387a1fba7a916505398314504238caa948999f595117ec212ad6ca4aa89eeb"
+    },
+    {
+     "n": 403,
+     "q": "How does network connectivity work?",
+     "a": "Devices connect to a network through a NIC (network interface card) using cables (Ethernet) or Wi-Fi. They get an IP address from DHCP, send data in small packets, and switches/routers forward each packet toward its destination using MAC and IP addresses; a DNS server turns website names into IP addresses. For the internet, packets travel from your device to the ISP, across the ISP's backbone and undersea cables to other networks, and back. For a school/lab: a modem connects to the ISP, a router/modem assigns IPs, and switches connect the wired computers; the Wi-Fi APs cover the classrooms.",
+     "q_ur": "نیٹ ورک کنیکٹیویٹی کیسے ہوتی ہے؟",
+     "a_ur": "آلات تار (Ethernet) یا وائی فاء کے ذریعے NIC (نیٹ ورک انٹرفیس کارڈ) سے نیٹ ورک سے جڑتے ہیں۔ DHCP سے IP ایڈریس ملتی ہے، ڈیٹا چھوٹے پیکٹوں میں بھیجا جاتا ہے، اور سوئچ/راوٹر MAC اور IP ایڈریسز کے ذریعے ہر پیکٹ کو منزل تک پہنچاتے ہیں؛ DNS ویب سائٹ کے ناموں کو IP ایڈریس میں بدلتا ہے۔ انٹرنیٹ کے لیے پیکٹ آپ کے آلے سے ISP تک، ISP کے بیک بون اور سمندر کے نیچے کیبلز کے پار دوسرے نیٹ ورکس تک، اور واپس جاتے ہیں۔ سکول/لیب میں: ماڈیم ISP سے جڑتا ہے، راوٹر IP بانٹتا ہے، سوئچ وائرڈ کمپیوٹرز کو جوڑتے ہیں اور وائی فاء AP کلاس کور کرتے ہیں۔",
+     "id": "430736334c50629d7570e277afa7d176ee601dd805a3e3322816604bd6072f92"
+    },
+    {
+     "n": 404,
+     "q": "Where are the internet cables and how does the internet reach us?",
+     "a": "Most intercontinental internet travels under the sea in fibre-optic submarine cables laid on the ocean floor (not satellites). They land at cable-landing stations in Karachi, Gwadar and elsewhere; from there the data runs over fibre through the ISP's backbone to your city, to the exchange/ISP office, and the last stretch to your home is copper phone line, fibre (FTTH) or wireless (4G/5G/Wi-Fi). Key cable systems serving Pakistan include SEA-ME-WE and IMEWE.",
+     "q_ur": "انٹرنیٹ کیبلز کہاں ہیں اور انٹرنیٹ ہم تک کیسے پہنچتی ہے؟",
+     "a_ur": "بین القومی انٹرنیٹ زیادہ تر سمندر کے نیچے فائبر آپٹک سب میرین کیبلز میں چلتی ہے (سیٹلائٹ میں نہیں) جو سمندر کی تہہ پر لگی ہوتی ہیں۔ یہ کراچی، گوادر وغیرہ کے کیبل لینڈنگ اسٹیشنز پر آتی ہیں؛ وہاں سے ڈیٹا فائبر کے ذریعے ISP کے بیک بون، آپ کے شہر، ایکسچینج/ISP آفس تک آتا ہے، اور گھر تک آخری فاصلہ تانبے کی فون لائن، فائبر (FTTH) یا وائرلیس (4G/5G/وائی فاء) پر چڑھتا ہے۔ پاکستان کو SEA-ME-WE اور IMEWE جیسی اہم کیبل سسٹمز سے رابطہ ملتا ہے۔",
+     "id": "b4b3fdca99a6bffe5ac9ceea072d0a7840c24dad6cc41d219039bd32a2224a14"
     }
    ]
   },
@@ -10636,6 +10668,14 @@
      "q_ur": "ملائکا تنگ ندی (Strait of Malacca) کیا ہے؟",
      "a_ur": "ملایا پٹنی (شمال) اور انڈونیشیا کے جزیرہ سماترا (جنوب) کے درمیان تقریباً 900 کلومیٹر لمبی تنگ ندی، جو بحرِ ہند کو جنوبی چین سمندر/پیسفک سے جوڑتی ہے — بھارت اور مشرقی ایشیا کے درمیان سب سے مختصر سمندری راستہ۔ دنیا کی سمندری تجارت کا تقریباً ایک چوتھا حصہ اور تیل کا تقریباً 40 فیصد اس کے ذریعے گزرتا ہے؛ چین کے تیل درآمدات کا تقریباً 80 فیصد (چین کا ’ملائکا دیلیما‘)، نیز جاپان، جنوبی کوریا اور تائیوان کی توانائی۔ ساحلی ریاستیں: انڈونیشیا، ملیشیا اور سنگاپور (شمالی سرے پر تھائی لینڈ)۔",
      "id": "0c08adccca022358da479c2c89235a19d4ad406793cfeb911ec11ca1aed39bbd"
+    },
+    {
+     "n": 205,
+     "q": "Where is the G20 summit being held - which country and which city?",
+     "a": "The 21st G20 Leaders' Summit is being held on 14-15 December 2026 at the Trump National Doral Miami resort in Doral/Miami, Florida, United States - the US holds the 2026 G20 presidency and President Donald Trump is the host and chair. The leaders' dinner is at Mar-a-Lago, Palm Beach. Heads of state arriving include China's Xi Jinping, France's Emmanuel Macron, Germany's Friedrich Merz, India's Narendra Modi, UK's PM Andy Burnham, Brazil's Lula da Silva, Mexico's Claudia Sheinbaum, Argentina's Javier Milei, Italy's Giorgia Meloni, Japan's Sanae Takaichi and Canada's Mark Carney; Putin joins by video link, Ukraine's Zelenskyy is not invited, and Russia is represented by Foreign Minister Lavrov. (The 2025 summit was in Johannesburg, South Africa - the first in Africa.)",
+     "q_ur": "G20 سمٹ کس ملک اور کس شہر میں ہو رہا ہے؟",
+     "a_ur": " Gy یکم (21 ویں) G20 رہنمائے سمٹ 14-15 دسمبر 2026 میں امریکہ کے فلوریڈا، ڈورل/میمیامی کے ٹرمپ نیشنل ڈورل ریسورٹ میں ہو رہا ہے — 2026 کی G20 صدارت امریکہ کے پاس ہے اور صدر ڈونلڈ ٹرمپ میزبان اور چیئرمین ہیں۔ رہنمائے کا کھانہ مار اہ لیگو، پام بیچ میں ہے۔ شریک رہنمائوں میں چین کی شی جن پنگ، فرانس کے ایمینیوایل میکرون، جرمنی کی فرڈریش مرز، بھارت کے نریندر مودی، برطانیہ کے اینڈی برنہام، برازیل کے لولا، میکسیکو کا شیڈنبام، ارجنٹینا کے میلے، اطالویہ کی جورگیا ملونی، جاپان کی تاکائچی اور کینیڈا کے مارک کارنی؛ Putin ویڈیو لنک سے، زیلینسکی مدعو نہیں، روس کو خارجہ وزیر لاوروو نمائندگی۔ (2025 کا سمٹ جوہانسبرگ جنوبی افریقہ میں تھا — افریقہ میں پہلا)۔",
+     "id": "c3e3fec8781e8efef8893ab8bc0caf937e68ac31138a92df027f4e0353d2f6af"
     }
    ]
   },
