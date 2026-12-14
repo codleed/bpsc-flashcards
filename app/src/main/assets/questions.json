@@ -4000,6 +4000,22 @@
      "q_ur": "بینک کیا ہے اور کون کی خدمات دیتا ہے؟",
      "a_ur": "بینک مالی ادارہ ہے جو رقم جمع کرتا اور قرض دیتا ہے — ضرورت سے زائد رکنے والی رقم کو درکار رکھنے والوں سے جوڑتا ہے۔ پاکستان میں: کمرشل بینکس (ایچ بی ایل، یو بی ایل، ایم سی بی، نیشنل)، اسلامی بینکس (میزان)، مائیکرو فنانس، مرکزی بینک (اسٹیٹ بینک)۔ خدمات: اکاؤنٹس، چیک بک، ATM/ڈیبٹ کارڈ، موبائل و انٹرنیٹ بینکنگ، حوالہ، قرض، لاکر، بل۔",
      "id": "ab43bae5830270d9fc9a1643cd1501147edf399e320c515ca9333f4c17ef923b"
+    },
+    {
+     "n": 239,
+     "q": "Which is Pakistan's second largest province?",
+     "a": "Punjab is the second largest province by area (~205,344 km², about 26%), after Balochistan (~347,190 km², 44%); Sindh is third (~140,914 km², 18%) and KP smallest (~101,741 km², 13%, including the merged tribal districts).",
+     "q_ur": "پاکستان کا دوسرا بڑا صوبہ کون سا ہے؟",
+     "a_ur": "رقبے کے لحاظ سے پنجاب دوسرا سب سے بڑا صوبہ ہے (~205,344 مربع کلومیٹر، ~26٪)، بلوچستان کے بعد (~347,190، 44٪)؛ سندھ تیسرا (~140,914، 18٪) اور خیبر پختونخوا سب سے چھوٹا (~101,741، 13٪، گزشتہ (مرجن شدہ) قبائلی اضلاع سمیت)۔",
+     "id": "8a032febac8bbcf44e5aebc0bd0ee26f8ed34469cf927e05d7e89102f3b2071e"
+    },
+    {
+     "n": 240,
+     "q": "Where does Sindh rank in Pakistan by area and by population?",
+     "a": "By area Sindh is third (~140,914 km², about 18%) after Balochistan and Punjab. By population (2023 census) Sindh is second (~55.70 million, about 23%) after Punjab (127.7 million) and above KP (40.9 million) and Balochistan (14.9 million).",
+     "q_ur": "سندھ رقبے اور آبادی کے لحاظ سے کتنے نمبر پر ہے؟",
+     "a_ur": "رقبے کے لحاظ سے سندھ تیسرا نمبر (~140,914 مربع کلومیٹر، ~18٪) بلوچستان و پنجاب کے بعد۔ آبادی کے لحاظ سے (2023 مردم شماری) سندھ دوسرا نمبر (~5.57 کروڑ، ~23٪) پنجاب (12.77 کروڑ) کے بعد اور کے پی (4.09 کروڑ) و بلوچستان (1.49 کروڑ) سے آگے۔",
+     "id": "0dacfc6716ecc3ce1c27485ff8588a03826e4f3c361367263b07f6b9d1787044"
     }
    ]
   },
@@ -8026,6 +8042,22 @@
      "q_ur": "پاکستان میں اب تک کتنے سائبر حملے ہوئے؟",
      "a_ur": "سوال موجودہ امور کا ہے — حوالہ دیں۔ 2026 کے آخر: PKCERT نے 3 نومبر 2026 تک 1,000+ واقعات درج کیے (2025: 517، 2024: 410)؛ این ٹی ایس او سی 326 مظلم ویب اشارے (جولائی 2025–جون 2026)؛ نیکسیا 77,023 شکایات؛ کاسپیسکی نے نومبر 2025–اکتوبر 2026 میں 94 لاکھ حملے گنے (63 لاکھ ڈیوائس + 31 لاکھ ویب)۔ انٹرویو میں کہیں: 'پہلی سرکاری تعداد 2026 میں ایک ہزار سے زائد؛ نجی اداروں نے لاکھوں کوششیں بتائی ہیں۔'",
      "id": "c9287cec336da38f5efd28fee00d55b413cc1d951c98caaac1a344abf312dd74"
+    },
+    {
+     "n": 400,
+     "q": "What is the difference between a multiprocessor and multitasking?",
+     "a": "Multitasking = one CPU (or core) runs several tasks/programs by time-slicing - the OS switches so fast it looks simultaneous. Multiprocessor = a computer with more than one CPU/processor (or cores) that can genuinely run tasks in parallel at the same time. So multitasking is about software sharing one processor; multiprocessing is about hardware with multiple processors doing real parallel work.",
+     "q_ur": "ملٹی پروسیسر اور ملٹی ٹاسکنگ میں کیا فرق ہے؟",
+     "a_ur": "ملٹی ٹاسکنگ = ایک سی پی یو کئی پروگراموں کو باری باری چلاتا ہے (ٹائم سلائسنگ) — اتنی تیز بدلتی ہے کہ بیک وقت لگتا ہے۔ ملٹی پروسیسر = ایک سے زیادہ سی پی یو/پروسیسر (کور) والا کمپیوٹر جو حقیقی طور پر ہم وقت کئی کام کر سکتا ہے۔ ملٹی ٹاسکنگ سافٹ ویئر کا ایک پروسیسر بانٹنا ہے؛ ملٹی پروسیسنگ ہارڈویئر کا متوازی کمپیوٹنگ ہے۔",
+     "id": "f6c54b49fc0767de0c45508e749026715a32ee296cd4c8a704bef692449d7adf"
+    },
+    {
+     "n": 401,
+     "q": "What is the difference between data privacy and security?",
+     "a": "Data privacy = WHO may see and use the data: consent, purpose limitation, collecting only what is needed, the right to know/correct/delete (personal data laws). Data security = HOW the data is protected: encryption, access control, backups, firewalls, monitoring. Privacy can exist without strong security (transparent policy but weak locks) and security without privacy (well-protected data collected without consent). In short: privacy is about rights and rules; security is about protection and tools.",
+     "q_ur": "ڈیٹا پرائیویسی اور سیکیورٹی میں کیا فرق ہے؟",
+     "a_ur": "ڈیٹا پرائیویسی = کون ڈیٹا دیکھ اور استعمال کر سکتا ہے: رضامندی، مقصد کی محدودیت، صرف ضروری ڈیٹا، جاننے/درست کرنے/مٹوانے کا حق (ذاتی ڈیٹا کے قوانین)۔ ڈیٹا سیکیورٹی = ڈیٹا کو کیسے بچایا جائے: انکرپشن، ایکسیس کنٹرول، بیک اپ، فائر وال، نگرانی۔ پرائیویسی بغیر مضبوط سیکیورٹی ہو سکتی ہے (شفاف پالیسی مگر کمزور تالے) اور سیکیورٹی بغیر پرائیویسی (بغیر رضامندی جمع شدہ مگر محفوظ ڈیٹا)۔ خلاصہ: پرائیویسی = حقوق اور قواعد؛ سیکیورٹی = حفاظت اور اوزار۔",
+     "id": "afda5c714cc8f986d8ae5ea8461390361bb000a199591fdcbc1a4c7212bb2024"
     }
    ]
   },
@@ -10540,6 +10572,14 @@
      "q_ur": "14 دسمبر کو کیا ہوا — کوئی خاص دن ہے؟",
      "a_ur": "14 دسمبر کو کوئی واحد مشہور پاکستانی دن نہیں، اس لیے ملا کر بتائیں: (الف) دسمبر 2026 کی تصدیق شدہ خبریں — گادی آیزنکاٹ 10 دسمبر کو اسرائیل کے پندرھویں وزیراعظم بنے، نیتن یاہو دور ختم؛ ریکوڈک حملے (3-5 دسمبر) کا عواقب؛ شہباز شریف مسکو سے 16 معاہدات لے کر واپس؛ دبئی میں GITEX (7-11 دسمبر)؛ (ب) تاریخ: میکس پلانک نے کوانٹم تھیوری کا مقالہ پیش کیا (14 دسمبر 1900)؛ رواکلم آمونسن پہلی بار جنوبی قطب تک پہنچے (1911)؛ Mariner 2 زہرہ کے قریب پہلا اسپیس کرافٹ (1962)؛ اقوامِ متحدہ کی نوآبادکاری کی اعلامیہ (1960)؛ ڈیتن معاہدہ (1995)؛ برطانیہ کا پہلا انتخابات جس میں خواتین کو ووٹ (1918)۔",
      "id": "a07d26291c5aec3bdb29e47b7063448109412a3c00dd3a938423d53ef5eb74f7"
+    },
+    {
+     "n": 202,
+     "q": "Why are there protests in Israel after the transfer of power?",
+     "a": "After Gadi Eisenkot was sworn in as PM on 10 Dec 2026, his predecessor Benjamin Netanyahu - now opposition leader - rejected the new government's legitimacy and called protests. The core grievance of the protesters: Eisenkot's minority coalition relies on outside support from Arab-led parties (Ra'am), which right-wing protesters call 'a government with terrorists'; they blocked Tel Aviv's Ayalon Highway (16 arrested, 4 officers injured) and Ben-Gvir's supporters vowed to 'shut down the country'. Pro-government rallies celebrated the end of Netanyahu's tenure. Eisenkot is also moving to reverse some of Netanyahu's decisions and launch a state inquiry into the 7 Oct 2023 security failures. (Verify the latest before quoting.)",
+     "q_ur": "اسرائیل میں اقتدار کی منتقلی کے بعد مظافرے کیوں ہو رہے ہیں؟",
+     "a_ur": "10 دسمبر 2026 کو گادی آیزنکاٹ کے وزیراعظم بننے کے بعد سابق بنیانین نیتن یاہو (اب اپوزیشن لیڈر) نے نئی حکومت کی قانونیت مسترد کرکے مظاہرے بلکائے۔ احتجاج کی بنیادی وجہ: آیزنکاٹ کی اقلیتی حکومت عربی پارٹیوں (رعم) کے باہرشتعاون پر قائم ہے، جسے دہائیں گر مظاہروں نے ’دہشتگردوں کے ساتھ حکومت‘ کہا؛ انہوں نے تل ابیب کے آیلون شاہراہ بند کی (16 گرفتار، 4 افسران زخمی)؛ بین گوئر کے حامیوں نے ملک بند کرنے کی دھمکی دی۔ حکومت کے حامیں نیتن یاہو دور کے اختتام پر جشن منائے۔ آیزنکاٹ 7 اکتوبر 2023 کی سیکیورٹی ناکامیوں کی تحقیقی کمیشن بھی قائم کر رہا ہے۔ (تازہ ترین معلومات خود دیکھیں)۔",
+     "id": "7d917fb1b7a119ad9024e9a3bcf3a97f67fc77d8f49c2ebbb7e6647f2940d5ba"
     }
    ]
   },
