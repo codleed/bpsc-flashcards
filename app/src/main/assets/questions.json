@@ -2180,6 +2180,14 @@
      "q_ur": "تحریکِ خلافت میں کون سے دو بھائی تھے؟",
      "a_ur": "علی برادرز: مولانا محمد علی جوہر اور مولانا شوکت علی۔ محمد علی جوہر نے عظیم جنگ کے بعد خلافت کو بچانے کی تحریک چلائی؛ دونوں برادرز 1921 میں کراچی سنٹرل جیل قید ہوئے؛ تحریک بعد میں غیر تعاون تحریک میں شامل ہوئی۔",
      "id": "3179776f88d537495d0c9893127c3d14b208250cbcb7d54e8c3e2a45b286fd8d"
+    },
+    {
+     "n": 235,
+     "q": "What was the Battle of Hunain?",
+     "a": "The Battle of Hunain was fought in 8 AH (630 CE) in the valley of Hunain, on the road from Makkah to Taif, right after Fath-e-Makkah. Two confederate tribes (Hawazin and Thaqif) ambushed the Muslim army in the narrow valley before dawn; the front line fled, but the Prophet ﷺ stood firm with a handful of companions, and as the Muslims regrouped the enemy collapsed - a huge booty was taken and Taif surrendered soon after. It is mentioned in Surah At-Tawbah (9:25-27): 'on the day of Hunain, when your numbers pleased you but availed you nothing'.",
+     "q_ur": "جنگ حنین کیا تھی؟",
+     "a_ur": "جنگ حنین 8 ہجری (630 عیسوی) مکہ کے بعد، مکہ سے طائف جانے والی سڑک پر وادی حنین میں ہوئی۔ قبیلتیں ہوازن اور ثقلیف نے سحروں کا گھات لگا کر مسلمانوں پر حملہ کیا؛ پہلی صف بھاگ گئی مگر نبی ﷺ کھڑے رہے اور مسلمان جب جمع ہوئے تو دشمن ہار گیا — بڑی غنیمت ملی اور طائف جلد اسلام قبول کر گیا۔ قرآن سورۃ التوبہ (9:25-27) میں: ’اور کتنے ہی موقعے پر تم پر جنگ حنین میں جب تم اپنی زیادتی پر ناز کر رہے تھے تو وہ تمہیں کچھ بھی فائدہ نہ پہنچائی‘۔",
+     "id": "f2945adaadbe4b63316873871608afdeac9ffa9c29b10e84056e69cd1ea57eb4"
     }
    ]
   },
@@ -4016,6 +4024,30 @@
      "q_ur": "سندھ رقبے اور آبادی کے لحاظ سے کتنے نمبر پر ہے؟",
      "a_ur": "رقبے کے لحاظ سے سندھ تیسرا نمبر (~140,914 مربع کلومیٹر، ~18٪) بلوچستان و پنجاب کے بعد۔ آبادی کے لحاظ سے (2023 مردم شماری) سندھ دوسرا نمبر (~5.57 کروڑ، ~23٪) پنجاب (12.77 کروڑ) کے بعد اور کے پی (4.09 کروڑ) و بلوچستان (1.49 کروڑ) سے آگے۔",
      "id": "0dacfc6716ecc3ce1c27485ff8588a03826e4f3c361367263b07f6b9d1787044"
+    },
+    {
+     "n": 241,
+     "q": "Why is China interested in CPEC?",
+     "a": "Five reasons: (1) energy security and a shorter, safe alternative to the 12,000-16,000 km sea route through the Strait of Malacca (oil via Gwadar-Xinjiang pipeline and road cuts the route by thousands of km); (2) its landlocked, less-developed west (Xinjiang) gets industry, jobs and an outlet to the sea; (3) markets for its goods and surplus capacity, and connectivity to Central Asia, the Middle East and Africa; (4) the flagship project of its Belt and Road Initiative; (5) strategic depth and a warm-water port on the Arabian Sea. (Pakistan's interest: roads, rail, power plants and Gwadar development.)",
+     "q_ur": "چین کو CPEC میں دلچسپی کیوں ہے؟",
+     "a_ur": "پانچ وجوہات: (1) توانائی کی سلامتی اور مالاکا تنگ ندی کے 12,000-16,000 کلومیٹر سمندری راستے کے مختصر اور محفوظ متبادل کے طور پر (گوادر-شینزیانگ پائپ لائن اور سڑک راستہ ہزاروں کلومیٹر کم کرتی ہے)؛ (2) زمینی بند اور کم ترقی یافتہ مغربی صوبہ شینزیانگ کو صنعت، روزگار اور سمندر تک رسائی؛ (3) اپنی سامان کے لیے مارکیٹ اور وسطی ایشیا، مشرقِ وسطیٰ و افریقہ سے رابطہ؛ (4) Belt and Road Initiative کا نیا پرچم؛ (5) عربی سمندر پر گرم پانی کا بندرگاہ اور اسٹریٹجک گہرائی۔ (پاکستان کا فائدہ: سڑکیں، ریل، بجلی کے مرکزی اور گوادر کی ترقی)۔",
+     "id": "249497093d9852d512b3842e77bf6826cb61c32e014b5e45bb71390f5f53173f"
+    },
+    {
+     "n": 242,
+     "q": "Which CPEC route is China using now?",
+     "a": "The operative route is the Eastern Alignment - the corridor's main artery by which cargo actually moves: Kashgar -> Khunjerab Pass -> Gilgit -> Karakoram Highway (Havelian-Thakot upgraded) -> Hasan Abdal, then eastward Peshawar -> Islamabad -> Lahore -> Multan -> Sukkur via the Peshawar-Karachi Motorway (M-5) to Karachi, with branches to the western route (Quetta-D.I. Khan) and the coastal route (Basima-Khuzdar-Makran coastal highway) ending at Gwadar. So goods travel Kashgar-Karachi by the eastern route, while Gwadar is developed in parallel as the strategic western terminus.",
+     "q_ur": "CPEC کا راستہ چین فی الوقت کون سا استعمال کر رہا ہے؟",
+     "a_ur": "فی الوقت کام کرنے والا مرکزی راستہ مشرقی روٹ ہے: کشگر -> خنجراب پاس -> گلگت -> کرا کورام ہائی وے (حویلیاں تھکوٹ اپ گریڈ) -> حسن ابدال، پھر مشرقی طرف پشاور -> اسلام آباد -> لاہور -> ملتان -> سکھر پشاور کراچی موٹروے (M-5) کے ذریعے کراچی؛ اس کی شاخیں مغربی روٹ (کوٹہ، ڈی آئی خان) اور ساحلی راستے (بسیمہ، خوزدار، مکران ساحلی شاہراہ) کی طرف گوادر تک جاتی ہیں۔ خلاصہ: تجارت کشگر-کراچی مشرقی راستے پر چلتی ہے، اور گوادر متوازی طور پر اسٹریٹجک مغربی ٹرمنس کے طور پر ترقی پذیر ہے۔",
+     "id": "ad6cd54266287b1baf6db8af2bede8ded80a151800972a31a9f230d28a50cd32"
+    },
+    {
+     "n": 243,
+     "q": "Why did Nawab Salimullah leave the Muslim League?",
+     "a": "He did not leave 'the PML' - he was a founder of the All-India Muslim League (hosted its founding session at Dhaka, 30 Dec 1906, became VP; later secretary 1908, president of the East Bengal and Assam Provincial Muslim League 1909 and of the Bengal Presidency Muslim League 1912). He withdrew from active politics because of disillusionment: he had spent his fortune backing the 1905 Partition of Bengal for Muslim advancement; when it was annulled at the Delhi Durbar in Dec 1911 he was inconsolable, returned his British title (GCIE) as a protest, and retired citing illness - he died in 1915. So the answer: not a split from the party, but retirement from politics, triggered by the annulment of the Bengal partition and ill health.",
+     "q_ur": "نواب سلیم اللہ خان مسلم لیگ چھوڑ کیوں گئے؟",
+     "a_ur": "انہوں نے ’مسلم لیگ‘ چھوڑی نہیں — وہ آل انڈیا مسلم لیگ کے بانیوں میں تھے (30 دسمبر 1906 کو ڈھاکہ میں بنیادی اجلاس کی میزبانی، Vice President؛ 1908 Joint Secretary، 1909 مشرقی بنگال و آسام صوبائی مسلم لیگ کے صدر، 1912 میں صدارتوں پر رہے)۔ وہ سیاست سے کنارہ کشی مایوسی کی وجہ سے: 1905 کی بنگال تقسیم کو انہوں نے اپنی جاگیر خرچ کر کی مسلمانوں کے حق میں سپورٹ کیا تھی؛ جب دسمبر 1911 میں دہلی دربار میں منسوخ ہوئی تو وہ نہایت مایوس ہوئے، برطانوی خطبہ (GCIE) واپس کر دیا، اور بیماری کی وجہ سے ریٹائر ہو گئے — 1915 میں انتقال۔ پس جواب: پارٹی سے علیحدگی نہیں، سیاست سے کنارہ کشی، جس کی وجہ بنگال تقسیم کی منسوخی اور بیماروبت۔",
+     "id": "d8c52f1625f9269c3ca28cd90524cdf5c40d1171286b15895dc1dbe7e91f39fb"
     }
    ]
   },
@@ -5033,6 +5065,14 @@
      "q_ur": "زہری کے طلبہ کو کون سی مہارتیں سکھائیں تاکہ وہ کما سکیں؟",
      "a_ur": "علاقے کے مطابق عملی کمائی والی مہارتیں: ٹائپنگ اور ایم ایس آفس، گرافک ڈیزائن اور ویڈیو ایڈیٹنگ، فری لانسنگ اور ای کامرسیں بنیادیات، موبائل/کمپیوٹر مرمت، سولر ٹیکنیشن، اور ورکیشنل (الیکٹریشن، لڑکیوں کے لیے سلائی کاری) — اردو مدد اور چھوٹی سرٹیفکیٹ کے ساتھ تاکہ جلد کام یا فری لانسنگ شروع ہو سکے۔",
      "id": "ee196d760850b46e73c8c82919bbc9ce60e5b734910f91d084feca9f2de06dd4"
+    },
+    {
+     "n": 134,
+     "q": "Which states of Balochistan acceded to Pakistan, and when?",
+     "a": "Four Baloch states signed the Instrument of Accession to Pakistan in 1948: Kalat (March 1948, by the Khan of Kalat), Las Bela (March 1948), Kharan and Makran. Later, in 1955, they were merged into West Pakistan under the One Unit, and Balochistan was restored as a province in 1970.",
+     "q_ur": "بلوچستان کے کون سے ریاستیں پاکستان کے ساتھ شامل ہوئیں؟",
+     "a_ur": "چار بلوچ ریاستوں نے 1948ء میں پاکستان کے ساتھ انضمام کا دستاویز پر دستخط کیے: قلات (مارچ 1948ء — قلات کے خان نے دستخط کیے اور ریاست شامل ہوئی)، لاس بیلا (مارچ 1948ء)، خاران اور مکران۔ (جناب قائداعظم پہلے گورنر جنرل تھے؛ بعد میں 1955ء میں وہ یونٹ کے تحت مغربی پاکستان میں شامل ہو گئیں، اور 1970ء میں صوبہ بحال ہوا)۔",
+     "id": "e0517e06b05fddf8c91a0f2b48cbb4a32bafae6333564cc25213c1d7526bd970"
     }
    ]
   },
@@ -10580,6 +10620,22 @@
      "q_ur": "اسرائیل میں اقتدار کی منتقلی کے بعد مظافرے کیوں ہو رہے ہیں؟",
      "a_ur": "10 دسمبر 2026 کو گادی آیزنکاٹ کے وزیراعظم بننے کے بعد سابق بنیانین نیتن یاہو (اب اپوزیشن لیڈر) نے نئی حکومت کی قانونیت مسترد کرکے مظاہرے بلکائے۔ احتجاج کی بنیادی وجہ: آیزنکاٹ کی اقلیتی حکومت عربی پارٹیوں (رعم) کے باہرشتعاون پر قائم ہے، جسے دہائیں گر مظاہروں نے ’دہشتگردوں کے ساتھ حکومت‘ کہا؛ انہوں نے تل ابیب کے آیلون شاہراہ بند کی (16 گرفتار، 4 افسران زخمی)؛ بین گوئر کے حامیوں نے ملک بند کرنے کی دھمکی دی۔ حکومت کے حامیں نیتن یاہو دور کے اختتام پر جشن منائے۔ آیزنکاٹ 7 اکتوبر 2023 کی سیکیورٹی ناکامیوں کی تحقیقی کمیشن بھی قائم کر رہا ہے۔ (تازہ ترین معلومات خود دیکھیں)۔",
      "id": "7d917fb1b7a119ad9024e9a3bcf3a97f67fc77d8f49c2ebbb7e6647f2940d5ba"
+    },
+    {
+     "n": 203,
+     "q": "What was Gadi Eisenkot's position before becoming prime minister?",
+     "a": "Gadi Eisenkot - IDF veteran (1978-2019): he commanded the Golani Brigade and the Judea and Samaria Division (2003-05), headed the Operations Directorate, the Northern Command (2006 Lebanon war), became Deputy Chief of the General Staff in 2013, and was Israel's 21st Chief of the General Staff (head of the IDF) from Feb 2015 to Jan 2019 - succeeding Benny Gantz. He was also military secretary to PMs Ehud Barak and Ariel Sharon (1999-2001). In politics he entered in 2022 with Gantz's National Unity alliance, led his own Yashar party, became PM on 10 Dec 2026. (He lost a son and two nephews in the Gaza war.)",
+     "q_ur": "گادی آیزنکاٹ وزیراعظم بننے سے پہلے کیا آفیس رکھتے تھے؟",
+     "a_ur": "گادی آیزنکاٹ — واحد فوج کے پرانے افسر (1978-2019): گولانی بریگیڈ کی کمان، یہودیہ اور سامریہ ڈویژن (2003-05)، آپریشن ڈائرکٹوریٹ، ناردرن کمانڈ (2006 لبنان جنگ)، 2013 میں ڈپٹی چیف آف جنرل اسٹاف، اور فروری 2015 تا جنوری 2019 اسرائیل کے یکم (21 ویں) چیف آف جنرل اسٹاف یعنی فوج کے سربراہ — بنی گانٹز کے جانشین؛ عہدیدار سیکرٹری بھی رہے بارک اور شارون کی (1999-2001)۔ سیاست میں 2022 میں گانٹز کی نیشنل یونٹی میں داخل ہوئے، اپنی یاشر پارٹی کے ساتھ، اور 10 دسمبر 2026 کو وزیراعظم بنے۔ (انہوں نے غزہ جنگ میں بیٹا اور دو بھتیجے کھو دیئے)۔",
+     "id": "6e046492d48531e6758946fcb49d8cc41f90d183a27507a999f467e9b883778b"
+    },
+    {
+     "n": 204,
+     "q": "What is the Strait of Malacca?",
+     "a": "A strait about 900 km long between the Malay Peninsula (north) and the Indonesian island of Sumatra (south), linking the Indian Ocean with the South China Sea/Pacific - the shortest sea route between India and East Asia. It carries roughly a quarter of the world's seaborne trade and about 40% of its oil; about 80% of China's oil imports pass through it (China's 'Malacca dilemma'), along with energy supplies to Japan, South Korea and Taiwan. Littoral states: Indonesia, Malaysia and Singapore (Thailand at its northern end).",
+     "q_ur": "ملائکا تنگ ندی (Strait of Malacca) کیا ہے؟",
+     "a_ur": "ملایا پٹنی (شمال) اور انڈونیشیا کے جزیرہ سماترا (جنوب) کے درمیان تقریباً 900 کلومیٹر لمبی تنگ ندی، جو بحرِ ہند کو جنوبی چین سمندر/پیسفک سے جوڑتی ہے — بھارت اور مشرقی ایشیا کے درمیان سب سے مختصر سمندری راستہ۔ دنیا کی سمندری تجارت کا تقریباً ایک چوتھا حصہ اور تیل کا تقریباً 40 فیصد اس کے ذریعے گزرتا ہے؛ چین کے تیل درآمدات کا تقریباً 80 فیصد (چین کا ’ملائکا دیلیما‘)، نیز جاپان، جنوبی کوریا اور تائیوان کی توانائی۔ ساحلی ریاستیں: انڈونیشیا، ملیشیا اور سنگاپور (شمالی سرے پر تھائی لینڈ)۔",
+     "id": "0c08adccca022358da479c2c89235a19d4ad406793cfeb911ec11ca1aed39bbd"
     }
    ]
   },
