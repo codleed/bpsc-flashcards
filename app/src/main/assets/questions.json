@@ -4144,6 +4144,22 @@
      "q_ur": " پاکستان دنیا میں رقبے کے لحاظ سے کس نمبر پر ہے، اور 32 نمبر پر کون سا ملک ہے؟ ",
      "a_ur": " پاکستان کل رقبے کے اعتبار سے دنیا کا 33 واں بڑا ملک ہے: کل رقبہ تقریباً 881,913 مربع کلومیٹر (340,509 مربع میل)، زمین تقریباً 770,880 مربع کلومیٹر۔ 32 نمبر پر وینیزویلا (تقریباً 916,445 مربع کلومیٹر) ہے۔ متنازعہ علاقوں کے گننے یا نہ گننے پر ذرائع میں ہلکی سی تبدیلی ہوتی ہے، اس لیے بعض فہرستیں 33 تا 35 واں دکھاتی ہیں؛ محفوظ جواب '33 واں، اور 32 وینیزویلا'۔ (آبادی کے اعتبار سے پاکستان 5 واں، تقریباً 24 کروڑ)۔ ",
      "id": "44caa23579ca5e58be2f4201832d93f0240358fc383fe5e1326557a15d11267f"
+    },
+    {
+     "n": 252,
+     "q": "Why is 16 December an important date in Pakistan's history?",
+     "a": "On 16 December 1971 the 1971 war ended: Dhaka fell, and the Instrument of Surrender was signed at Dhaka's racecourse - Lt Gen A A K Niazi surrendered to Gen Jagjit Singh Aurora - and East Pakistan became Bangladesh. It is the most decisive date in Pakistan's history (its dismemberment), a day of reflection on the political and military failures of 1971; Bangladesh observes it as Victory Day, while it ended hostilities on the western front too (the UN-brokered Simla Agreement followed in 1972).",
+     "q_ur": "16 دسمبر پاکستان کی تاریخ میں کیوں اہم ہے؟",
+     "a_ur": "16 دسمبر 1971 کو 1971 کی جنگ ختم ہوئی: ڈھاکہ گر گیا اور ڈھاکہ کے ریس کورس پر استسلام کا دستاویز پر دستخط ہوئے - لیفٹیننٹ جنرل اے اے کے نیاز نے جنرل جگجیت سنگھ اورورا کے آگے ہتھیار ڈال دیئے - اور مشرقی پاکستان بنگلہ دیش بن گیا۔ یہ پاکستان کی تاریخ کا سب سے فیصلہ کن دن ہے (ملک کے ٹوٹنے کا)، 1971 کی سیاسی اور فوجی ناکامیوں پر غور کا دن؛ بنگلہ دیش اسے جشنِ فتح کے طور پر مناتا ہے، اور مغربی جبهے پر بھی جنگ بند ہوئی (1972 میں سملا معاہدہ ہوا)۔",
+     "id": "31bc80f1527bb8eb720fc61d2d4408b7fcd396435fe12cb6f074a4010d393a94"
+    },
+    {
+     "n": 253,
+     "q": "Which is Pakistan's national game, and who are the four great players of hockey?",
+     "a": "Pakistan's national game is field hockey. Pakistan has won the Hockey World Cup four times (1971 Barcelona, 1978 Buenos Aires, 1982 Bombay, 1994 Sydney) and Olympic gold three times (1960 Rome, 1968 Mexico, 1984 Los Angeles). Among the game's greats named as the biggest: Samiullah Khan ('Flying Horse'), Hasan Sardar, Shahnaz Sheikh and Manzoor-ul-Hasan; Kaleemullah Khan and goal-keeper Shahid Ali Khan are also usually counted, and Nasir Ali 'Nasar Bunda' is remembered for his solo runs. (If the panel means the four World Cup wins, answer with those years.)",
+     "q_ur": "پاکستان کا قومی کھل کون سا ہے اور ہاکی کے چار بڑے کھلاڑی کون ہوے؟",
+     "a_ur": "پاکستان کا قومی کھل فیلڈ ہاکی ہے۔ پاکستان نے ہاکی ورلڈ کپ چار بار جیتا (1971 بارسیلونا، 1978 بیونوس آئرس، 1982 بمبئی، 1994 سڈنی) اور اولمپک سونا تین بار (1960 روم، 1968 میکسیکو، 1984 لاس اینجلس)۔ سب سے بڑے کھلاڑیوں میں شمار ہونے والے: سمیع اللہ خان (’اڑتا گھوڑا‘)، حسن سردار، شہناز شیخ اور منظور الحسن؛ کلیم اللہ خان اور گول کیپر شاہد علی خان بھی شمار ہوتے ہیں، اور ناصر علی ’نسر بندہ‘ اپنی الگ دوڑ کے لیے یاد ہیں۔ (اگر پینل کا مطلب چار ورلڈ کپ جیت ہیں تو وہی سال بتائیں)۔",
+     "id": "f0a975417068f70bdafb00c944c6c2c1314a4a35670e68e03d4630f381d6c931"
     }
    ]
   },
@@ -10860,6 +10876,30 @@
      "q_ur": " GDP کیا ہے اور اس کا پورا نام کیا ہے؟ ",
      "a_ur": " GDP = گراس ڈومیسٹک پروڈکٹ: ایک سال (یا سہ ماہی) میں ایک ملک کے اندر تیار شدہ تمام حتمی سامان و خدمات کی کل مارکیٹ قیمت۔ اقسام: nominal GDP (موجودہ قیمتوں) اور real GDP (مہنگائی کو درست کر کے)؛ نیز GDP per capita = GDP سے تعداد تقسیم، جو اوسط آمدنی دکھاتا ہے۔ GDP نشااکثر معاشی صحت کا معیار ہے؛ پاکستان میں اسے پاکستان بیورو آف سٹیٹس ناپتا ہے۔ ",
      "id": "3962d78c542b80d1bf4e8cad477e6a4309cd8cf8e5b2b2a50a22bacfe6693b1d"
+    },
+    {
+     "n": 211,
+     "q": "Where is the G20 summit and will Putin participate?",
+     "a": "The 21st G20 Leaders' Summit is at the Trump National Doral Miami resort, Doral/Miami, Florida, USA, on 14-15 December 2026, hosted by US President Donald Trump. Putin is attending by video link (the Kremlin confirmed this), not in person; Russia is represented at the venue by Foreign Minister Lavrov, and Ukraine's Zelenskyy is not invited. The leaders' dinner is at Mar-a-Lago.",
+     "q_ur": "G20 سمٹ کہاں ہو رہا ہے اور Putin شریک ہوگا کہ نہیں، اور ہو تو کیسے؟",
+     "a_ur": "یکم (21 ویں) G20 رہنمائے سمٹ 14-15 دسمبر 2026 کو امریکہ کے فلوریڈا، ڈورل/میمیامی کے ٹرمپ نیشنل ڈورل ریسورٹ میں ہے، میزبان صدر ڈونلڈ ٹرمپ۔ Putin ویڈیو لنک سے شریک ہو رہا ہے (کرینل نے تصدیق کی ہے)، ذاتی طور پر حاضر نہیں؛ روس کو وہاں وزیرِ خارجہ لاوروو نے نمائندگی دے رہی ہے، اور یوکرائن کے زیلنکسی مدعو نہیں۔ رہنمائے کا کھانہ مار اہ لیگو میں ہے۔",
+     "id": "91251360d218a27937023244a6091bdd5402419dfed7ed99fe9d9d157a75ac76"
+    },
+    {
+     "n": 212,
+     "q": "Who is MM Alam?",
+     "a": "Muhammad Mahmood Alam (popularly MM Alam, 1935-2013) was a Pakistani fighter pilot and one of the greatest aces of the PAF. In the 1965 Indo-Pak war he shot down nine Indian aircraft (five Hawker Hunters in less than a minute over Sargodha on 7 September 1965 - a world record) flying an F-86 Sabre; he was awarded the Sitara-e-Jurat and called the 'Little Dragon'. He later served as PAF Base Commander at Mianwali and retired as Air Commodore.",
+     "q_ur": "ایم ایم عالم کون ہیں؟",
+     "a_ur": "محمد محمود علم (ام ایم عالم، 1935-2013) پاکستان کے جنگی طیارے کے پائلٹ اور PAF کے عظیم ایکسٹھ تھے۔ 1965 کی جنگ میں انہوں نے نو بھارتی ہوائی جہاز گائرے (7 ستمبر 1965 کو سرگودھا کے اوپر ایک منٹ سے کم وقت میں پانچ ہاؤکر ہنٹرز - دنیا کا ریکارڈ)، بی F-86 سیبر پرو۔ انہیں ستارہِ جرأت دیا گیا اور ’چھوٹا اژدھا‘ کہا جاتا تھا۔ بعد میں میانوالی PAF بیس کمانڈر رہے اور ایئرکموڈور کے عہدے سے ریٹائر ہوئے۔",
+     "id": "86479cb46a09b4075dfe3c26b07facecb852cea2c4c334f07e2d868ec6158c14"
+    },
+    {
+     "n": 213,
+     "q": "What is GMT (Greenwich Mean Time)?",
+     "a": "GMT = Greenwich Mean Time: the mean solar time at the Royal Observatory in Greenwich, London, on the 0-degree meridian (the Prime Meridian). Longitudes east of Greenwich are ahead and west are behind GMT, so GMT is the zero reference for the world's time zones. Pakistan Standard Time is GMT+5. In precise timekeeping, GMT was replaced by UTC (Coordinated Universal Time) in 1972, but 'GMT' is still used loosely for the same purpose.",
+     "q_ur": "GMT (گرین ویچ مین ٹائم) کیا ہے؟",
+     "a_ur": "GMT = گرین ویچ مین ٹائم: لندن کے گرین ویچ رائل آبزرویٹری پر 0 ڈگری نصف النہار (پرائم میریڈین) پر معدل شمسی وقت۔ گرین ویچ کے مشرق کے طول البلدے GMT سے آگے اور مغرب پیچھے ہیں، اس لیے GMT دنیا کے ٹائم زون کا صفر حوالہ ہے۔ پاکستان اسٹینڈرڈ ٹائم GMT+5 ہے۔ عین وقت کی پیمائش میں 1972 میں GMT کی جگہ UTC (کوآرڈینیٹڈ یونیورسل ٹائم) لے چکی، مگر ’GMT‘ کو اب بھی اسی مقصد کے لیے استعمال کیا جاتا ہے۔",
+     "id": "d5769b1fbc3339ff3deb67038402452fc4030e7cd64ff32f4cff46e673a766f0"
     }
    ]
   },
