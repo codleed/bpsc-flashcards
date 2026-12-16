@@ -2236,6 +2236,38 @@
      "q_ur": "حضرت عیسیٰ علیہ السلام کے بارے میں بتائیں؟",
      "a_ur": "حضرت عیسیٰ علیہ السلام اسلام کے پانچوں عظیم انبیائے کرام (اولو العزم) میں سے ہیں۔ اسلام کا کہنا ہے: وہ اللہ کے حکم (کن فیکون) سے بغیر باپ کے مریم رضی اللہ عنہا سے معجزانہ پیدا ہوئے، اور گہوارے میں بول کر اپنی ماں کی بے گناہی ظاہر کی؛ اللہ کے حکم سے مٹی کے پرندے کو اڑایا، اندھوں اور کوڑھیوں کو شفا دی، اور بنی اسرائیل کے لیے انجیل دے کر بھیجے گئے۔ عیسائی عقیدے کے برعکس، اسلام کا کہنا ہے کہ انہیں سولی پر نہ چڑھایا گیا، اللہ نے انہیں اپنی طرف اٹھا لیا؛ آخرزمانے میں وہ نازل ہوں گے، صلیب توڑیں گے، دجال کو مارنگے، اور انصاف کے ساتھ حکومت کریں گے۔ ان کی ماں مریم رضی اللہ عنہا کے نام پر پوری سورت ہے (سورۃ مریم، 19)۔",
      "id": "4b74f8ac6e2923d68acfd47a11f68be2085b01266022b227578b27cbaea721cd"
+    },
+    {
+     "n": 242,
+     "q": "Which companion was converted at the conquest of Makkah?",
+     "a": "Many Quraysh leaders accepted Islam during Fath-e-Makkah in 8 AH: the famous ones are Abu Sufyan ibn Harb, Hakim ibn Hizam, Harith ibn Hisham, Sa'id ibn al-As and Suhail ibn Amr; and the Prophet's uncle Abbas ibn Abdul Muttalib (RA) is also counted in some reports, though other accounts say he had accepted Islam before (around Hudaybiyyah). If the panel means the uncle, answer 'Hazrat Abbas (RA)' - if it means the Quraysh chiefs, name the group.",
+     "q_ur": "فتحِ مکہ پر کون سے صحابی مسلمان ہوئے؟",
+     "a_ur": "فتحِ مکہ (8 ہجری) کے دوران بہت سے قریشی سرداروں نے اسلام قبول کیا: مشہور نام ابو سفیان بن حرب، حکیم بن حزام، حارث بن ہشام، سعید بن آسی اور سہیل بن عمرو؛ اور نبی ﷺ کے چچا عباس بن عبد المطلب رضی اللہ عنہ کو بھی بعض رپورٹس میں شامل کیا جاتا ہے، حالانکہ دیگر نسخوں میں ان کی اسلام حدیبیہ کے قریب پہلے قبول کر چکے تھے۔ اگر پینل کا مطلب چچا ہو تو ’حضرت عباس رضی اللہ عنہ‘ کہیں — قریشی سرداروں کا مطلب ہو تو نام بتائیں۔",
+     "id": "2fae60ee015dedac4584f5e32b3cff8f157439b096ce964c906e64a1af59ee65"
+    },
+    {
+     "n": 243,
+     "q": "Which of the Ashra Mubashara were martyred?",
+     "a": "The Ashra Mubashara (the ten promised Paradise): Abu Bakr, Umar, Uthman, Ali, Talha, Zubayr, Abdur Rahman bin Awf, Sa'd bin Abi Waqqas, Sa'id bin Zayd and Abu Ubaydah ibn al-Jarrah (RA). Of them, five died by being killed: Umar (RA) - by Abu Lu'lu Feroz; Uthman (RA) - in his house during the siege; Ali (RA) - by Ibn Muljam; Talha (RA) and Zubayr (RA) - at the Battle of the Camel (Jamal). Abu Ubaydah (RA) died of plague in Syria, and is called a martyr in some narrations.",
+     "q_ur": "عشرہ مبشرہ میں سے کون شہید ہوئے؟",
+     "a_ur": "عشرہ مبشرہ (جنت کی خوشخبری دیے گئے دس): ابو بکر، عمر، عثمان، علی، طلحہ، زبیر، عبدالرحمن بن عوف، سعد بن ابی وقاص، سعید بن زید اور ابو عبیدہ بن جراح رضی اللہ عنہما۔ ان میں سے پانچ مارے گئے: عمر رضی اللہ عنہ — ابو لؤلؤ فیروز نے؛ عثمان رضی اللہ عنہ — محاصرے کے دوران اپنے گھر میں؛ علی رضی اللہ عنہ — ابن ملجم نے؛ طلحہ اور زبیر رضی اللہ عنہما — جمل میں۔ ابو عبیدہ رضی اللہ عنہ شام میں طاعون سے وفات پائے، اور بعض روایات میں انہیں شہید کہا جاتا ہے۔",
+     "id": "0fabb19638e20755dd022f68ff99be9b7005d65b99ead1ccddce84c8d365798e"
+    },
+    {
+     "n": 244,
+     "q": "Where did Shiaism start?",
+     "a": "Shiaism began as a political-religious movement right after the Prophet's ﷺ death: the 'Shi'at Ali' (the party of Ali) demanded that the caliphate belong to the Ahl al-Bayt and that Ali ibn Abi Talib (RA) was the rightful first successor. Over time that political position became a theological one (the Imamate - twelve infallible imams, the first being Ali RA), institutionalised through the events of Siffin, Karbala (680 CE) and later imams. So it started in Arabia in the first century AH, not abroad.",
+     "q_ur": "شیعیت کہاں سے شروع ہوئی؟",
+     "a_ur": "شیعیت نبی ﷺ کے انتقال کے فوراً بعد ایک سیاسی مذہبی تحریک کے طور پر شروع ہوئی: ’شیعت علی‘ (علی کا گروپ) یہ مانتا تھا کہ خلافت اہلِ بیت کی ہے اور علی بن ابی طالب رضی اللہ عنہ پہلے جانشین ہیں۔ وقت کے ساتھ یہ سیاسی موقف الٰہیاتی بن گیا (امامت — بارہ معصوم امام، پہلا علی رضی اللہ عنہ)، اور صفین، کربلا (680 عیسوی) اور بعد کے اماموں کے واقعات نے اسے تنظیمی شکل دی۔ یعنی یہ عرب میں پہلی صدی ہجری میں شروع ہوئی، کسی بیرونی ملک میں نہیں۔",
+     "id": "4dec747ce2c0f0ddb096f007cee5170fdb3aa70c8dcfdefe21e065078e25052d"
+    },
+    {
+     "n": 245,
+     "q": "In Sunni law three talaqs at once dissolve the marriage; how is talaq valid in Shia law?",
+     "a": "In Shia (Ja'fari) fiqh, pronouncing talaq three times in one sitting does NOT dissolve the marriage - it counts as one revocable talaq. Each talaq must be pronounced separately in a separate tuhr (state of purity), in the presence of two witnesses, and the marriage is annulled only when the third such talaq is issued. After three valid talaqs the couple cannot remarry unless the woman first marries another man and that marriage ends.",
+     "q_ur": "سنی فقہ میں ایک جلسے میں تین طلاقوں سے نکاح توڑ جاتا ہے؛ شیعہ فقہ میں طلاق کیسے جائز ہوتی ہے؟",
+     "a_ur": "شیعہ (جعفری) فقہ میں ایک جلسے میں تین بار طلاق کہنے سے نکاح نہیں ٹوٹتا — وہ ایک رجعی طلاق کی طرح شمار ہوتی ہے۔ ہر طلاق الگ حالتِ طہارت (طہر) میں، دو گواہوں کی موجودگی میں، الگ سے جائز ہونی چاہیے، اور صرف تیسری ایسی طلاق پر نکاح ختم ہوتا ہے۔ تین جائز طلاقوں کے بعد جوڑا دوبارہ نکاح نہیں کر سکتا جب تک عورت دوسرے شوہر سے نکاح نہ کرے اور وہ نکاح ختم نہ ہو جائے۔",
+     "id": "0bea309f76ed859677602206a5937ccd13fef6d41974dabb2df29cd6628bd6d9"
     }
    ]
   },
@@ -4312,6 +4344,70 @@
      "q_ur": "سکوت دھکا کیا تھا؟",
      "a_ur": "یہ جملہ زیادہ‌تر اُن SSG کمانڈوز کے خاموش داخل ہونے/گھات کی طرف اشارہ کرتا ہے تاکہ اندر موجود حملہ آوروں کو بغیر خبر پکڑا جا سکے، اور اُن استانیوں کی طرف جنہوں نے بچوں کو مکمل خاموش (سکوت) رکھنے کی تاکید کی تاکہ وہ نہ پائے جا سکیں۔ آپریشن کی رپورٹس میں بتایا گیا ہے کہ جب خودکش بمبار الگ ہو گئے تو کمانڈوز نے شور والی فائر فائٹ کے بجائے خاموش ہرکیٹ کیں۔ تصدیق کر لیں کہ پینل کا مطلب کون سا تھا۔",
      "id": "ea06d9241eb2f387e7947dada4b9dd32242813116b6916177a79aa345a5ae9da"
+    },
+    {
+     "n": 271,
+     "q": "What is Central Punjab and what is its importance?",
+     "a": "Central Punjab is the heartland of the province on the alluvial plains between the Ravi, Chenab and Jhelum - roughly Lahore, Gujranwala, Sheikhupura, Faisalabad, Chiniot, Jhang, Toba Tek Singh, Sargodha, Khushab, Hafizabad, Mandi Bahauddin, Gujrat, Sahiwal and Pakpattan (the Rachna doab and the Sandal bar). Its importance: the richest agriculture (wheat, rice, sugarcane, cotton, citrus), the largest share of Punjab's population and industry, the biggest cities, the biggest revenue contribution, and the corridor of CPEC's main roads and the Orange Line - so Central Punjab drives the province's economy and politics.",
+     "q_ur": "مرکزی پنجاب کیا ہے اور اس کی اہمیت کیا ہے؟",
+     "a_ur": "مرکزی پنجاب راوی، چناب اور جہلم کے درمیان ہموار میدانی علاقوں پر صوبے کا مرکز ہے — تقریباً لاہور، گوجرانوالہ، شیخوپورہ، فیصل آباد، چنیوٹ، جھنگ، ٹوبہ ٹیک سنگھ، سرگودھا، خوشاب، حافظ گڑھ، منڈی بہاءالدین، گجرات، ساہیوال اور پاکپتن (رچنا دوآب اور ساندل بار)۔ اہمیت: سب سے فائدہ مند زراعت (گندم، چاول، گنا، کپاس، مالٹا)، پنجاب کی آبادی اور صنعت کا سب سے بڑا حصہ، بڑے شہر، سب سے زیادہ محصول، اور CPEC کے بڑی سڑکوں اور اورنج لائن کی شاہراہ — اس لیے مرکزی پنجاب صوبے کی معیشت اور سیاست کو چلاتا ہے۔",
+     "id": "e6ab8ae886123740f8207f55a7588d2a04f04bc94527244e3da7fcb374a5b3cd"
+    },
+    {
+     "n": 272,
+     "q": "What is the importance of Punjab?",
+     "a": "Punjab is Pakistan's most populous province (~52.9% of the population in Census 2023) and its food basket; it contributes the largest share of agriculture, industry, GDP and federal tax; it has the largest cities (Lahore, Faisalabad, Rawalpindi, Multan) and the educational institutions profile; it contains the main CPEC routes, the biggest share of seats in the National Assembly and the political centre of Pakistan; and its five rivers gave it the name 'land of five waters'.",
+     "q_ur": "پنجاب کی اہمیت کیا ہے؟",
+     "a_ur": "پنجاب پاکستان کا سب سے زیادہ آبادی والا صوبہ (مردم شماری 2023 میں ~52.9 فیصد) اور ملک کا فوفال کی ٹوکری ہے؛ زراعت، صنعت، جی ڈی پی اور وفاقی ٹیکس کا سب سے بڑا حصہ اس کا ہے؛ اس میں سب سے بڑے شہر (لاہور، فیصل آباد، راولپنڈی، ملتان) اور تعلیمی ادارے ہیں؛ اس پر CPEC کے بڑی راستے، قومی اسمبلی میں نشستوں کا سب سے بڑا حصہ اور پاکستان کی سیاسی مرکز ہے؛ اور اسی کے پاس دریاؤں نے اسے ’پنج آب‘ کا نام دیا۔",
+     "id": "abef97a19fcf9beb35de02f90601cabaa9b99c562316c5fe41232161aa36f8f1"
+    },
+    {
+     "n": 273,
+     "q": "Where does Punjab get its gas from?",
+     "a": "Punjab's gas comes mainly from Balochistan's Sui gas field through the Sui Southern Gas pipeline network, and from Sindh's fields (Kandhkot, Bhit, Qadirpur, Khipro, Zamzama) carried by pipelines to Punjab; some comes from local fields and RLNG (regasified LNG at ports, e.g. at Engro Elengy). Punjab gets no gas from within itself on that scale - it depends on Sui and Sindh.",
+     "q_ur": "پنجاب کو گیس کہاں سے ملتی ہے؟",
+     "a_ur": "پنجاب کو گیس زیادہ تر بلوچستان کے سئی گیس فیلڈ سے سئی سادرن گیس پائپ لائن نیٹ ورک کے ذریعے ملتی ہے، اور سندھ کے فیلڈز (کندھ کوچان، بھت، قادرپور، خپرو، زمزما) سے پائپ لائنوں کے ذریعے؛ کچھ RLNG (بندرگاہوں پر ری گیس شدہ LNG) سے آتی ہے۔ پنجاب اپنے اندر اس پیمانے پر گیس نہیں رکھتا — سئی اور سندھ پر منحصر ہے۔",
+     "id": "84514dd5a5fdb17d6fd20cf4eed5ccea97b6558b2fa721e2d3cb3169a53b84bd"
+    },
+    {
+     "n": 274,
+     "q": "Where does Punjab get its electricity from?",
+     "a": "Punjab gets electricity from the national WAPDA grid: mostly thermal plants mostly on imported fuel/RLNG and gas (Sahiwal coal, Husn Siddiqi and many IPPs), plus the big hydel stations at Tarbela and Ghazi-Barotha, the Chashma Nuclear Power Plant and the Mangla reservoir AJK, with solar parks and net metering now adding to it. Punjab produces a lot of its own thermal power but depends on WAPDA hydel and on imported fuel.",
+     "q_ur": "پنجاب کو بجلی کہاں سے ملتی ہے؟",
+     "a_ur": "پنجاب کو بجلی قومی WAPDA گرڈ سے ملتی ہے: زیادہ تر درحرارت پلانٹس (imported fuel/RLNG اور گیس پر)، ساہیوال کوئلے، Husn Siddiqi اور متعدد IPPs، بڑی ہائیڈل اسٹیشنز ترابیلا اور غازی برودھا، چشمہ نیوکلر پاور پلانٹ، اور منگلا ذخیرہ AJK؛ اب سولر پارکس اور نیٹ میٹرنگ بھی اضافہ کر رہے ہیں۔ پنجاب خود کافی درحرارت بجلی بناتا ہے مگر WAPDA ہائیڈل اور امپورٹڈ ایندھن پر منحصر ہے۔",
+     "id": "ad9464eb2f6bc920578f55560c12ebbe20ffb89a44317e87c45ace01affd1088"
+    },
+    {
+     "n": 275,
+     "q": "Where does Punjab get its water from?",
+     "a": "Under the Indus Waters Treaty (1960) the western rivers - Indus, Jhelum and Chenab - are allocated to Pakistan and the eastern rivers (Ravi, Beas, Sutlej) to India; Pakistan therefore built dams/reservoirs (Tarbela, Mangla) and barrages and canals (Trimmu-Sidhnai, Balloki-Sulaimanki, Taunsa-Panjnad) to take that water into Punjab. Most of Punjab's irrigation surface water comes from the Jhelum, Chenab, Ravi and Sutlej; groundwater (tubewells) supplies a large share for drinking and canal-short areas.",
+     "q_ur": "پنجاب کو پانی کہاں سے ملتا ہے؟",
+     "a_ur": "انڈس واٹرز معاہدہ (1960) کے تحت مغربی دريا (سندھ، جہلم، چناب) پاکستان کو اور مشرقی دريا (راوی، بیاس، ستلج) بھارت کو دی گئیں؛ پاکستان نے اس لیے ڈیم/ذخائر (ترابیلا، منگلا)، بیراج اور کنال (ترمم سدھنائی، بلوکی سلیمانکی، تونسہ پنجناد) بنائے تاکہ یہ پانی پنجاب میں جائے۔ پنجاب کی زیادہ تر نہری آبادی جہلم، چناب، راوی اور ستلج سے آتی ہے؛ زمینی پانی (ٹیوب ویل) پینے اور کنال سے محروم علاقوں میں بڑا حصہ پورا کرتا ہے۔",
+     "id": "7dbc5ebc5c930204a1615480e7d4fa6d8a8db459943f0ddec5363a5180794114"
+    },
+    {
+     "n": 276,
+     "q": "When did India enter/attack East Pakistan?",
+     "a": "India's armed intervention in East Pakistan began on the night of 21/22 November 1971 (some accounts say 23 November 1971), when Indian regular forces crossed the eastern border after months of covert support to the Mukti Bahini; the full-scale war started on 3 December 1971 when Pakistan attacked Indian airfields, and ended on 16 December 1971 with Dhaka's surrender.",
+     "q_ur": "بھارت نے مشرقی پاکستان میں اپنی فوج کب اتار دی؟",
+     "a_ur": "بھارت کا مسلح مداخلت مشرقی پاکستان میں 21/22 نومبر 1971 کی رات (کچھ نسخوں میں 23 نومبر 1971) شروع ہوا، جب بھارتی ریگولر فورسز نے مشرقی سرحد عبور کی — مکتی بہینی کو ماہوں تک خفیہ مدد کے بعد؛ مکمل پیمانے پر جنگ 3 دسمبر 1971 کو شروع ہوئی جب پاکستان نے بھارتی ہوائی اڈوں پر حملہ کیا، اور 16 دسمبر 1971 کو ڈھاکہ کے استسلام پر ختم۔",
+     "id": "d30e634d9a651a72680f4483116b853796187d82161db4091dd87e9964efbd56"
+    },
+    {
+     "n": 277,
+     "q": "How many people were taken prisoner in 1971 and where are the documents kept?",
+     "a": "About 93,000 Pakistani troops (including some 195 officers, of whom a number of generals) surrendered and were taken as POWs - the largest POW group since World War II - held in Indian POW camps (in India's Uttar Pradesh, Rajasthan and Bengal camps). They were gradually released as per the Simla Agreement (transfers 1973-1975, the last under Zia). For the documents: the signed Instrument of Surrender is kept with the Indian Army's Eastern Command records; Bangladesh keeps copies; Pakistan's internal account is the Hamoodur Rahman Commission report, which stayed classified for decades and was released in December 2000 in only a few copies.",
+     "q_ur": "1971 میں کتنے لوگ قید بنائے گئے اور دستاویزات کہاں رکھی ہیں؟",
+     "a_ur": "تقریباً 93,000 پاکستانی فوجی (جن میں تقریباً 195 افسران، جن میں چند جنرلز) نے ہتھیار ڈالے اور قید بنائے — WW2 کے بعد سب سے بڑا POW گروپ — بھارت کے POW کیمپوں میں (اتر پردیش، راجستھان اور بنگال کے کیمپوں) رکھے گئے۔ سملا معاہدہ کے مطابق تدریجاً رہا ہو ئے (1973-1975، آخری قیدی ضیاء دور میں)۔ دستاویزات: دستخط شدہ Instrument of Surrender بھارتی فوج کے ایسٹرن کمانڈ ریکارڈز میں رکھا ہے؛ بنگلہ دیش کے پاس نقول ہیں؛ پاکستان کا اندرونی حساب Hamoodur Rahman کمیشن رپورٹ، جو دہائیوں تک خفیہ رہی اور دسمبر 2000 میں صرف چند نقلوں میں جاری ہوئی۔",
+     "id": "d3ecd551e180042f0f052488263b915558d64303e1081dbd5a4cf691884c6b1a"
+    },
+    {
+     "n": 278,
+     "q": "What is the distance of the South China Sea route via Singapore, and from Gwadar?",
+     "a": "Oil from the Gulf to China's east coast via the Indian Ocean, Malacca Strait and South China Sea is about 12,000-16,000 km by sea (roughly 16,000 km to Shanghai depending on ports), taking 25-45 days - the 'long route' China wants to shorten. Via Gwadar and CPEC to Xinjiang/Kashgar the land-and-pipeline route is only about 2,500-3,000 km (roughly 10 days by land/pipeline). So Gwadar cuts the journey by roughly two-thirds.",
+     "q_ur": "سنگاپور کے ذریعے جنوبی چین سمندر کا راستہ کتنا لمبا ہے، اور گوادر سے؟",
+     "a_ur": "خلیج سے چین کے مشرقی ساحل تک بھارتی سمندر، ملائکا تنگ ندی اور جنوبی چین سمندر کے راستے سمندر میں تقریباً 12,000-16,000 کلومیٹر (شنگھائی تک ~16,000)، 25-45 دن — یہی ’لمبا راستہ‘ ہے جسے چین مختصر کرنا چاہتا ہے۔ گوادر اور CPEC کے ذریعے شینزیانگ/کشگر تک برائی اور پائپ لائن راستہ صرف تقریباً 2,500-3,000 کلومیٹر (تقریباً 10 دن)۔ یعنی گوادر سفر کو تقریباً دو تہائی کم کر دیتا ہے۔",
+     "id": "c5e45185fe51b1569a5aeeff73ea4c651b91f93437384f43fdc552d788b2ced2"
     }
    ]
   },
@@ -8562,6 +8658,30 @@
      "q_ur": "ڈیٹا ڈویژن کیا ہوتی ہے؟",
      "a_ur": "ڈیٹا ڈویژن کا مطلب ڈیٹا کو چھوٹے حصوں میں بانٹنا ہے تاکہ محفوظ، پروسیس یا بھیجا جا سکے: نیٹ ورکس میں ڈیٹا پیکٹوں میں تقسیم؛ ڈسک پر سیکٹر/بلاکس؛ ڈیٹابیس میں ریکارڈ اور فیلڈز؛ ایکسل میں خلیے کے ڈیٹا کو کالموں میں بانٹنا؛ اور شماریات میں ڈیٹا کو اقسام میں تقسیم۔ (اگر پینل کا مطلب کوئی مخصوص اصطلاح تھا تو پوچھ لیں — packetisation، partitioning یا classification؟)",
      "id": "d3d87961ff4349ac6a6242979a7cda3540475fe15daa9ca111b20004132ba572"
+    },
+    {
+     "n": 418,
+     "q": "What is booting?",
+     "a": "Booting is the process of starting a computer: the user powers on the PC, BIOS/UEFI runs the POST (power-on self-test of hardware), finds a boot device, loads the OS kernel from the disk into RAM, starts system files and services, and finally shows the login/desktop. Cold boot = starting from a switched-off machine; warm boot = restarting without cutting power (skips the power test). 'Boot' comes from pulling yourself up by your bootstraps.",
+     "q_ur": "بوٹنگ کیا ہے؟",
+     "a_ur": "بوٹنگ کمپیوٹر شروع کرنے کا عمل ہے: صارف پاور کرتا ہے، BIOS/UEFI POST (ہارڈ ویئر کا پاور آن سیلف ٹیسٹ) چلاتا ہے، بوٹ ڈیوائس ڈھونڈتا ہے، OS کرنل ڈسک سے RAM میں لوڈ کرتا ہے، سسٹم فائلز اور سروسز شروع کرتا ہے، اور آخر میں لاگ اِن/ڈیسک ٹاپ دکھاتا ہے۔ کولڈ بوٹ = بند مشین سے شروع؛ وارم بوٹ = بجلی نہ کاٹ کر ری اسٹارٹ (پاور ٹیسٹ نظرانداز)۔ ’Boot‘ لفظ bootstraps (جوتا کھینچ کر اٹھنا) سے نکلا ہے۔",
+     "id": "9933144e72b390e698eab61a002da57d627ba755eb05777dadf2649e71511b92"
+    },
+    {
+     "n": 419,
+     "q": "What is social engineering in cyber security?",
+     "a": "Social engineering is manipulating people (not machines) into leaking information or giving access: phishing emails/fake sites, vishing (phone pretexting), pretexting, baiting (infected USB drives), tailgating (following someone into a restricted area), and impersonating tech support or the boss. It works because it targets human trust and urgency, so the defence is verification (call back on a known number), never sharing OTPs, and awareness training.",
+     "q_ur": "سائبر سیکیورٹی میں سوشل انجینئرنگ کیا ہے؟",
+     "a_ur": "سوشل انجینئرنگ مطلب مشینوں کے بجائے لوگوں کو داؤ پر اڑانا تاکہ معلومات یا رسائی مل جائے: فشنگ ای میل/جعلی سائٹس، وِشنگ (فون پر کہانی)، پرٹیکسٹنگ، بیئٹنگ (مصور USB)، ٹیل گیٹنگ (کسی کو پیچھے لگا کر محدود جگہ میں داخل ہونا)، اور ٹیک سپورٹ یا اپنے باس کا روپ دھار کر۔ یہ انسان کے اعتماد اور جلد بازی کا فائدہ اٹھاتا ہے، اس لیے دفاع تصدیق (جانے پہچانے نمبر پر واپس کال)، OTP کبھی نہ دینا، اور آگاہی ٹریننگ ہے۔",
+     "id": "57de8a4002f68d7615a3bdd0864ec044a72d0abcdf0c329fd28418f159c794b2"
+    },
+    {
+     "n": 420,
+     "q": "What security applications are there?",
+     "a": "Antivirus/antimalware (Windows Defender, ESET, Kaspersky), a firewall (Windows Firewall, network firewall), authenticator apps for 2FA (Google/Microsoft Authenticator), password managers (Bitwarden), VPNs, encryption tools (BitLocker, VeraCrypt, GPG), and anti-phishing/browser protections (uBlock, Safe Browsing). On the network side there are IDS/IPS and SIEM tools for monitoring.",
+     "q_ur": "سیکیورٹی ایپلیکیشنز کون سی ہیں؟",
+     "a_ur": "اینٹی وائرس/اینٹی میلویئر (Windows Defender، ESET، Kaspersky)، فائر وال (Windows Firewall، نیٹ ورک فائر وال)، 2FA کے لیے Authenticator ایپس (گوگل/مائیکروسافٹ Authenticator)، پاس ورڈ مینیجر (Bitwarden)، VPN، انکرپشن ٹولز (BitLocker، VeraCrypt، GPG)، اور اینٹی فشنگ/براؤزر پروٹیکشن (uBlock، سیف)۔ نیٹ ورک سائیڈ پر IDS/IPS اور نگرانی کے لیے SIEM ٹولز ہوتے ہیں۔",
+     "id": "78a84c96d6d011b1591308bd67fb486ec36a4b02d0a73abfe14ae8656345d93d"
     }
    ]
   },
@@ -11204,6 +11324,14 @@
      "q_ur": "سائنس کیا ہے — تعریف اور لفظی معنیٰ؟",
      "a_ur": "سائنس (اردو: علم؛ لاطینی scientia = علم) قدرتی اور سماجی دنیا کا منظم مطالعہ ہے مشاہدے، تجربے، پیمائش اور استدلال کے ذریعے، جس کے نتائج جانچے اور درست کیے جا سکتے ہیں۔ اس کا مطلب دونوں ہیں: ثابت شدہ علم کا مجموعہ (طبیعیات، حیاتیات) اور اس تک پہنچنے کا طریقہ (قیاس، تجربہ، ثبوت، اشاعت، review)۔",
      "id": "34eb6423a901011f4f0dc7bdf924762d2ddc3a6b86aaeccda2421d4d5b6d867f"
+    },
+    {
+     "n": 216,
+     "q": "What is the full form of UCP?",
+     "a": "In Pakistan's education context, UCP = University of Central Punjab, a private university in Lahore (established 2002) with engineering, computing, business, pharmacy and media schools. (If the panel means the UCP at a different campus, confirm first - the answer above is the standard one.)",
+     "q_ur": "UCP کا پورا نام کیا ہے؟",
+     "a_ur": "پاکستان کے تعلیمی سیاق میں UCP = University of Central Punjab، لاہور کا ایک پرائیویٹ یونیورسٹی (2002 میں قائم) جس میں انجینئرنگ، کمپیوٹنگ، بزنس، فارمیسی اور میڈیا کے سکولز ہیں۔ (اگر پینل کا مطلب کسی اور کیمپس کا ہے تو پیدl تصدیق کریں — یہ معیاری جواب ہے)۔",
+     "id": "29f9e421c99a17a63c603ffcf9a78a5be27b11d3e4000a23613c0455117b682f"
     }
    ]
   },
