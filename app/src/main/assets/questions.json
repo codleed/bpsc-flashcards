@@ -8682,6 +8682,46 @@
      "q_ur": "سیکیورٹی ایپلیکیشنز کون سی ہیں؟",
      "a_ur": "اینٹی وائرس/اینٹی میلویئر (Windows Defender، ESET، Kaspersky)، فائر وال (Windows Firewall، نیٹ ورک فائر وال)، 2FA کے لیے Authenticator ایپس (گوگل/مائیکروسافٹ Authenticator)، پاس ورڈ مینیجر (Bitwarden)، VPN، انکرپشن ٹولز (BitLocker، VeraCrypt، GPG)، اور اینٹی فشنگ/براؤزر پروٹیکشن (uBlock، سیف)۔ نیٹ ورک سائیڈ پر IDS/IPS اور نگرانی کے لیے SIEM ٹولز ہوتے ہیں۔",
      "id": "78a84c96d6d011b1591308bd67fb486ec36a4b02d0a73abfe14ae8656345d93d"
+    },
+    {
+     "n": 421,
+     "q": "What is a hackathon?",
+     "a": "A hackathon is a time-boxed event (usually 24-72 hours) where programmers, designers and domain experts work in teams to build a working software prototype for a given problem - 'hack' meaning to build quickly and 'marathon' meaning it runs long. Teams pitch demos at the end and judges award prizes. Students learn teamwork, deadlines, version control (Git) and pitching; companies use them to scout talent and build rapid prototypes for social good.",
+     "q_ur": "ہیکا تھون کیا ہے؟",
+     "a_ur": "ہیکا تھون ایک مقررہ وقت کا پروگرامنگ میلہ (عام طور پر 24-72 گھنٹے) ہے جس میں پروگرامرز، ڈیزائنرز اور شعبے کے ماہر ٹیموں میں مل کر دیے گئے مسئلے کا کام کرنے والا سافٹ ویئر نمونہ بناتے ہیں — 'hack' کا مطلب تیزی سے بنانا اور 'marathon' کا مطلب لمبا چلنا۔ آخر میں ٹیمیں اپنی ڈیمو پیش کرتی ہیں اور ججز انعام دیتے ہیں۔ طلبہ ٹیم ورک، ڈیڈ لائن، Git اور پچ کرنا سیکھتے ہیں؛ کمپنیاں اسے قابلیت تلاش کرنے اور سماعی فائدے کے لیے نمونے بنانے کے لیے استعمال کرتی ہیں۔",
+     "id": "4eb577e1c6440ae504c66916219a415edb763bcb1d7922882d78cceef15a1957"
+    },
+    {
+     "n": 422,
+     "q": "What is the full form of IEEE and what is it?",
+     "a": "IEEE = Institute of Electrical and Electronics Engineers (formed in 1963 from the IRE and AIEE). It is the world's largest technical professional organisation: it publishes most of the world's electrical engineering and computer science literature, and above all it sets the standards that make technology interoperable - Wi-Fi is IEEE 802.11, Ethernet is 802.3, Bluetooth is 802.15. Student chapters and IEEE membership give access to journals, conferences, workshops and networking.",
+     "q_ur": "IEEE کا پورا نام کیا ہے اور وہ کیا ہے؟",
+     "a_ur": "IEEE = Institute of Electrical and Electronics Engineers (1963 میں IRE اور AIEE کے ضم میں قائم)۔ یہ دنیا کا سب سے بڑا تکنیکی پیشہ ور ادارہ ہے: یہ دنیا کی زیادہ تر الیکٹریکل انجینئرنگ اور کمپیوٹر سائنس کی ادب شائع کرتا ہے، اور سب سے اہم بات یہ ہے کہ یہ وہ معیار طے کرتا ہے جس سے ٹیکنالوجی باہم کام کرتی ہے — وائی فائے IEEE 802.11، ایتھرنیٹ 802.3، بلیو ٹوتھ 802.15۔ طلبہ چیپٹرز اور IEEE ممبرشپ جرنلز، کانفرنسز، ورکشاپس اور نیٹ ورکنگ دیتی ہے۔",
+     "id": "c677d2a9d21f99ec0a8dbb763c37ac0d6d7d84c8735c86ae1b28050e8c27bc3a"
+    },
+    {
+     "n": 423,
+     "q": "What are the units of data storage?",
+     "a": "From smallest to largest: bit (0 or 1) - nibble (4 bits) - byte (8 bits, one character) - kilobyte KB - megabyte MB - gigabyte GB - terabyte TB - petabyte PB - exabyte EB - zettabyte ZB - yottabyte YB, each 1024 times the one before. Practical anchors: a page of text is about 2 KB, an MP3 song about 5 MB, a movie about 1-4 GB, a full hard disk 1 TB, and the world's data is measured in zettabytes.",
+     "q_ur": "ڈیٹا اسٹوریج کے یونٹس کیا ہیں؟",
+     "a_ur": "چھوٹے سے بڑے: bit (0 یا 1) — nibble (4 bits) — byte (8 bits، ایک حرف) — kilobyte KB — megabyte MB — gigabyte GB — terabyte TB — petabyte PB — exabyte EB — zettabyte ZB — yottabyte YB، ہر ایک پچھلے سے تقریباً 1024 گنا۔ عملی مثالیں: متن کا ایک صفحہ تقریباً 2 KB، MP3 گیت تقریباً 5 MB، فلم تقریباً 1-4 GB، پوری ہارڈ ڈسک 1 TB، اور دنیا کا ڈیٹا zettabytes میں ناپا جاتا ہے۔",
+     "id": "9ff01df70961c55104ea894d11609d2ec773baa9fda921616041fb5716cbe1a3"
+    },
+    {
+     "n": 424,
+     "q": "What events (historical and recent) are related to IT?",
+     "a": "A short timeline that satisfies the panel: 1946 - ENIAC, the first electronic general-purpose computer; 1969 - ARPANET sent its first message (the birth of the internet); 1971 - the Intel 4004, the first commercial microprocessor; 1981 - the IBM PC; 1983 - TCP/IP became the standard; 1989-91 - Tim Berners-Lee proposed the WWW at CERN and the first website went live; 1998 - Google was founded; 2007 - the iPhone made smartphones mainstream; 2012 - deep learning won ImageNet; 2016 - AlphaGo beat Lee Sedol; 2022 - ChatGPT made generative AI mainstream; recent (Dec 2026) - AI in every grade of jobs, 5G/6G research, quantum computing milestones, and data-protection laws being passed.",
+     "q_ur": "آئی ٹی سے متعلق تاریخی اور حالیہ واقعات کیا ہیں؟",
+     "a_ur": "پینل کو سنانے کے لیے مختصر تاریخ: 1946 — ENIAC، پہلا الیکٹرانک جنرل پرپس کمپیوٹر؛ 1969 — ARPANET کا پہلا پیغام (انٹرنیٹ کی پیدائش)؛ 1971 — انٹل 4004، پہلا تجارتی مائیکروپروسیسر؛ 1981 — آئی بی ایم پی سی؛ 1983 — TCP/IP معیار بن گیا؛ 1989-91 — ٹم برنرس لی نے CERN پر WWW تجویز کیا اور پہلی ویب سائٹ چلی؛ 1998 — گوگل کی بنیاد؛ 2007 — آئٹفون؛ 2012 — ڈیپ لرننگ نے Imagenet جیتا؛ 2016 — الفاگو نے لی سیڈول کو ہرایا؛ 2022 — چیٹ جی پی ٹی نے جنریٹو AI عام کیا؛ حالیہ (دسمبر 2026) — AI ہر جگہ، 5G/6G تحقیق، کوانٹم کمپیوٹنگ کے سنگ میل، اور ڈیٹا پروٹیکشن قوانین۔",
+     "id": "cbc412f2c0b68dac1f44db40fd714a3ffdd760a2801b9478380c96fb69c5ca83"
+    },
+    {
+     "n": 425,
+     "q": "How can you conduct exams using technology?",
+     "a": "Options suitable for a school: paper tests scanned and marks typed into a spreadsheet; computer-based tests in Moodle/LMS (quizzes, shuffling, auto-marking); Google Forms or Microsoft Forms for online quizzes; offline exam apps on lab PCs that sync later; OMR sheets marked with a scanner; and for high-stakes exams, online proctoring plus ID checks. Balochistan reality: run the exam on the lab PCs over the LAN (no internet), keep a backup of the results on a USB, and allow a paper re-sit for students who miss the lab slot.",
+     "q_ur": "ٹیکنالوجی کے ذریعے امتحان کیسے ہوں؟",
+     "a_ur": "سکول کے لیے مناسب طریقے: کاغذ کے ٹیسٹ سکین کر کے نمبر اسپریڈ شیٹ میں ڈالنا؛ Moodle/LMS میں کمپیوٹر بیسڈ ٹیسٹ (کوئز، سوال بدلنا، خودکار نمبرشکاری)؛ گوگل فارم یا مائیکروسافٹ فارم آن لائن کوئز؛ لیب PCز پر آف لائن امتحان ایپ بعد میں سینک؛ OMR شیٹس سکینر سے نمبرشکاری؛ اور اہم ٹیسٹ کے لیے آن لائن پراکٹرنگ اور شناختی جانچ۔ بلوچستان کی حقیقت: امتحان لیب PCز پر LAN پر چلائیں (بغیر انٹرنیٹ)، نتائج USB پر بیک اپ رکھیں، اور لیب نہ مل سکنے والے طلبے کے لیے کاغذ کا دوبارہ امکان دیں۔",
+     "id": "0345f1a3e6a6f10c49b171703e44cc7884502441d0135cd8b82b43810b97d58a"
     }
    ]
   },
@@ -9663,6 +9703,22 @@
      "q_ur": " سیکنڈری سطح کے طلبہ کو آئی ٹی کیسے پڑھائیں - اور اگر آپ سیکنڈری کا طالب علم ہوتے تو باقیوں سے مختلف کیسے سیکھتے؟ ",
      "a_ur": " سیکنڈری: عملی رکھیں - ایک سیشن لیب میں، اردو زبان، ٹائپنگ سے پہلے وائٹ بورڈ فلو چارٹ، ایسے پراجیکٹ جو طلبہ دکھا سکیں (ورڈ میں پوسٹر، ایکسل میں کیلکولیٹر، پہلا اسکریچ/پائتھون پروگرام)، جاری تشخیص، اور ایک اوسط طالب علم کو مضبوط کے ساتھ جوڑیں۔ ایک طالب علم کی حیثیت سے میں پڑھنے سے زیادہ مشق کرتے ہوئے سیکھتا: لیب میں استاد کے ساتھ کمپیوٹر پر عمل کر تا، ایک چھوٹی نوٹ بک مراحل کی، ہر باب میں ایک چھوٹا پرواجیکٹ، اور بے جھجک سوال پوچھتا - صرف امتحان کے لیے تعریفیں حفظ نہ کرتا۔ ",
      "id": "6b4dac538279ecaf2263fdb2b906147ec6e315c8a292f947d5d88372647c85b3"
+    },
+    {
+     "n": 129,
+     "q": "How would you use an LMS in a village with no network?",
+     "a": "Use the LMS in offline/export mode: keep the LMS on one school computer that acts as the local server (Moodle runs on a LAN or even one PC), have students submit work by USB or through the shared computer, keep lessons and quizzes downloaded as offline content, and use a low-bandwidth mode (text and images, not video) where network exists. Use solar charging for devices, install a small local network, share one device among groups of students, and sync whenever the school can connect - records merge automatically when online.",
+     "q_ur": "گاؤں جیسے بغیر نیٹ ورک کے علاقے میں LMS کا استعمال کیسے کریں؟",
+     "a_ur": "LMS کو آف لائن/ایکسپورٹ موڈ میں چلائیں: ایک سکول کمپیوٹر پر LMS کو لوکل سرور بنا دیں (Moodle LAN یا ایک PC پر چلتا ہے)، طلبہ USB یا شیئر کمپیوٹر سے کام جمع کریں، اسباق اور کوئز آف لائن ڈاؤن لوڈ رکھیں، اور جہاں نیٹ ورک ہو وہاں کم بینتھ موڈ (تصویر اور متن، ویڈیو نہیں) استعمال کریں۔ ڈیوائسز سولر چارجنگ سے چلائیں، چھوٹا لوکل نیٹ ورک لگائیں، ایک ڈیوائس طلبہ کے گروپس میں بانٹیں، اور جب بھی سکول انٹرنیٹ سے جڑ سکے سینک کریں — ریکارڈ آن لائن ہوتے ہی خود ضم ہو جاتے ہیں۔",
+     "id": "c71fdce94a2da22d8e8b002da2a139db1ec4cc29781937533785ce6fd94e2620"
+    },
+    {
+     "n": 130,
+     "q": "How can you create a study environment in class without using IT devices?",
+     "a": "Group work and discussion, question-answer with small whiteboards or chart paper, project and demonstration learning, peer teaching (strong students teach weak ones), brain-storming, story-based and activity-based lessons, a small reading corner with books and newspapers, discipline and a clean/pleasant class, and treating students with respect so they want to come to school. Learning needs engagement, not devices.",
+     "q_ur": "آئی ٹی ڈیوائسز کے بغیر کلاس میں پڑھائی کا ماحول کیسے بنائیں؟",
+     "a_ur": "گروپ ورک اور بحث، چھوٹے وائٹ بورڈز یا چارٹ پیپر پر سوال جواب، پراجیکٹ اور مظاہرہ سے سیکھنا، ہم عمر سیکھنا (مضبوط طلبہ کمزوروں کو پڑھائیں)، برین سٹارمنگ، کہانی اور سرگرمی پر مبنی اسباق، کتاب و اخبار کا چھوٹا ریڈنگ کونا، صف کی صفائی و انتظام، اور طلبہ کے ساتھ عزت کا سلوک تاکہ وہ سکول آنا چاہیں۔ سیکھنے کے لیے دلچسپی چاہیے، ڈیوائس نہیں۔",
+     "id": "ef9a9a46a1b99177f38c1c66f87cb781fe2b36c328edd9dfadc987056fe4050e"
     }
    ]
   },
