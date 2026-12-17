@@ -4464,6 +4464,14 @@
      "q_ur": "پاکستان کے کون سے دو وزیراعظم سندھ سے تھے؟",
      "a_ur": "عام طور پر دو جن کا ذکر ہوتا ہے وہ ذوالفقار علی بھٹو (1928 کی پیدائش لاڑکانہ، سندھ؛ وزیراعظم 1973-77) اور محمد خان جنیجو (پیدائش میرپورخاص، سندھ؛ وزیراعظم 1985-88)۔ یاد رکھیں کہ بینظیر بھٹو کا پیدائش کراچی (سندھ) میں ہوا، اس لیے پینل کا مطلب بھٹو اور بینظیر بھی ہو سکتا ہے — دونوں نام اور مدت کے ساتھ بتائیں اور کہیں کہ آپ کا مطلب کون سا ہے۔",
      "id": "14cda4292b5ff8d1ba1e2291cee7fbdef1c696ccf133c4ea19a0c9f776fbd645"
+    },
+    {
+     "n": 285,
+     "q": "How many people died in the Chagai incident, and how many foreigners?",
+     "a": "Officially there were no deaths at the test site: the six underground tests (five at Ras Koh on 28 May 1998 and one at Kharan on 30 May 1998) were conducted in desert with only a handful of nomad families nearby, whom the government says were moved. But local and Pakistani research claims about 4,000 people were affected in the area, and residents later reported cancer, skin and respiratory illness and birth defects - the government says these have no confirmed radiological link. No foreign nationals died in the tests, so if the panel asks about 'foreigners who died', note that the tests involved no foreign casualties and ask what incident they mean. (If they mean a plane crash or hijacking that year, that is a different event.)",
+     "q_ur": "چاغی واقعے میں کتنے لوگ مرے، اور اجنبی کتنے؟",
+     "a_ur": "سرکاری طور پر ٹیسٹ سائٹ پر کسی کی ہلاکت نہیں ہوئی: چھ زیر زمین ٹیسٹ (پانچ 28 مئی 1998 کو راس کوچ پر اور ایک 30 مئی 1998 کو خاران) رگڑ تھے، جہاں چند خانہ بدوش خاندان تھے جنہیں حکومت کے مطابق ہٹا دیا گیا۔ مگر مقامی اور پاکستانی تحقیقی دعووں کے مطابق علاقے میں تقریباً 4,000 لوگ متاثر ہوئے، اور بعد میں رہائشیوں نے کینسر، جلد اور سانس کی بیماریاں اور پیدائشی نقائص بتائے — حکومت کا کہنا ہے کہ ان کا کوئی تصدیق شدہ شعاعی رابطہ نہیں۔ ٹیسٹوں میں کسی غیر ملکی شہری کی ہلاکت نہیں ہوئی، اس لیے اگر پینل ’اجنبیوں کے مرنے‘ کا پوچھے تو کہیں کہ ان ٹیسٹوں میں غیر ملکی شہری نہیں مرے اور پوچھیں کہ ان کی مراد کون سا واقعہ ہے۔ (اگر مراد اُس سال کا طیارہ حادثہ یا اغوا ہے، وہ الگ بات ہے۔",
+     "id": "6e0c72a6df49e4348f8146f782b1c6ceea81669e021f6f8cf481cd42483da3df"
     }
    ]
   },
@@ -9887,6 +9895,14 @@
      "q_ur": "سکول میں پہلی بار بچوں کے لیے سلیبس کیسے بنائیں گے؟",
      "a_ur": "اس چیز سے شروع کریں جس کی طلبہ کو واقعی ضرورت ہو: کلاس 6-8 — کمپیوٹر آگاہی، ہارڈ ویئر اور سافٹ ویئر کیا ہیں، ٹائپنگ، MS Paint، ورڈ کی بنیادی باتیں، محفوظ انٹرنیٹ؛ کلاس 9-10 — ورڈ، ایکسل، پاور پوائنٹ، HTML/ویب بنیادی باتیں، اسکریچ یا آسان پائتھون پروگرام، ریاضی کے لیے اسپریڈ شیٹ۔ قواعد: دو طلبہ کے لیے ایک کمپیوٹر (اردو مرحلہ وار نوٹس کے ساتھ)، ہفتہ وار عملی کام، صرف تھیوری نمبروں کی بجائے ماہانہ چھوٹا پراجیکٹ، اور لیب پر ٹیسٹ صرف کاغذ پر نہیں۔ اسے سنگل نیشنل کرکولم اور نصاب کے مطابق رکھیں، اور بلوچستان کی مثالوں (کسانوں کا ڈیٹا، مچھلی تجارت، موبائل منی) سے جوڑیں تاکہ ان کی زندگی سے جڑیں۔",
      "id": "8dae53a0c132b32b8840581b1db5dac29bba2b60c14f920c2cc6632a313d8415"
+    },
+    {
+     "n": 132,
+     "q": "How will you combine LMS with a flipped classroom?",
+     "a": "Plan: put the lesson's video/reading/notes on the LMS a day before the class, and set a short quiz so students must watch it at home. In class, use the time for the parts LMS cannot do - practical tasks, group work, one-to-one help for weak students. Track on the LMS who opened what, and review the class average; keep the same notes in Urdu for students who cannot follow English. That way theory becomes home study and the school computer period becomes practice - the point of the flipped model is 'students first learn, then do', not more screen time.",
+     "q_ur": "LMS کو فلیپڈ کلاس میں کیسے استعمال کروگے؟",
+     "a_ur": "منصوبہ: کلاس سے ایک دن پہلے LMS پر سبق کا ویڈیو/ریڈنگ/نوٹس ڈالیں اور ایک چھوٹا کوئز مقرر کریں تاکہ طلبہ گھر پر دیکھیں۔ کلاس میں وقت ان چیزوں کے لیے استعمال کریں جو LMS نہیں کر سکتا — عملی کام، گروپ ورک، کمزور طلبہ کی علیحدہ مدد۔ LMS پر دیکھیں کہ کس نے کیا کھولا، اور کلاس اوسط دیکھیں؛ وہی نوٹس اردو میں بھی رکھیں جو انگریزی نہ سمجھ سکیں۔ اس طرح تھیوری گھر کا کام بنتی اور سکول کا کمپیوٹر دور مشق — فلیپڈ ماڈل کا مقصد ’طالب علم پہلے سیکھے، پھر کرے‘ ہے، زیادہ سکرین ٹائم نہیں۔",
+     "id": "f48a2d0a4128f7bc33d3822853864e38b5e45a250e8eb353e83aac4b54683837"
     }
    ]
   },
@@ -11580,6 +11596,46 @@
      "q_ur": "براعظم کیسے بنتے ہیں؟",
      "a_ur": "ایک زمانے میں ایک عظیم براعظم، پینگیا، تقریباً پچیس کروڑ سال پہلے تھا؛ یہ لورایشیا (شمال) اور گونڈوانہ (جنوب) میں بٹا، پھر آہستہ آہستہ دور ہوتے چلے گئے۔ محرک پلیٹ ٹیکٹونکس ہے: زمین کی اوپر کی تہہ بڑی بڑی پلیٹوں میں بٹی ہوئی ہے جو مینٹل پر تیرتی ہیں، مرکز کے حرارتی دھارے انہیں دھکیلتی ہیں، اس لیے یہ ٹکراتی ہیں (ہمالیہ جیسے پہاڑ بناتے ہیں)، الگ ہوتی ہیں (سمندر اور گرفت بناتے ہیں) یا ایک دوسرے کے پاس سے سرکتے/سرکیں (زلزلے)۔ ایلنڈر ویگنر نے 1912 میں کنٹیننٹل ڈرفٹ تجویز کیا؛ پلیٹ ٹیکٹونکس 1960 میں قبول ہوا، اور آج بھی براعظم سالانہ کئی سنٹیمیٹر چلتے ہیں۔",
      "id": "78c34af534b1474f207ad51b571809563ff010b1e6f7c3e5bf1c729d9f2496d3"
+    },
+    {
+     "n": 220,
+     "q": "What is the importance of the Suez Canal?",
+     "a": "The Suez Canal (opened 17 November 1869, about 193 km long, no locks) is the man-made link between the Mediterranean Sea at Port Said and the Red Sea at Suez, so ships from Europe and Asia can avoid sailing all around Africa. Its importance: it saves roughly 7,000-9,000 km of travel (about 10 days) compared with the Cape of Good Hope route; about 12-15% of world trade and a large share of Europe's oil passes through it; Egypt earns billions of dollars in tolls; it made Egypt strategically central (the 1956 Suez Crisis and the 1967 closures); and when the Ever Given blocked it for six days in March 2021, global shipping showed how dependent it is (the 2015 new channel now allows two-way transit).",
+     "q_ur": "سوئز کینال کی کیا اہمیت ہے؟",
+     "a_ur": "سوئز کینال (افتتاح 17 نومبر 1869، تقریباً 193 کلومیٹر لمبا، بغیر دروازوں) پورٹ سعید پر بحیرہ روم اور سوئز پر بحیرہ احمر کو جوڑنے والا مصنوعی راستہ ہے، یورپ اور ایشیا کے بحری جہاز افریقہ کے گردا گرد سفر سے بچتے ہیں۔ اہمیت: یہ کیپ آف گوڈ ہوپ (Cape of Good Hope) کے مقابلے میں تقریباً 7,000-9,000 کلومیٹر (تقریباً 10 دن) کا سفر بچاتا ہے؛ دنیا کی تقریباً 12-15 فیصد تجارت اور یورپ کے تیل کا بڑا حصہ اس سے گزرتا ہے؛ مصر کو ٹول سے ارب ڈالر ملتے ہیں؛ یہ مصر کو اسٹریٹجک مرکز بنا دیا (1956 کا سوئز بحران اور 1967 میں بند ہونا)؛ اور مارچ 2021 میں ایور گوین کے چھ دن رکنے پر عالمی شپنگ نے اپنی انحصار دکھایا (2015 کا نیا چینل اب دونوں طرف روانگی ممکن کرتا ہے)۔",
+     "id": "0ce93b010f7841fc89906b3323f8ced760e2d3a5e4f30687188e55fd31034b34"
+    },
+    {
+     "n": 221,
+     "q": "What is the name of the smallest democratic country?",
+     "a": "San Marino. It is about 61 square kilometres, landlocked inside Italy, and it claims to be the world's oldest surviving republic (founded AD 301 by Saint Marinus), with two Captains-Regent elected every six months. Note: Vatican City and Monaco are smaller, but they are a papacy and a monarchy, so by democracy San Marino is usually the smallest. If the panel means the smallest country with a population under 100,000, San Marino (about 33,000 people) still fits - answer with the area and the age of the republic.",
+     "q_ur": "سب سے چھوٹا جمہوری ملک کا نام کیا ہے؟",
+     "a_ur": "سان مارینو۔ یہ تقریباً 61 مربع کلومیٹر کا ایک ملک ہے جو اٹلی کے اندر زمینی بند ہے، اور یہ دعویٰ کرتا ہے کہ دنیا کی قدیم ترین زندہ بادشاہت/جمہوریہ ہے (300 عیسوی میں سینٹ مارینس نے بنایا)، جس میں ہر چھ ماہ دو کیپٹن ریجنٹ منتخب ہوتے ہیں۔ نوٹ: ویٹیکن سٹی اور موناکو چھوٹے ہیں، مگر وہ پادری ریاست اور بادشاہت ہیں، اس لیے جمہوریت کے حساب سے سان مارینو سب سے چھوٹا ہے۔ اگر پینل کا مطلب 100,000 سے کم آبادی والا ملک ہے، سان مارینو (تقریباً 33,000 لوگ) پھر بھی فٹ ہے — جواب رقبے اور جمہوریہ کے دیرینہ عمر کے ساتھ دیں۔",
+     "id": "af1afe39fcd6e3bca484d1e1ba36fb1bdc037d556935d7f54fd31f312a2bb1d3"
+    },
+    {
+     "n": 222,
+     "q": "Which country is known as the country of gold?",
+     "a": "South Africa - its Witwatersrand Basin has produced more than 40,000 tonnes of gold since 1886, roughly 45% of all the gold ever mined, which is why Johannesburg is called the 'City of Gold'. Related facts: China is the biggest producer today (about 380 tonnes in 2025, then Russia 310 t and Australia 280 t); the United States holds the biggest official gold reserves (8,133 tonnes); Australia holds the most gold still in the ground (about 13,000 tonnes); and Ghana was historically called the Gold Coast. In Pakistan, Reko Diq (Chagai) is the gold-copper project now being revived.",
+     "q_ur": "کون سا ملک سونے کا ملک کہلاتا ہے؟",
+     "a_ur": "جنوبی افریقہ — اس کا وٹ واٹرز رینڈ بین 1886 کے بعد سے 40,000 سے زیادہ ٹن سونا نکال چکا ہے، یعنی تاریخ میں نکلے سونے کا تقریباً 45 فیصد، اسی لیے جوہانسبرگ کو ’شہرِ سونا‘ کہا جاتا ہے۔ متعلقہ حقائق: چین آج سب سے بڑا تیار کار ہے (2025 میں تقریباً 380 ٹن، پھر روس 310 ٹن اور آسٹریلیا 280 ٹن)؛ امریکہ کے پاس سب سے زیادہ سرکاری گولڈ ذخائر ہیں (8,133 ٹن)؛ آسٹریلیا کے پاس زمین کے اندر سب سے زیادہ سونا ہے (تقریباً 13,000 ٹن)؛ اور گھانا تاریخی طور پر گولڈ کوسٹ (Gold Coast) کہلاتا تھا۔ پاکستان میں ریکوڈک (چاغی) سونا-تانبا منصوبہ ہے جو اب دوبارہ چالو ہو رہا ہے۔",
+     "id": "b41b56b856d8dbdf808eab54d4bd90b79c000f3c4d6f91e66ac417135f0993ff"
+    },
+    {
+     "n": 223,
+     "q": "What is a coastline?",
+     "a": "A coastline is the boundary line where the land of a country meets the sea. It matters for two reasons: the length measured along the shore, and the sea area it brings with it - the territorial sea (12 nautical miles) and the exclusive economic zone (200 nautical miles) give the country rights over fish, oil, gas and minerals. Examples: Pakistan's coastline is about 1,046 km (Balochistan about 770 km, Sindh about 286 km); the world's longest coastlines belong to Canada, Norway and Russia; small island states like Tuvalu have short coastlines; and Monaco has the shortest coastline of any coastal country (about 3.8 km).",
+     "q_ur": "کوسٹ لائن کیا ہے؟",
+     "a_ur": "کوسٹ لائن وہ حد ہے جہاں ایک ملک کی زمین سمندر سے ملتی ہے۔ اس کی اہمیت دو وجوہات سے: ساحل کے ساتھ لمبائی، اور اس کے ساتھ آنے والا سمندری علاقہ — علاقائی سمندر (12 نیٹیکل میل) اور خصوصی معاشی علاقہ (200 نیٹیکل میل) ملک کو مچھلی، تیل، گیس اور معدنیات کے حقوق دیتے ہیں۔ مثالیں: پاکستان کی کوسٹ لائن تقریباً 1,046 کلومیٹر ہے (بلوچستان تقریباً 770 کلومیٹر، سندھ تقریباً 286 کلومیٹر)؛ دنیا کی سب سے لمبی کوسٹ لائنیں کینیڈا، ناروے اور روس کی ہیں؛ چھوٹی جزائری ریاستیں جیسے تووالو کی کوسٹ لائن کم ہے؛ اور موناکو کے پاس کسی ساحلی ملک کی سب سے چھوٹی کوسٹ لائن ہے (تقریباً 3.8 کلومیٹر)۔",
+     "id": "1e2f35482aca84e923f4396c51163883066f95d42050b9821b7de0aad55b45d7"
+    },
+    {
+     "n": 224,
+     "q": "What is the current international news?",
+     "a": "Answer with the news of that week; around mid-December 2026 the big items were: (1) the G20 leaders' summit concluding in Miami at Trump National Doral (17 December 2026) - trade, tariffs and Ukraine on the table; (2) US-Iran tensions after the 3 March 2026 strike on Tehran/Isfahan and Gulf deployments; (3) the Gaza ceasefire and reconstruction talks; (4) Pakistan-Afghanistan border clashes and the TTP issue; (5) the Reko Diq settlement moving at ICSID after the Supreme Court's approval; (6) Israel's election and the new government; (7) Ukraine and Russia's continuing talks. Tip for the panel: name the item, its cause, and its effect on Pakistan - that is what interviewers score.",
+     "q_ur": "موجودہ بین الاقوامی خبریں کیا ہیں؟",
+     "a_ur": "اُس ہفتے کی خبریں بتائیں؛ دسمبر 2026 کے وسط میں بڑی خبریں یہ تھیں: (1) G20 رہنمائے سمٹ کا میامی (ٹرمپ نیشنل ڈورل) میں 17 دسمبر 2026 کو اختتام — تجارت، ٹیرف، یوکرین؛ (2) ایران-امریکہ کشیدگی 3 مارچ 2026 کی طہران/اصفحان حملے اور خلیج میں تعیناتیاں کے بعد؛ (3) غزہ میں جنگ بندی اور تعمیر نو کے مذاکرات؛ (4) پاکستان-افغانستان سرحدی جھڑپیں اور ٹی ٹی پی کا معاملہ؛ (5) ریکوڈک کی ICSID میں تفہیمی/تسویہ کی ابتدا سپریم کورٹ کی منظوری کے بعد؛ (6) اسرائیل کا الیکشن اور نئی حکومت؛ (7) یوکرین-روس مذاکرات جاری۔ پینل کے لیے ٹوٹک: خبر، اس کی وجہ، اور پاکستان پر اس کا اثر — یہی انٹرویو میں نمبر آتا ہے۔",
+     "id": "ba55dde9b9f6d5ca58a32b197f36cc825f32b07b0025bc3973d8a97da2f26a83"
     }
    ]
   },
