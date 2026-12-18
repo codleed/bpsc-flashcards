@@ -2276,6 +2276,38 @@
      "q_ur": "نبی ﷺ کے دادا کا نام کیا تھا؟",
      "a_ur": "حضرت عبدالمطلب بن ہاشم — بنو ہاشم کے سردار، زمزم کے نگران اور کعبہ کے معاملات کے متصدد۔ (خاندان: نبی ﷺ کے والد عبداللہ، والدہ آمنہ؛ دادا عبدالمطلب؛ ابوطالب چچا؛ نبی ﷺ کی اولاد: قاسم، عبداللہ، ابراہیم، زینب، رقیہ، ام کلثوم، فاطمہ؛ والدہ خدیجہ رضی اللہ عنہا۔",
      "id": "9cb2c5b8e15bc1fb539f01993c8772de9fccac21503d2901ec5f855279a7560a"
+    },
+    {
+     "n": 247,
+     "q": "Why is there no concept of divorce in the Hindu scriptures, and what are its positive and negative sides?",
+     "a": "In Hindu belief, marriage is a religious sacrament (a duty that continues after death), so the old Dharmashastras did not provide for divorce; society instead tolerated separation or multiple wives in some traditions. In modern India, the Hindu Marriage Act 1955 gave both sides the right to divorce. Positives of allowing divorce: it protects people from an unbearable marriage, gives a woman an exit from abuse, and protects the children; negatives: the family weakens, the child's upbringing suffers, women and children may become poor, and it can be misused for harassment. Islamic teaching differs: divorce is allowed but it is described as 'the most hated of lawful things' - try reconciliation first, then talaq with the waiting period (iddat).",
+     "q_ur": "ہندو مذہب میں طلاق کا تصور کیوں نہیں، اور اس کے مثبت و منفی پہلو کیا ہیں؟",
+     "a_ur": "ہندو عقیدے میں نکاح ایک مذہبی رسم (ایک ایسا فرض جو موت کے بعد بھی جاری رہتا ہے) ہے، اسی لیے پرانے دھرم شاستروں میں طلاق کا تصور نہیں تھا؛ سماج بجائے اس کے علیحدگی یا کچھ روایات میں ایک سے زیادہ بیویاں برداشت کرتا تھا۔ جدید بھارت میں ہندو نکاح ایکٹ 1955 نے دونوں طرفوں کو طلاق کا حق دیا۔ طلاق کی اجازت کے مثبت پہلو: یہ ایک ناقابل برداشت نکاح سے لوگوں کو بچاتی ہے، ظلم و زیادتی سے نکلنے کا راستہ دیتی ہے، اور بچوں کا تحفظ کرتی ہے؛ منفی پہلو: خاندان کمزور ہوتا ہے، بچوں کی پرورش متاثر ہوتی ہے، خواتین اور بچے غریب ہو سکتے ہیں، اور اس کا ناجائز استعمال تکلیف دینے کے لیے ہو سکتا ہے۔ اسلامی تعلیم میں فرق ہے: طلاق جائز ہے مگر ’حلال چیزوں میں سب سے مکروہ‘ بتائی گئی ہے — پہلے صلح کوشش کریں، پھر عدت کی مدت کے ساتھ طلاق۔",
+     "id": "0c88b5abd17711f59a8f88962cb23503c5d2ce780fb911b7c3272f4d9796119c"
+    },
+    {
+     "n": 248,
+     "q": "If divorce is not in the Hindu scriptures, why do people take it and how?",
+     "a": "Because the law changed: after independence, India's Parliament passed the Hindu Marriage Act 1955, which lets a Hindu couple get divorce through the family court - on grounds such as cruelty, adultery, desertion for years, mental illness, or mutual consent. So the practice is not from scripture but from modern law, and it is now taken through the court process with a separation period before the decree. (Earlier reformers like Rammohan Roy and Ishwar Chandra Vidyasagar also opposed practices like sati and child marriage, which is the same point: Hindu society reforms itself through law and reform movements, not only scripture.)",
+     "q_ur": "اگر مذہب میں طلاق نہیں تو لوگ کیوں اور کیسے کرتے ہیں؟",
+     "a_ur": "کیونکہ قانون بدلا: آزادی کے بعد بھارت کی پارلیمان نے ہندو نکاح ایکٹ 1955 منظور کیا، جو ہندو جوڑے کو فیملی کورٹ کے ذریعے طلاق لینے دیتا ہے — ایسے بنیادوں پر جیسے ظلم و زیادتی، زنا، برسوں تک رخصت، ذہنی بیماری، یا باہمی رضامندی۔ تو یہ عمل مذہبی متن سے نہیں، جدید قانون سے آیا ہے، اور اب عدالتی طریقے سے، مراحل اور علیحدگی کے مدت کے بعد ڈیکری جاری ہوتی ہے۔ (پہلے اصلاح پسندوں نے بھی ستی اور بچوں کی شادی جیسی رسموں کا مخالفت کیا تھا، جو اسی سوال کی جڑ ہے: ہندو سماج خود کو قانون اور اصلاح تحریکوں سے بدلتا ہے، صرف مذہبی متن سے نہیں۔",
+     "id": "0a2cc7d5689eb09d986c558a2d10921b32903044d25e00f308bf8f10ecf992dc"
+    },
+    {
+     "n": 249,
+     "q": "Into how many classes is the Hindu society divided?",
+     "a": "The varna system divides society into four: Brahmin (priests and teachers), Kshatriya (rulers and warriors), Vaishya (traders and farmers) and Shudra (labourers and servants). Alongside this, the jati (caste) system is the practical form it took by birth, in which thousands of castes (jatis) grew up, some treated as untouchable. The Constitution of India now bans untouchability (Article 17) and gives scheduled castes and tribes reserved quotas in jobs and education.",
+     "q_ur": "ہندو سماج کو کتنی طبقات میں تقسیم کیا گیا ہے؟",
+     "a_ur": "ورن نظام سماج کو چار میں تقسیم کرتا ہے: برہمن (پوجاری اور استاد)، کشتریہ (حاکم اور جنگجو)، ویشیہ (تاجر اور کسان) اور شُودر (مزدور اور نوکر)۔ اسی کے ساتھ، جاتی (کاسٹ) نظام پیدائش کی بنیاد پر اس کا عملی روپ ہے، جس میں ہزاروں جاتیاں بنیں، جن میں سے بعض کو ’اجیڑ‘ (untouchable) سمجھا جاتا تھا۔ بھارت کا آئین اب اچھوتیت (Article 17) کو منع کرتا ہے اور طبقہ وار منتخب طبقوں کو نوکری اور تعلیم میں مخصوص کوٹہ دیتا ہے۔",
+     "id": "9dbf5849f72c0483e2e286fed861932f4defef1a35707b2112628c634071fac2"
+    },
+    {
+     "n": 250,
+     "q": "Who ended the class (caste) difference in India?",
+     "a": "Three answers together: (1) Islamic teaching says no class difference exists - all people are equal, and in the first society of Madinah, Bilal (RA), a freed Abyssinian slave, was made the first muezzin, which ended pride in lineage; (2) in India the caste order was challenged earlier by Gautam Buddha (who judged a person by deeds, not birth), and in modern times by reform movements; (3) legally, Dr B.R. Ambedkar - chairman of the Drafting Committee of India's Constitution, himself born a Dalit - is credited with abolishing untouchability: Article 17 of the Constitution (1950) bans it and reservation was introduced.",
+     "q_ur": "بھارت میں طبقاتی فرق کس نے ختم کیا؟",
+     "a_ur": "تین جواب مل کر: (1) اسلام کی تعلیم کہتی ہے کہ کوئی طبقاتی فرق نہیں — تمام انسان برابر ہیں، اور مدینہ کی پہلی سماج میں آزاد شدہ حبشی غلام بلال (رضی اللہ عنہ) کو پہلا مؤذن بنایا گیا، جس نے نسب کے غرور کو ختم کیا؛ (2) بھارت میں ورن نظم کو پہلے گوتم بدھ (جو انسان کو پیدائش سے نہیں، عمل سے جانچتا تھا) اور جدید دور میں اصلاح تحریکوں نے چیلنج کیا؛ (3) قانونی طور پر، ڈاکٹر بی آر امبیڈکر — بھارت کے آئین کے ڈرافٹنگ کمیٹی کے چیرمین، خود دلیت نسب — کو یہ سمجھا جاتا ہے کہ اچھوتیت ختم کی: 1950 کے آئین کا آرٹیکل 17 اسے منع کرتا ہے اور ریذرویشن متعارف کرایا گیا۔",
+     "id": "db984521752ff6dee1101ce77c557e7583711ca11e4398b27524d1df9cf26378"
     }
    ]
   },
@@ -4472,6 +4504,30 @@
      "q_ur": "چاغی واقعے میں کتنے لوگ مرے، اور اجنبی کتنے؟",
      "a_ur": "سرکاری طور پر ٹیسٹ سائٹ پر کسی کی ہلاکت نہیں ہوئی: چھ زیر زمین ٹیسٹ (پانچ 28 مئی 1998 کو راس کوچ پر اور ایک 30 مئی 1998 کو خاران) رگڑ تھے، جہاں چند خانہ بدوش خاندان تھے جنہیں حکومت کے مطابق ہٹا دیا گیا۔ مگر مقامی اور پاکستانی تحقیقی دعووں کے مطابق علاقے میں تقریباً 4,000 لوگ متاثر ہوئے، اور بعد میں رہائشیوں نے کینسر، جلد اور سانس کی بیماریاں اور پیدائشی نقائص بتائے — حکومت کا کہنا ہے کہ ان کا کوئی تصدیق شدہ شعاعی رابطہ نہیں۔ ٹیسٹوں میں کسی غیر ملکی شہری کی ہلاکت نہیں ہوئی، اس لیے اگر پینل ’اجنبیوں کے مرنے‘ کا پوچھے تو کہیں کہ ان ٹیسٹوں میں غیر ملکی شہری نہیں مرے اور پوچھیں کہ ان کی مراد کون سا واقعہ ہے۔ (اگر مراد اُس سال کا طیارہ حادثہ یا اغوا ہے، وہ الگ بات ہے۔",
      "id": "6e0c72a6df49e4348f8146f782b1c6ceea81669e021f6f8cf481cd42483da3df"
+    },
+    {
+     "n": 286,
+     "q": "Why is Sukkur famous?",
+     "a": "Sukkur (Sindh, on the west bank of the Indus) is famous because it sits on the Indus river at the head of the Sukkur Barrage - the largest irrigation network in the world, feeding seven canals including the Nara Canal which irrigates Sindh and Bahawalpur; Ayub Bridge, once Asia's largest cantilever railway bridge; Lansdowne Bridge, one of the longest railway bridges; its sister city Rohri is Pakistan's busiest railway junction; the historic Bukkur hill-and-fort island; the Sadh Bela / Sat Bhain temple complex; Sukkur IBA University; and it is Sindh's third-largest city, a trade and education hub (a mixed city where Urdu and Sindhi are both common).",
+     "q_ur": "سکھر کیسے مشہور ہے؟",
+     "a_ur": "سکھر (سندھ، سندھ کے مغربی کنارے پر) مشہور ہے کیونکہ یہ دریائے سندھ پر سکھر بیراج کے سرے پر واقع ہے — دنیا کا سب سے بڑا آبپاشی نظام، جو سات کنالوں کو پانی دیتا ہے جن میں نارہ کینال ہے جو سندھ اور بہاولپور کو آباد کرتا ہے؛ ایوب برج، جو کبھی ایشیا کا سب سے بڑا کینٹیلیور ریلوے برج تھا؛ لینسڈاؤن برج، سب سے لمبی ریلوے پلوں میں سے ایک؛ اس کا ہم شہر روهڑی پاکستان کا مصروف ترین ریلوے جنکشن ہے؛ تاریخی بکور (پہاڑی و قلعے) کا جزیرہ؛ سدھ بیلا / ست بہن مندر کمپلیکس؛ سکھر آئی بی اے یونیورسٹی؛ اور یہ سندھ کا تیسرا بڑا شہر، تجارتی اور تعلیمی مرکز (ایک مخلوط شہر جہاں اردو اور سندھی دونوں عام ہیں) ہے۔",
+     "id": "256a8fc00c32ec341208a67a56a7f1e5c8fda9a8f14a7f32afdfd8011fc0cff6"
+    },
+    {
+     "n": 287,
+     "q": "Why is Rohri famous?",
+     "a": "Rohri (Sindh, opposite Sukkur) is famous as Pakistan's busiest railway junction: the main lines meet here (Rohri-Karachi, Rohri-Multan, Rohri-Chaman and, via Kotri-Attock, Rohri-Peshawar), which is why it is the busiest point in Pakistan Railways' network. Its railway workshops and its twin-city link with Sukkur through the Ayub and Lansdowne bridges add to its importance. Historically the Sind-Pishin State Railway passed this way, and the Rohri-Chaman line runs from here through the Bolan Pass to Quetta.",
+     "q_ur": "روهڑی کس لیے مشہور ہے؟",
+     "a_ur": "روهڑی (سندھ، سکھر کے سامنے) پاکستان کے مصروف ترین ریلوے جنکشن کے طور پر مشہور ہے: اہم لائنیں یہاں ملتی ہیں (روهڑی-کراچی، روهڑی-ملتان، روهڑی-چمن اور کوٹری-اٹک کے راستے روهڑی-پشاور)، اسی وجہ سے یہ پاکستان ریلوے کے نیٹ ورک کا مصروف ترین نقطہ ہے۔ اس کی ریلوے ورک شاپس اور سکھر کے ساتھ ہم شہر تعلق (ایوب اور لینسڈاؤن پلوں سے جڑا) اسے اہمیت دیتے ہیں۔ تاریخی طور پر سند-پشین اسٹیٹ ریلوے اس راستے سے گزری، اور روهڑی-چمن لائن یہاں سے بولن پاس کے راستے کوٹہ کو جاتی ہے۔",
+     "id": "cfbc9bbd16afda008534bfcec0741ab0c0cedf559aa493fe6435fcfde8bff45d"
+    },
+    {
+     "n": 288,
+     "q": "When was the last census in Pakistan, and when was the one before?",
+     "a": "The last census was in 2023 (the digital census, held March-April 2023), and the one before that was in 2017. Before that Pakistan had censuses in 1998, 1981, 1972, 1961, 1951, and the first in this region was 1872 (in colonial India). The census matters because seats, funds and the NFC award depend on the population count - so the 2023 results changed the population numbers used for the provinces and districts.",
+     "q_ur": "پاکستان میں آخری مردم شماری کب ہوئی، اور اس سے پہلے والی کب؟",
+     "a_ur": "آخری مردم شماری 2023 میں ہوئی (ڈیجیٹل مردم شماری، مارچ-اپریل 2023)، اور اس سے پہلے والی 2017 میں ہوئی۔ اس سے پہلے پاکستان میں مردم شماری 1998، 1981، 1972، 1961، 1951 اور اس خطے میں پہلی 1872 (برطانوی بھارت) میں ہوئی تھی۔ مردم شماری اہم ہے کیونکہ سیٹیں، فنڈز اور این ایف سی ایوارڈ آبادی کے شمار پر منحصر ہیں — تو 2023 کے نتائج نے صوبوں اور اضلاع کے لیے استعمال ہونے والی آبادی کے اعداد بدل دیے۔",
+     "id": "3341b270f64ce6a5a15d33b8a4cca9fe437667b81da6b903b36588ebdd022978"
     }
    ]
   },
@@ -8890,6 +8946,14 @@
      "q_ur": "AI کا موجد کون ہے؟",
      "a_ur": "’مصنوعی ذہانت‘ اصطلاح کو جان میککارتھی نے 1956 کے ڈارٹماؤتھ ورک شاپ کے موقع پر تجویز کیا — یہی ’AI موجد‘ کا قبول شدہ جواب ہے۔ گہرے founders: ایلن ٹورنگ (کمپیوٹر سائنس اور AI کے والد، ٹورنگ ٹیسٹ 1950)، اور ماروون منسکی، ہربرٹ سائمن اور ایلن نیویل، جنہوں نے ڈارٹماؤتھ پر پہلے AI پروگرام بنائے۔",
      "id": "3467b29a03bb6548f2aa59589b2a0ae03927d2cbe2efe0bf82826c7b8b35f48c"
+    },
+    {
+     "n": 430,
+     "q": "Name a device that is both IT and ICT, and devices that belong to only one.",
+     "a": "Both IT and ICT: a computer, mobile/smartphone, or laptop - because they both store/process information and communicate it. IT only: a standalone computer used only for typing or calculations, a scanner, a printer, a hard disk, a USB flash drive - they handle information but do not communicate it. ICT only: telephone, radio, fax, TV/satellite dish, mobile tower - they carry communication but are not themselves information-processing computers. (An interesting middle case: the printer - it is IT, but a network printer that receives print jobs over the network behaves as ICT.)",
+     "q_ur": "ایسی ڈیوائس کا نام بتائیں جو آئی ٹی اور آئی سی ٹی دونوں میں آتی ہے، اور جو صرف ایک میں آتی ہیں۔",
+     "a_ur": "دونوں آئی ٹی اور آئی سی ٹی: کمپیوٹر، موبائل/اسمارٹ فون، یا لیپ ٹاپ — کیونکہ یہ معلومات کو محفوظ/پروسیس بھی کرتے ہیں اور رابطہ بھی کرتے ہیں۔ صرف آئی ٹی: صرف ٹائپنگ یا حساب کے لیے کام آنے والا الگ کمپیوٹر، سکینر، پرنٹر، ہارڈ ڈسک، یو ایس بی فلیش ڈرائیو — یہ معلومات کو سنبھالتے ہیں مگر رابطہ نہیں کرتے۔ صرف آئی سی ٹی: ٹیلی فون، ریڈیو، فیکس، ٹی وی/سیٹلائٹ ڈش، موبائل ٹاور — یہ رابطہ کو لیے چلتے ہیں مگر خود معلومات پروسیس کرنے والے کمپیوٹر نہیں۔ (دلچسپ درمیانی کیس: پرنٹر — یہ آئی ٹی ہے، مگر نیٹ ورک پرنٹر جو نیٹ ورک پر پرنٹ جاب وصول کرتا ہے وہ آئی سی ٹی کی طرح چلتا ہے۔",
+     "id": "a19d39a9a22bab7cca18505202762a6a85c983e919223512f2481af128f9bc42"
     }
    ]
   },
