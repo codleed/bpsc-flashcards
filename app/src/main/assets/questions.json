@@ -1,5 +1,5 @@
 {
- "generated": "deck 9 rebuilt from it_teacher_interview_questions.json (206 questions, reports 1-17)",
+ "generated": "panel cards merged 25 Dec 2026 (Kohlu/M.Zahid, Makran 24-12, Quetta panels): +13 cards; total 1851 cards",
  "decks": [
   {
    "id": 1,
@@ -2332,6 +2332,14 @@
      "q_ur": "حضرت نوح (ع) کی قوم پر کیا عذاب آیا، اور مومن کیسے بچے؟",
      "a_ur": "نوح (ع) اپنی قوم کو صدیوں تک نصیحت کرتے رہے، مگر قوم نے انکار اور ان کی مذمت کی، تو اللہ کا عذاب ’طوفانِ نوح‘ آیا — آسمان اور زمین سے پانی پھوٹ پڑا اور ساری وادی ڈوب دی، نوح (ع) کے اپنے بیٹے کو بھی ڈبو دیا جنہوں نے کشتی چڑھنے سے انکار کیا۔ مومن اللہ کے حکم سے بنی کشتی پر بچ ائے: نوح (ع) مومنوں اور جانوروں کے جوڑوں کے ساتھ کشتی پر سوار ہوئے، اور وہ پانی پر تیرتی رہی جب تک زمین خشک نہ ہوئی؛ کشتی جودی پہاڑ (موجودہ ترکی/شام کے علاقے) پر ٹکی، اور اُن ہی کی نسل سے دنیا آباد ہوئی۔ خلاصہ: قوم ڈوب کر ہلاک ہوئی، اور مومن کشتی پر بچ گئے۔",
      "id": "859468ea7d25d1b07b02a6e73452c234b68e26e69ff4f178e68b3ba74f261e5d"
+    },
+    {
+     "n": 254,
+     "q": "List the major Ghazwat (battles) of the Prophet ﷺ with their years.",
+     "a": "Badr — 2 AH (624 CE); Uhud — 3 AH (625 CE); Khandaq (Trench) — 5 AH (627 CE); Khyber — 7 AH (628 CE, per most books); Fath-e-Makkah (Conquest of Makkah) — 8 AH (630 CE); Hunain — 8 AH (630 CE), fought against the Hawazin and Thaqif right after the conquest; Tabuk — 9 AH (630/631 CE), the Prophet's ﷺ last expedition. The Prophet ﷺ took part in about 27 ghazwat overall.",
+     "q_ur": "نبی کریم ﷺ کی بڑی غزوات سال کے حساب سے بتائیں۔",
+     "a_ur": "بدر — 2 ہجری (624 عیسوی)؛ احد — 3 ہجری (625)؛ خندق — 5 ہجری (627)؛ خیبر — 7 ہجری (628، بیشتر کتابوں کے مطابق)؛ فتحِ مکہ — 8 ہجری (630)؛ حنین — 8 ہجری (630)، فتح کے فوراً بعد ہوزین اور ثقیف کے خلاف؛ تبوک — 9 ہجری (630/631)، آپ ﷺ کی آخری مہم۔ مجموعی طور پر آپ ﷺ تقریباً 27 غزوات میں شریک ہوئے۔",
+     "id": "88fc339a75738b9afbdeab3572e960e34848660b8c19dbb3d61ee1f67f299e17"
     }
    ]
   },
@@ -4568,6 +4576,22 @@
      "q_ur": "1972 کا عبوری آئین کیا تھا؟",
      "a_ur": "اسلامی جمہوریۂ پاکستان کا عبوری آئین: قومی اسمبلی نے 17 اپریل 1972 کو اسے منظور کیا (قانونی وزیر میاں محمود قاسموری کی قرارداد) اور 21 اپریل 1972 سے نافذ ہوا، 295 آرٹیکلز اور سات شکلوں (schedules) پر مشتمل تھا۔ یہ اپوزیشن کے ساتھ تین فریقی معاہدے سے نکلا اور پاکستان کو ایک ایوانی قانون ساز (قومی اسمبلی) دیا، مرکز میں صدارتی اجرا اور صوبوں میں پارلیمانی حکومت کے ساتھ، جس میں بڑی حد تک 1962 کے ماڈل کی پیروی کی گئی۔ اس کے منتقلی احکام نے ذوالفقار علی بھٹو کو اس کے تحت پہلے صدر قرار دیا، اور بنگالی اور اردو قومی زبانیں رکھی گئیں۔ مذاکرات میں بھٹو کا مشہور جملہ تھا ’ہم سنہری پل ہوں گے... آج ہم سیاہ سرنگ سے گزر چکے ہیں، اور مجھے سنہری پل نظر آتا ہے‘۔ یہ مستقل 1973 کے آئین تک نافذ رہا، جو 14 اگست 1973 کو نافذ ہوا — تو جب پینل کہے ’1956، 1962 اور 1973 کے علاوہ ایک اور آئین بھی تھا‘، تو جواب یہی 1972 کا عبوری آئین ہے۔",
      "id": "8949fb6a1004f2ff092a553a355698f00a707d3468265efa772a8c209cd5d22d"
+    },
+    {
+     "n": 291,
+     "q": "Pakistan ki zameen par kaun kaun si bari tahzeebien (civilizations) abad rahin hain?",
+     "a": "Several great civilizations flourished on this land: Mehrgarh in Balochistan (about 7000 BCE — one of the oldest known farming settlements in South Asia); the Indus Valley / Harappan civilization (Harappa, Mohenjo-daro — about 2500-1500 BCE, one of the world's earliest urban civilizations); the Gandhara civilization (Buddhist, Taxila and Swat); and the Islamic civilization from Muhammad bin Qasim's arrival in 712 CE onward, followed by Sultanate, Mughal and colonial eras.",
+     "q_ur": "پاکستان کی زمین پر کون کون سی بڑی تہذیبیں آباد رہی ہیں؟",
+     "a_ur": "اس سرزمین پر کئی بڑی تہذیبیں آباد رہیں: مہرگڑھ، بلوچستان (تقریباً 7000 قبل مسیح — جنوبی ایشیا کا قدیم ترین زرعی آبادیوں میں سے ایک)؛ وادیٔ سندھ / ہڑپائی تہذیب (ہڑپہ، موئن جو دڑو — تقریباً 2500 تا 1500 قبل مسیح، دنیا کی قدیم ترین شہری تہذیبوں میں سے ایک)؛ گندھارا تہذیب (بدھ مت، ٹیکسلا اور سوات)؛ اور 712 عیسوی میں محمد بن قاسم کی آمد سے اسلامی تہذیب، پھر سلطنت، مغلیہ اور انگریزی دور۔",
+     "id": "31c931107b6d43415f3f4b6bff05d151722cc4634b03a6495472e0db46a3c382"
+    },
+    {
+     "n": 292,
+     "q": "Pakistan ke mashhoor gurdwaron ki taareekh kya hai (Nankana Sahib, Kartarpur)?",
+     "a": "Gurdwara Janam Asthan, Nankana Sahib (Punjab) marks the birthplace of Baba Guru Nanak (born 1469); the shrine complex was developed over time, most famously in the Sikh era of Maharaja Ranjit Singh (early 1800s). Gurdwara Darbar Sahib, Kartarpur (Narowal) stands where Guru Nanak settled and farmed his last ~18 years (1522-1539); the visa-free Kartarpur Corridor opened on 9 November 2019 on his 550th birth anniversary.",
+     "q_ur": "پاکستان کے مشہور گردواروں کی تاریخ کیا ہے (ننکانہ صاحب، کرتارپور)؟",
+     "a_ur": "گردوارہ جنم استھان، ننکانہ صاحب (پنجاب) بابا گرو نانک کی جائے پیدائش ہے (پیدائش 1469)؛ اِس مزار کا مجموعہ وقت کے ساتھ ترقی پاتا رہا، سب سے زیادہ مشہور طور پر مہاراجہ رنجیت سنگھ کے سکھ دور (انیسویں صدی کے اوائل) میں۔ گردوارہ دربار صاحب، کرتارپور (نارووال) اُس جگہ ہے جہاں گرو نانک نے آخری تقریباً 18 سال (1522 تا 1539) آباد ہو کر کاشتکاری کی؛ بغیر ویزے والا کرتارپور راہداری 9 نومبر 2019 کو ان کی 550 ویں سالگرہ پر کھولا گیا۔",
+     "id": "e712ca5cf69c75f045b7083781751b8783adbdb181b2a25cf0c31488b00b5281"
     }
    ]
   },
@@ -5769,6 +5793,38 @@
      "q_ur": "سبی میں کون سی ذات زیادہ ہے؟",
      "a_ur": "سبی مخلوط ضلع ہے (2023 کی آبادی تقریباً 224,148؛ شہر 69,300)۔ شہر کی قیادتی قبیلہ پنّی (پانی) پٹھان ہیں — بروزئی، لونی، خجک، نودھانی، سلاچی اور مرغزانی پنّی کی ذیلی شاخیں ہیں — اور ضلع کے بلوچ قبائل میں رند، مری، سلاچی اور مگسی شامل ہیں۔ زبان کے اعتبار سے، 2023 مردم شماری میں سبی میں بلوچی پہلے (تقریباً 40 فیصد)، پھر سندھی (تقریباً 27 فیصد)، سرائیکی (تقریباً 15 فیصد)، پشتو (تقریباً 7 فیصد)، اردو (تقریباً 4 فیصد)، پنجابی (تقریباً 4 فیصد) اور براہوی (تقریباً 3 فیصد) — تو اگر پینل ’کون سی ذات زیادہ ہے‘ پوچھے تو ایماندار جواب یہ ہے کہ سبی ایک پنّی اور بلوچ کا مخلوط علاقہ ہے جہاں پنّی (بروزئی) شہر کی قیادت کرتے ہیں اور بلوچ قبائل ضلع کی آبادی پر غالب ہیں۔",
      "id": "3f17bf656bd88bd3d70a1b587f4dfd08e2fa32811b2d1cb51151aa3bfaf7c25f"
+    },
+    {
+     "n": 157,
+     "q": "Khajjak qabeelay ki taareekh bayan karein — woh kahan se aaye aur kaun hain?",
+     "a": "The Khajjak are a Panni (Panri) Pathan sub-tribe of Sibi, Balochistan. Tradition holds that they migrated from Mekhtar (Loralai) around 1700 CE, during the era of Taimur Shah Durrani; they defeated the Kakar tribes in the hills and settled and farmed the Sibi plains. In the First Anglo-Afghan War (1841) the Khajjak tribesmen fought the British force under Colonel Wilson, which was wiped out in the hills — a famous episode of Sibi's history. Today they are mostly farmers of the Sibi plains, alongside the other Panni sub-groups (Barozai, Luni, Nodhani, Silachi, Marghazani).",
+     "q_ur": "خجک قبیلے کی تاریخ بیان کریں — وہ کہاں سے آئے اور کون ہیں؟",
+     "a_ur": "خجک، بلوچستان کے ضلع سبی کا پنّی (پانی) پٹھان ذیلی قبیلہ ہے۔ روایت کے مطابق وہ تقریباً 1700 عیسوی میں، تیمور شاہ درانی کے عہد میں، مختار (لورلائی) سے ہجرت کر کے آئے؛ انہوں نے پہاڑوں میں کاکڑ قبائل کو شکست دی اور سبی کے میدان آباد کر کے کاشتکاری کی۔ پہلی اینگلو افغان جنگ (1841) میں خجک قبائل نے کرنل ولسن کی برطانوی فوج سے لڑائی لڑی جو پہاڑوں میں تباہ ہو گئی — سبی کی تاریخ کا مشہور باب۔ آج وہ دیگر پنّی ذیلی شاخوں (بروزئی، لونی، نودھانی، سلاچی، مرغزانی) کے ساتھ سبی کے میدانوں کے کاشتکار ہیں۔",
+     "id": "31bc11037660a981df7b4ec7e1cb710a306dae72f119165c21612c818c06f10c"
+    },
+    {
+     "n": 158,
+     "q": "Kohlu district kis cheez ke liye mashhoor hai?",
+     "a": "Kohlu is a mountainous district of Sibi Division, now part of the new Koh-e-Sulaiman Division (headquarters Rakhni, created 2026, along with Barkhan and Upper Dera Bugti). It is the heartland of the Marri tribe. It is historically famous as the district where Nawab Akbar Khan Bugti was killed in the Bambore hills on 26 August 2006 during the military operation. Its terrain is rugged Sulaiman-range mountain and the people largely depend on livestock and small agriculture.",
+     "q_ur": "ضلع کوہلو کس چیز کے لیے مشہور ہے؟",
+     "a_ur": "کوہلو، سبی ڈویژن کا پہاڑی ضلع ہے، جو اب نئی کوہ سلیمان ڈویژن (صدر دفتر رخنی، 2026 میں قائم، بارکھان اور بالائی ڈیرہ بگتی کے ساتھ) کا حصہ ہے۔ یہ مری قبیلے کا مرکز ہے۔ تاریخی طور پر یہ اُس ضلع کے طور پر مشہور ہے جہاں 26 اگست 2006 کو فوجی آپریشن کے دوران بامبور کی پہاڑیوں میں نواب اکبر خان بگتی شہید ہوئے۔ یہاں کی زمین کوہ سلیمان سلسلے کی ناہموار پہاڑی ہے اور لوگ زیادہ تر مویشی پالنے اور چھوٹی کاشتکاری پر منحصر ہیں۔",
+     "id": "d69d82754536010e89e8a7138707d82a1933776928bc8e16b6bead1edd3c8822"
+    },
+    {
+     "n": 159,
+     "q": "Kohlu jaisi district mein dam banane se logon ko kya faide honge?",
+     "a": "A small/medium dam in a district like Kohlu would bring: storage of rain and hill-torrent water for drinking and livestock; irrigation for small cultivable plots (tubewell pressure would fall and water tables would rise through recharge); flood control for flash floods coming off the Sulaiman hills; groundwater recharge of karezes and wells; local jobs during construction; and long-term scope for small fish farming. Balochistan's model is the 'small dams programme' (like Garuk Dam in Kharan district) — hundreds of small dams, because big canals are not possible in mountain terrain.",
+     "q_ur": "کوہلو جیسے ضلع میں ڈیم بنانے سے لوگوں کو کیا فائدے ہوں گے؟",
+     "a_ur": "کوہلو جیسے ضلع میں چھوٹا/درمیانہ ڈیم یہ فائدے دے گا: بارش اور پہاڑی سیلاب کے پانی کو پینے اور مویشیوں کے لیے ذخیرہ کرنا؛ چھوٹی قابل کاشت پلاٹوں کے لیے آبپاشی (زیرِ زمین پانی کی سطح بہتر ہو کر ٹیوب ویلز کو فائدہ پہنچے گا)؛ کوہ سلیمان کی پہاڑیوں سے آنے والے اچانک سیلابوں پر قابو؛ کاریزوں اور کھوہوں میں زیرِ زمین پانی کی بحالی؛ تعمیر کے دوران مقامی روزگار؛ اور مستقبل میں چھوٹی ماہی پروری کی گنجائش۔ بلوچستان کا ماڈل 'چھوٹے ڈیموں کا پروگرام' ہے (جیسے کہ کھاران ضلع کا گاروک ڈیم) — سیکڑوں چھوٹے ڈیم، کیونکہ پہاڑی علاقے میں بڑی نہریں ممکن نہیں۔",
+     "id": "b1daf1da9ddb9a44b163c6202a20d6decf99dfcef1aa01da9162d24d9f4c8ec8"
+    },
+    {
+     "n": 160,
+     "q": "Balochistan ki kaun si purani tahzeebien (civilizations) hain?",
+     "a": "Balochistan holds some of South Asia's oldest cultures: Mehrgarh (Kachhi district, near the Bolan Pass, about 7000-2500 BCE — the earliest known farming and cattle-herding settlement of the region, with the world's oldest known dentistry); the Kulli culture (Kalat/Kachhi region, around 2500-2000 BCE, contemporary with the Indus Valley); the Zhob culture (early farming villages of the Zhob valley); and the Nal culture (Khuzdar, distinct painted pottery). These predate or run alongside the Indus Valley Civilization and show Balochistan as a cradle of early farming in South Asia.",
+     "q_ur": "بلوچستان کی کون سی پرانی تہذیبیں ہیں؟",
+     "a_ur": "بلوچستان میں جنوبی ایشیا کی چند قدیم ترین ثقافتیں ہیں: مہرگڑھ (ضلع کچھی، بولان پاس کے قریب، تقریباً 7000 تا 2500 قبل مسیح — خطے کی قدیم ترین زرعی و مویشی پرور آبادی، دنیا کی قدیم ترین دانتوں کی جراحی کے ثبوت کے ساتھ)؛ کللی تہذیب (کلات/کچھی، تقریباً 2500 تا 2000 قبل مسیح، وادیٔ سندھ کے ہم عصر)؛ ژوب تہذیب (ژوب وادی کے قدیم زرعی گاؤں)؛ اور نال تہذیب (خضدار، منفرد رنگین مٹی کے برتن)۔ یہ وادیٔ سندھ کی تہذیب سے پہلے یا اس کے ساتھ موجود تھیں اور بلوچستان کو جنوبی ایشیا میں ابتدائی کاشتکاری کا گہوارہ ثابت کرتی ہیں۔",
+     "id": "31a87f1bd7c1fe191be47166b61fbd9acac4c19fedfc382c18a691a173fa703c"
     }
    ]
   },
@@ -9026,6 +9082,14 @@
      "q_ur": "ایسی ڈیوائس کا نام بتائیں جو آئی ٹی اور آئی سی ٹی دونوں میں آتی ہے، اور جو صرف ایک میں آتی ہیں۔",
      "a_ur": "دونوں آئی ٹی اور آئی سی ٹی: کمپیوٹر، موبائل/اسمارٹ فون، یا لیپ ٹاپ — کیونکہ یہ معلومات کو محفوظ/پروسیس بھی کرتے ہیں اور رابطہ بھی کرتے ہیں۔ صرف آئی ٹی: صرف ٹائپنگ یا حساب کے لیے کام آنے والا الگ کمپیوٹر، سکینر، پرنٹر، ہارڈ ڈسک، یو ایس بی فلیش ڈرائیو — یہ معلومات کو سنبھالتے ہیں مگر رابطہ نہیں کرتے۔ صرف آئی سی ٹی: ٹیلی فون، ریڈیو، فیکس، ٹی وی/سیٹلائٹ ڈش، موبائل ٹاور — یہ رابطہ کو لیے چلتے ہیں مگر خود معلومات پروسیس کرنے والے کمپیوٹر نہیں۔ (دلچسپ درمیانی کیس: پرنٹر — یہ آئی ٹی ہے، مگر نیٹ ورک پرنٹر جو نیٹ ورک پر پرنٹ جاب وصول کرتا ہے وہ آئی سی ٹی کی طرح چلتا ہے۔",
      "id": "a19d39a9a22bab7cca18505202762a6a85c983e919223512f2481af128f9bc42"
+    },
+    {
+     "n": 431,
+     "q": "Pakistan mein IEEE / IT ke mashhoor competitions kaun se hain?",
+     "a": "IEEE's flagship student competition is IEEEXtreme — a 24-hour global programming contest in which IEEE Pakistan sections (Karachi, Lahore, Islamabad, Peshawar, etc.) take part every year. Beyond IEEE, the big recurring national competitions include the National Engineering Robotics Contest (NERC, NUST Islamabad), the ACM International Collegiate Programming Contest (ACM-ICPC) Pakistan regionals, and hackathons such as those run at NUST, FAST, COMSATS and BUITEMS. (The panel said 'these two competitions' without naming them — if asked, name IEEEXtreme and ICPC first.)",
+     "q_ur": "پاکستان میں IEEE / آئی ٹی کے مشہور مقابلوں کون کون سے ہیں؟",
+     "a_ur": "IEEE کا سب سے بڑا طالب علمی مقابلہ IEEEXtreme ہے — 24 گھنٹے کا عالمی پروگرامنگ مقابلہ جس میں IEEE پاکستان سیکشنز (کراچی، لاہور، اسلام آباد، پشاور وغیرہ) ہر سال حصہ لیتے ہیں۔ IEEE کے علاوہ قومی سطح کے بڑے مستقل مقابلوں میں نیشنل انجینئرنگ روبوٹکس کانٹیسٹ (NERC، نسٹ اسلام آباد)، ACM-ICPC پاکستان ریجنلز، اور نسٹ، فاسٹ، کامسٹس اور بوئٹس کے ہیکاتھن شامل ہیں۔ (پینل نے 'یہ دو مقابلے' کہا مگر نام نہیں بتایا — پوچھا جائے تو IEEEXtreme اور ICPC پہلے بتائیں۔)",
+     "id": "20d7f37b8697d5dbbfece30273d224ec802d1166946ad48af8ca9b984df67fdc"
     }
    ]
   },
@@ -11788,6 +11852,46 @@
      "q_ur": "شہباز اور بلاول کی ملاقات کا کیا نتیجہ نکلا؟",
      "a_ur": "وزیراعظم شہباز شریف نے پیپپچیرمین بلاول بھٹو زرداری سے بدھ 16 دسمبر 2026 کو اسلام آباد میں اپنی دعوت پر ملاقات کی، اور جمعرات 17 دسمبر کو انہوں نے اسے ’انتہائی مثبت اور بامعنوں‘ بتایا۔ نتیجہ: اتحادی شراکت داروں PML-N اور PPP نے اتفاق کیا کہ وہ تمام قومی مسائل باہمی مشاورت اور اتفاق رائے سے حل کریں گے، تعاون اور بھائی چارہ تعلقات مضبوط ہوں گے، دونوں اتحافوں آئینی معاملات میں مشاورت کے لیے کمیٹیاں بنائیں گے، اور قانون ساز کمیٹیاں باقاعدہ رابطے میں رہیں گی۔ ایک بڑا سوال جو کھلا رہا وہ نئے صوبوں کا ہے: پی پی پی نے کہا نئے صوبے صرف آئینی ڈھانچے اور اتفاق رائے سے بن سکتے ہیں، نہ کہ مسلط کیے جائیں، اور وزیراعظم کے مشیر رانا ثناء اللہ نے کہا پی پی پی نے ’کوئی یقین دہانی نہیں دی‘ — تو ملاقات نے ماحول ٹھنڈا کیا، مگر صوبوں کا معاملہ حل نہ کیا۔",
      "id": "6ee89dd7fa6d4a02fc85595214647da3d77881d029e2f6f1199b6197369e7622"
+    },
+    {
+     "n": 227,
+     "q": "Digital Balochistan Expo kya hai?",
+     "a": "The Digital Balochistan Expo 2026 is the province's first digital and technology exhibition, held 21-24 December 2026 at the BUITEMS Takatu Campus in Quetta. It was organised by the provincial government (with BUITEMS as host) and inaugurated by Chief Minister Sarfraz Bugti. It showcased e-governance, AI, GIS, freelancing and provincial IT departments' digital projects, with stalls from 40+ government departments, universities and tech companies.",
+     "q_ur": "ڈیجیٹل بلوچستان ایکسپو کیا ہے؟",
+     "a_ur": "ڈیجیٹل بلوچستان ایکسپو 2026 صوبے کا پہلا ڈیجیٹل اور ٹیکنالوجی نمائش ہے، جو 21 تا 24 دسمبر 2026 کو کوئٹہ کے بوئٹس تکاٹو کیمپس میں منعقد ہوا۔ اسے صوبائی حکومت نے (بوئٹس بطور میزبان) منظم کیا اور وزیر اعلیٰ سرفراز بگتی نے افتتاح کیا۔ اس میں ای گورننس، اے آئی، جی آئی ایس، فری لانسنگ اور صوبائی آئی ٹی محکموں کے ڈیجیٹل منصوبوں کو پیش کیا گیا، جس میں 40 سے زائد سرکاری محکموں، یونیورسٹیوں اور ٹیک کمپنیوں کے اسٹال تھے۔",
+     "id": "2cd2b0bb5677560042b6b361d570668a09fb09ff1842f880359ccfcef685b74e"
+    },
+    {
+     "n": 228,
+     "q": "Sadiqabad kahan hai, aur kis cheez ke liye mashhoor hai?",
+     "a": "Sadiqabad is a tehsil headquarters city of Rahim Yar Khan district, in the far south of Punjab (near the Sindh border). It is named after Nawab Sadiq Muhammad Khan V, the Abbasi Nawab of Bahawalpur State, during whose era the railway station and town were established. It lies on the main Karachi-Lahore railway line and is a big agricultural trade market (cotton, wheat, sugarcane, dates) serving the surrounding canal-irrigated area, with the Cholistan desert to its north.",
+     "q_ur": "صادق آباد کہاں ہے، اور کس چیز کے لیے مشہور ہے؟",
+     "a_ur": "صادق آباد، ضلع رحیم یار خان کی تحصیل صدر مقام شہر ہے، پنجاب کے انتہائی جنوب میں (سندھ کی سرحد کے قریب)۔ اس کا نام نواب صادق محمد خان پنجم، ریاست بہاولپور کے عباسی نواب، کے نام پر ہے، جن کے عہد میں ریلوے اسٹیشن اور قصبہ قائم ہوا۔ یہ کراچی لاہور مرکزی ریلوے لائن پر واقع ہے اور آس پاس کے نہری علاقے کی بڑی زرعی منڈی ہے (کپاس، گندم، گنے، کھجوریں)، جس کے شمال میں چولستان کا صحرا ہے۔",
+     "id": "82af8622c8f991f2f4aeaec0ff9603fb14a40140e7db5d1a090ed63724e0e398"
+    },
+    {
+     "n": 229,
+     "q": "Gypsum kya hai, aur kahan istemal hota hai?",
+     "a": "Gypsum is a soft mineral — calcium sulphate dihydrate (CaSO4.2H2O). Uses: the main raw material of cement (it controls setting time), plaster of Paris and plasterboard/drywall for construction, a soil conditioner for saline-alkaline fields, chalk, and in some medicines. Pakistan has large gypsum deposits, notably in the Kohat region (Khyber Pakhtunkhwa), Dera Ismail Khan, and in Balochistan — deposits are worked in the Sibi/Kohlu area among others (the panel asked this of a Kohlu candidate because Kohlu's hills carry gypsum; if unsure of a local mine's name, say so and confirm locally).",
+     "q_ur": "جپسم کیا ہے، اور کہاں استعمال ہوتا ہے؟",
+     "a_ur": "جپسم ایک نرم معدنی چیز ہے — کیلشیم سلفیٹ ڈائی ہائیڈریٹ (CaSO4.2H2O)۔ استعمال: سیمنٹ کا بنیادی خام مال (سیٹنگ کا وقت کنٹرول کرتا ہے)، پلستر آف پیرس اور تعمیر کے لیے پلاسٹر بورڈ، نمکین و زیرِ بورہ کھیتوں کے لیے مٹی کا سنواری، چاک، اور بعض ادویات۔ پاکستان میں جپسم کے بڑے ذخائر ہیں، خاص طور پر کوہاٹ (خیبر پختونخوا)، ڈیرہ اسماعیل خان، اور بلوچستان میں — سبی/کوہلو کے علاقے میں بھی ذخائر نکالے جاتے ہیں (پینل نے کوہلو کے امیدوار سے پوچھا کیونکہ کوہلو کی پہاڑیوں میں جپسم ہے؛ مقامی کان کا نام یقین نہ ہو تو کہہ دیں اور مقامی سطح پر تصدیق کریں)۔",
+     "id": "db2058f18dff7ed921863e51f24e290664c045081662d260f56f4c651fcb9e08"
+    },
+    {
+     "n": 230,
+     "q": "Duniya ka sab se bara railway network kis mulk ka hai?",
+     "a": "The United States has the world's largest total railway network — about 250,000 km of route (mostly freight). India has the largest passenger railway network and the fourth-largest overall (about 68,000 km, operated by Indian Railways). The longest single continuous railway line is the Trans-Siberian (Moscow to Vladivostok, about 9,289 km). Pakistan Railways' route length is about 7,791 km, main line Karachi-Peshawar via Lahore.",
+     "q_ur": "دنیا کا سب سے بڑا ریلوے نیٹ ورک کس ملک کا ہے؟",
+     "a_ur": "ریاستہائے متحدہ امریکہ کا ریلوے نیٹ ورک کل طول و عرض میں دنیا میں سب سے بڑا ہے — تقریباً 250,000 کلومیٹر ریلوے لائن (زیادہ تر مال برداری)۔ بھارت کا مسافر ریلوے نیٹ ورک سب سے بڑا اور مجموعی طور پر چوتھا بڑا ہے (تقریباً 68,000 کلومیٹر، انڈین ریلویز)۔ سب سے لمبی مسلسل ریلوے لائن ٹرانس سائبیرین ہے (ماسکو سے ولادیووستوک، تقریباً 9,289 کلومیٹر)۔ پاکستان ریلویز کی روس تقریباً 7,791 کلومیٹر ہے، مرکزی لائن کراچی پشاور لاہور کے راستے۔",
+     "id": "df91062da5fbced0cbf8da80dd69f90b18b447bae56704fa2ac171344b683671"
+    },
+    {
+     "n": 231,
+     "q": "24 December ki taareekh ki kya ehmiyat hai?",
+     "a": "In history: on 24 December 1979 the Soviet Union invaded Afghanistan — the event that produced millions of Afghan refugees in Pakistan, the 1980s Afghan jihad and the security issues that followed; on 24 December 1951 Libya became independent; and on 24 December 1814 the Treaty of Ghent ended the War of 1812 between Britain and the USA. In the Islamic calendar, 24 December 2026 falls in late Rajab 1448 — around Youm-e-Ali (13 Rajab, the birth of Hazrat Ali RA, falls near these days; confirm the exact date with the local calendar).",
+     "q_ur": "24 دسمبر کی تاریخ کی کیا اہمیت ہے؟",
+     "a_ur": "تاریخ میں: 24 دسمبر 1979 کو سویت یونین نے افغانستان پر حملہ کیا — وہ واقعہ جس نے پاکستان میں لاکھوں افغان مہاجرین، 1980 کی دہائی کا افغان جہاد اور بعد کے سلامتی مسائل جنم دیے؛ 24 دسمبر 1951 کو لیبیا آزاد ہوا؛ اور 24 دسمبر 1814 کو معاہدہ گینٹ نے برطانیہ اور امریکہ کے درمیان 1812 کی جنگ ختم کی۔ اسلامی کیلنڈر میں 24 دسمبر 2026 کو رجب 1448 کا اواخر آتا ہے — تقریباً یومِ علی (13 رجب، حضرت علی رضی اللہ عنہ کی پیدائش، انہی دنوں کے قریب)؛ درست تاریخ مقامی کیلنڈر سے تصدیق کریں۔",
+     "id": "d54955a5aa4077b55c84dac0cab510018c4e706e34f6a6bed723c37a95cfefd6"
     }
    ]
   },
